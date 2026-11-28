@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Dữ liệu lớn: không push, chỉ giữ README và .gitkeep
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.pkl
+*.parquet
+*.feather
+*.h5
+
+# PDF bài báo (bản quyền)
+papers/*.pdf
+
+# Bí mật
+.env
+*.key
+
+# Hệ điều hành / Office
+.DS_Store
+~$*
