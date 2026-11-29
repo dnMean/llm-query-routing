@@ -37,6 +37,8 @@ Repo thực tập tốt nghiệp Thạc sĩ Kỹ thuật (định hướng nghi�
 docs/
   de-cuong/          Đề cương thực tập
   bao-cao-tuan/      Báo cáo tích lũy từng tuần (Tuan01 ... Tuan06, Final)
+                     và nhật ký tuần (NhatKyTuan_Tuan01 ... Tuan06), hai tệp nộp độc lập
+  mau/               Mẫu báo cáo và mẫu nhật ký tuần của Học viện (để đối chiếu)
 notes/               Ghi chú đọc tài liệu, ma trận tài liệu, data dictionary
 papers/              Danh mục bài báo (chỉ link, không push PDF có bản quyền)
 src/routing/         Mã nguồn baseline B0–B2, M1, M2 và hàm đánh giá
