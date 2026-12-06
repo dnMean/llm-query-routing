@@ -1,0 +1,26 @@
+{
+  "pilot": {
+    "n": 40.0,
+    "diem_manh": 0.76875,
+    "diem_yeu": 0.6,
+    "cp_manh_tb_usd": 0.002799,
+    "cp_yeu_tb_usd": 0.000117,
+    "ty_le_cp": 23.824418,
+    "yeu_khong_kem": 0.725,
+    "manh_tot_hon": 0.275,
+    "yeu_tot_hon": 0.1,
+    "oracle_diem": 0.83125,
+    "oracle_cp_tb_usd": 0.001059
+  },
+  "pilot_family": {
+    "MMLU": 16,
+    "HellaSwag": 12,
+    "GSM8K": 9,
+    "ARC-Challenge": 2,
+    "Winogrande": 1
+  },
+  "n_dev_core": 24336,
+  "n_test_core": 10442,
+  "n_core": 34778,
+  "n_other": 1719
+}

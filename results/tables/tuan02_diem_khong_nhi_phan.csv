@@ -1,0 +1,7 @@
+model,family,so_dong,gia_tri
+gpt-4-1106-preview,GSM8K,7428,"[0.25, 0.5, 0.75]"
+gpt-4-1106-preview,Khác (ngoài 7 bộ trong bài báo),263,"[0.25, 0.5, 0.75]"
+gpt-4-1106-preview,MT-Bench,28,"[0.1, 0.2, 0.3, 0.4, 0.5, 0.7, 0.8, 0.9]"
+mistralai/mixtral-8x7b-chat,GSM8K,7298,"[0.25, 0.5, 0.75]"
+mistralai/mixtral-8x7b-chat,Khác (ngoài 7 bộ trong bài báo),335,"[0.25, 0.5, 0.75]"
+mistralai/mixtral-8x7b-chat,MT-Bench,50,"[0.1, 0.2, 0.3, 0.4, 0.5, 0.7, 0.8, 0.9]"

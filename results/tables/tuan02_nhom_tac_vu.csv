@@ -1,0 +1,9 @@
+family,so_prompt,so_tac_vu,dev,test
+ARC-Challenge,1470,1,1003,467
+GSM8K,7450,1,5219,2231
+HellaSwag,10042,1,7011,3031
+Khác (ngoài 7 bộ trong bài báo),1719,21,1208,511
+MBPP,427,1,299,128
+MMLU,14042,57,9869,4173
+MT-Bench,80,3,60,20
+Winogrande,1267,1,875,392

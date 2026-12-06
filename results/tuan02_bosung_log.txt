@@ -1,0 +1,46 @@
+                                 so_prompt  so_tac_vu   dev  test
+family                                                           
+ARC-Challenge                         1470          1  1003   467
+GSM8K                                 7450          1  5219  2231
+HellaSwag                            10042          1  7011  3031
+Khác (ngoài 7 bộ trong bài báo)       1719         21  1208   511
+MBPP                                   427          1   299   128
+MMLU                                 14042         57  9869  4173
+MT-Bench                                80          3    60    20
+Winogrande                            1267          1   875   392
+                     n  diem_manh  diem_yeu  cp_manh_tb_usd  cp_yeu_tb_usd  ty_le_cp  yeu_khong_kem  manh_tot_hon  yeu_tot_hon  oracle_diem  oracle_cp_tb_usd
+family                                                                                                                                                       
+ARC-Challenge   1003.0     0.9641    0.8355          0.0009         0.0001   17.0577         0.8644        0.1356       0.0070       0.9711            0.0002
+GSM8K           5219.0     0.6612    0.5204          0.0085         0.0003   32.2987         0.5585        0.4415       0.1265       0.6960            0.0040
+HellaSwag       7011.0     0.8388    0.4169          0.0022         0.0001   16.8498         0.5453        0.4547       0.0328       0.8716            0.0011
+MBPP             299.0     0.6823    0.5418          0.0094         0.0002   53.6804         0.7826        0.2174       0.0769       0.7592            0.0024
+MMLU            9869.0     0.8110    0.6355          0.0014         0.0001   16.8653         0.7853        0.2147       0.0392       0.8502            0.0004
+MT-Bench          60.0     0.8217    0.6550          0.0235         0.0004   58.7862         0.6000        0.4000       0.0167       0.8283            0.0094
+Winogrande       875.0     0.8183    0.5417          0.0005         0.0000   17.5636         0.6400        0.3600       0.0834       0.9017            0.0002
+Tổng (7 bộ)    24336.0     0.7919    0.5516          0.0033         0.0001   24.2716         0.6651        0.3349       0.0567       0.8290            0.0014
+{
+  "pilot": {
+    "n": 40.0,
+    "diem_manh": 0.76875,
+    "diem_yeu": 0.6,
+    "cp_manh_tb_usd": 0.002799,
+    "cp_yeu_tb_usd": 0.000117,
+    "ty_le_cp": 23.824418,
+    "yeu_khong_kem": 0.725,
+    "manh_tot_hon": 0.275,
+    "yeu_tot_hon": 0.1,
+    "oracle_diem": 0.83125,
+    "oracle_cp_tb_usd": 0.001059
+  },
+  "pilot_family": {
+    "MMLU": 16,
+    "HellaSwag": 12,
+    "GSM8K": 9,
+    "ARC-Challenge": 2,
+    "Winogrande": 1
+  },
+  "n_dev_core": 24336,
+  "n_test_core": 10442,
+  "n_core": 34778,
+  "n_other": 1719
+}

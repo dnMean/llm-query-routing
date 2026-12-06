@@ -1,0 +1,65 @@
+{
+  "file_sha256": "ba4f77f19517610a707c374e99322d7750c30fc4ae7ff5527888595a1e65d36d",
+  "hf_revision": "784021482c3f320c6619ed4b3bb3b41a21424fcb",
+  "shape": [
+    36497,
+    39
+  ],
+  "n_models": 11,
+  "models": [
+    "gpt-3.5-turbo-1106",
+    "claude-instant-v1",
+    "claude-v1",
+    "claude-v2",
+    "gpt-4-1106-preview",
+    "meta/llama-2-70b-chat",
+    "mistralai/mixtral-8x7b-chat",
+    "zero-one-ai/Yi-34B-Chat",
+    "WizardLM/WizardLM-13B-V1.2",
+    "meta/code-llama-instruct-34b-chat",
+    "mistralai/mistral-7b-chat"
+  ],
+  "n_tasks": 86,
+  "strong": "gpt-4-1106-preview",
+  "weak": "mistralai/mixtral-8x7b-chat",
+  "n_pair": 36497,
+  "n_dev": 25544,
+  "n_test": 10953,
+  "leak_groups": 0,
+  "dup_prompt_rows": 16,
+  "pilot": {
+    "n": 40,
+    "diem_manh": 0.6,
+    "diem_yeu": 0.3312,
+    "cp_manh_tb": 0.002528,
+    "cp_yeu_tb": 9.629999999999998e-05,
+    "ty_le_cp_manh_tren_yeu": 26.251298026998967,
+    "yeu_dung_manh_sai": 0,
+    "ca_hai_dung": 12,
+    "ca_hai_sai": 14,
+    "manh_dung_yeu_sai": 11,
+    "oracle_diem": 0.6188,
+    "ty_le_can_manh": 0.3
+  },
+  "dev": {
+    "n": 25544,
+    "diem_manh": 0.7813,
+    "diem_yeu": 0.5472,
+    "cp_manh_tb": 0.0032944820701534604,
+    "cp_yeu_tb": 0.00013468989978077044,
+    "ty_le_cp_manh_tren_yeu": 24.45975589495398,
+    "yeu_dung_manh_sai": 780,
+    "ca_hai_dung": 10303,
+    "ca_hai_sai": 2926,
+    "manh_dung_yeu_sai": 6043,
+    "oracle_diem": 0.8205,
+    "ty_le_can_manh": 0.3293
+  },
+  "pilot_tasks": {},
+  "versions": {
+    "python": "3.12.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1"
+  }
+}
