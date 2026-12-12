@@ -1,0 +1,3 @@
+mo_hinh,so_truy_van,chi_phi_min,chi_phi_max,so_chi_phi_le_0,token_vao_tb,token_ra_tb,don_gia_vao_ngam_dinh,don_gia_ra_ngam_dinh,R2,don_gia_vao_cong_bo,don_gia_ra_cong_bo,ty_le_tong_cp_benchmark_tren_uoc_tinh,nguon_don_gia
+gpt-4-1106-preview,24336,0.00046,0.05073,0,194.7773668639053,51.56348619329388,9.381251352441513,28.283243034520616,0.999412147223482,10.0,30.0,0.9342243283644039,OpenAI pricing (11/2023)
+mistralai/mixtral-8x7b-chat,24336,2.7e-05,0.0008267999999999999,0,194.7773668639053,42.32482741617357,0.5711871028037802,0.5666893854835605,0.9992402311649786,0.6,0.6,0.9455259068313844,Together AI pricing (12/2023)

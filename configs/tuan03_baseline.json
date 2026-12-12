@@ -1,0 +1,19 @@
+{
+  "du_lieu": "data/raw/routerbench_0shot.pkl",
+  "hf_revision": "784021482c3f320c6619ed4b3bb3b41a21424fcb",
+  "sha256": "ba4f77f19517610a707c374e99322d7750c30fc4ae7ff5527888595a1e65d36d",
+  "bang_chia": "data/processed/split_dev_test.csv",
+  "phan_vung_danh_gia": "dev",
+  "mo_hinh_manh": "gpt-4-1106-preview",
+  "mo_hinh_yeu": "mistralai/mixtral-8x7b-chat",
+  "pham_vi": ["MMLU", "HellaSwag", "Winogrande", "ARC-Challenge", "GSM8K", "MBPP", "MT-Bench"],
+  "B2_p": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+  "B2_so_hat_giong": 200,
+  "B2_hat_giong_dau": 1000,
+  "bootstrap_so_lan": 1000,
+  "seed": 42,
+  "don_gia_cong_bo_usd_per_1M_token": {
+    "gpt-4-1106-preview": {"input": 10.0, "output": 30.0, "nguon": "OpenAI pricing (11/2023)"},
+    "mistralai/mixtral-8x7b-chat": {"input": 0.6, "output": 0.6, "nguon": "Together AI pricing (12/2023)"}
+  }
+}

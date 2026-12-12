@@ -1,0 +1,22 @@
+kiem_tra,gia_tri,nguong,dat
+Mã SHA-256 tệp dữ liệu khớp Tuần 2,ba4f77f19517,ba4f77f19517,True
+Số truy vấn development (7 bộ),24336,24336 (Tuần 2),True
+Số truy vấn test (7 bộ) – không dùng,10442,10442 (Tuần 2),True
+Nhóm prompt xuất hiện ở cả dev và test,0,0,True
+"Giá trị thiếu (điểm, chi phí của cặp)",0,0,True
+"Điểm nằm trong [0, 1]",[0.00; 1.00],[0; 1],True
+Chi phí > 0 với mọi truy vấn,0,0 bản ghi ≤ 0,True
+S(B0) tính lại độc lập = trung bình cột điểm Mixtral,0.551623,0.551623,True
+S(B1) tính lại độc lập = trung bình cột điểm GPT-4,0.791915,0.791915,True
+"S(B0), S(B1) khớp Bảng 3.3 Tuần 2",0.552 / 0.792,"0,552 / 0,792",True
+Tỷ lệ chi phí GPT-4 / Mixtral khớp Tuần 2,24.27,"24,3",True
+PGR(B0) = 0 và PGR(B1) = 1,0.000 / 1.000,0 / 1,True
+Tiết kiệm của B1 so với B1 = 0,0.000,0,True
+"B2 với p=0 trùng B0, p=1 trùng B1",0.5516 / 0.7919,= S(B0) / S(B1),True
+B2: |TB mô phỏng − lý thuyết| / SE (lớn nhất theo p),0.88,< 3,True
+B2: tỷ lệ gọi mô hình mạnh thực tế so với p (lệch lớn nhất),0.0006,"< 0,01",True
+"APGR của B2 ≈ 0,5",0.5001,"0,5 ± 0,01",True
+Tái lập: cùng hạt giống cho cùng kết quả,trùng,trùng,True
+Oracle ≥ B1 về điểm và ≤ B1 về chi phí,0.829; 1.410e-3,≥ 0.792; ≤ 3.265e-3,True
+Đơn vị chi phí gpt-4-1106-preview: tổng chi phí benchmark / ước tính theo bảng giá,0.93,"0,5–2 (cùng bậc độ lớn, đơn vị USD)",True
+Đơn vị chi phí mistralai/mixtral-8x7b-chat: tổng chi phí benchmark / ước tính theo bảng giá,0.95,"0,5–2 (cùng bậc độ lớn, đơn vị USD)",True
