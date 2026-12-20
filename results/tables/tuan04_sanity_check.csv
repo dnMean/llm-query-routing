@@ -1,0 +1,17 @@
+kiem_tra,gia_tri,nguong,dat
+Mã SHA-256 tệp dữ liệu khớp Tuần 2–3,ba4f77f19517,ba4f77f19517,True
+Số truy vấn development (7 bộ),24336,24336,True
+Chỉ dùng development (số dòng test trong dữ liệu chạy),0,0,True
+"S(B0), S(B1) khớp Tuần 3",0.552 / 0.792,"0,552 / 0,792",True
+5 fold phủ mỗi truy vấn đúng một lần (tổng cỡ fold; ô OOF thiếu),24336; 0,24336; 0,True
+Nhóm prompt nằm ở nhiều hơn một fold,0,0,True
+Cỡ fold nhỏ nhất / lớn nhất,4800 / 4927,chênh < 10%,True
+"λ = +∞ trùng B0, λ = −∞ trùng B1 (cả 4 biến thể)",trùng,trùng,True
+Tỷ lệ gọi m_s tăng đơn điệu khi λ giảm (OOF),đơn điệu,đơn điệu,True
+"APGR của đường nội suy B0–B1 (B2 lý thuyết) = 0,5",0.5000,"0,5",True
+Tái lập: học lại trên toàn dev cho cùng bảng ô,trùng,trùng,True
+"Đọc lại cấu hình đóng băng cho cùng quyết định (điểm B, trên dev)",trùng,trùng,True
+Quá khớp M1-S: APGR trong mẫu − OOF,0.0079,"< 0,05",True
+M1-S tại điểm B không kém B2 cùng chi phí,+0.1170,≥ 0,True
+M1-S tại điểm B: chi phí ≤ 50% C(B1),0.400,"≤ 0,5",True
+Oracle là cận trên: điểm Oracle ≥ điểm M1 tại A và B,0.829,≥ 0.758,True
