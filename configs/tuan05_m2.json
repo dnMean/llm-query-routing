@@ -1,0 +1,29 @@
+{
+  "du_lieu": "data/raw/routerbench_0shot.pkl",
+  "sha256": "ba4f77f19517610a707c374e99322d7750c30fc4ae7ff5527888595a1e65d36d",
+  "bang_chia": "data/processed/split_dev_test.csv",
+  "mo_hinh_manh": "gpt-4-1106-preview",
+  "mo_hinh_yeu": "mistralai/mixtral-8x7b-chat",
+  "pham_vi": ["MMLU", "HellaSwag", "Winogrande", "ARC-Challenge", "GSM8K", "MBPP", "MT-Bench"],
+  "tfidf": {"ngram_range": [1, 2], "min_df": 5, "max_features": 50000, "sublinear_tf": true},
+  "luoi_C": [0.03, 0.1, 0.3, 1.0, 3.0],
+  "ridge_alpha": 1.0,
+  "bien_the_M2": {
+    "M2-P":  {"nhan_tac_vu": false, "theo_chi_phi": false, "mo_ta": "văn bản prompt; ngưỡng trên xác suất"},
+    "M2-C":  {"nhan_tac_vu": false, "theo_chi_phi": true,  "mo_ta": "văn bản prompt; xác suất / chi phí tăng thêm dự đoán"},
+    "M2-CS": {"nhan_tac_vu": true,  "theo_chi_phi": true,  "mo_ta": "văn bản prompt + nhãn tác vụ con; xác suất / chi phí"}
+  },
+  "bien_the_chinh_chi_dung_van_ban": ["M2-P", "M2-C"],
+  "quy_tac_chon": "C có log-loss ngoài fold thấp nhất; biến thể chính là biến thể chỉ dùng văn bản có APGR theo chi phí (ngoài fold) cao nhất",
+  "so_fold": 5,
+  "so_diem_nguong": 400,
+  "diem_van_hanh": {
+    "A": {"mo_ta": "chi phí nhỏ nhất với điểm ≥ 95% S(B1)", "ty_le_diem_B1": 0.95},
+    "B": {"mo_ta": "điểm lớn nhất với chi phí ≤ 50% C(B1)", "ty_le_chi_phi_B1": 0.50}
+  },
+  "M1_T_lambda": {"A": 122.83531735410006, "B": 17.5244659928103},
+  "B2_so_hat_giong": 200,
+  "B2_hat_giong_dau": 1000,
+  "bootstrap_so_lan": 1000,
+  "seed": 42
+}
