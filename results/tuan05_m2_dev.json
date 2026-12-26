@@ -1,0 +1,22 @@
+{
+  "n_dev": 24336,
+  "ty_le_y1": 0.3349358974358974,
+  "do_chinh_xac_doan_nhom": 0.9956854043392505,
+  "R2_log_dc": {
+    "False": 0.9530365904869832,
+    "True": 0.9811676132730999
+  },
+  "bien_the_chinh": "M2-C",
+  "C": {
+    "van_ban": 0.3,
+    "van_ban_va_nhan": 0.3
+  },
+  "sanity": "7/7",
+  "thoi_gian_giay": 152.4,
+  "versions": {
+    "python": "3.12.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1"
+  }
+}

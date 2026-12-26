@@ -1,0 +1,32 @@
+{
+  "ghi_chu": "Đóng băng trước khi đọc bất kỳ kết quả test nào; tuan05_test.py áp dụng nguyên trạng.",
+  "sha256_du_lieu": "ba4f77f19517610a707c374e99322d7750c30fc4ae7ff5527888595a1e65d36d",
+  "n_dev": 24336,
+  "bien_the_M2_chinh": "M2-C",
+  "C": {
+    "van_ban": 0.3,
+    "van_ban_va_nhan": 0.3
+  },
+  "nguong": {
+    "M2-P": {
+      "A": 0.2349021762419364,
+      "B": 0.42901520976981516
+    },
+    "M2-C": {
+      "A": 112.78236323141942,
+      "B": 60.81485376584125
+    },
+    "M2-CS": {
+      "A": 94.75431909882055,
+      "B": 59.2585046174641
+    }
+  },
+  "M1_S": {
+    "tep": "configs/tuan04_m1_dong_bang.json",
+    "sha256_tep": "90634867fee7eb2bb16c83ae42edf0943b8dd06abaec5d42bbfbb23bd8196e5f"
+  },
+  "M1_T": {
+    "A": 122.83531735410006,
+    "B": 17.5244659928103
+  }
+}

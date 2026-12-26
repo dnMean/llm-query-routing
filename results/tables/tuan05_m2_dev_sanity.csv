@@ -1,0 +1,8 @@
+kiem_tra,gia_tri,nguong,dat
+Số truy vấn development,24336,24336,True
+Số dòng test được nạp,0,0,True
+"S(B0), S(B1) khớp Tuần 3",0.552 / 0.792,0.552 / 0.792,True
+Mọi lần học Logistic Regression hội tụ,True,True,True
+Mọi truy vấn có dự đoán ngoài fold,0,0,True
+Đánh giá lại M1-S OOF khớp Tuần 4 (APGR lệch),0.0027,< 0.01,True
+Ngưỡng M1-T Tuần 4 vẫn cho đúng điểm A (OOF),0.759587,0.759587,True
