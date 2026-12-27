@@ -1,0 +1,38 @@
+cot,kieu,so_null,so_gia_tri_khac_nhau,vi_du
+sample_id,object,0,36497,Chinese_character_riddles.dev.0
+prompt,object,0,36481,"['猜字谜，根据我给的描述猜出一个字(请从汉字的字形、发音、意义以及字的拆分组合等角度考虑)。首先提供你的推理，然后提供用英文方括号括[]起来的最终答案。', "
+eval_name,object,0,86,Chinese_character_riddles
+WizardLM/WizardLM-13B-V1.2,object,0,12,0.0
+claude-instant-v1,object,0,12,0.0
+claude-v1,object,0,13,0.0
+claude-v2,object,0,12,0.0
+gpt-3.5-turbo-1106,object,0,12,0.0
+gpt-4-1106-preview,object,0,12,0.0
+meta/code-llama-instruct-34b-chat,object,0,12,0.0
+meta/llama-2-70b-chat,object,0,12,0.0
+mistralai/mistral-7b-chat,object,0,13,0.0
+mistralai/mixtral-8x7b-chat,object,0,12,0.0
+zero-one-ai/Yi-34B-Chat,object,0,11,0.0
+gpt-3.5-turbo-1106|model_response,object,0,9185,['这个字谜描述了一个汉字的构造和意义。根据描述，可以推测这个字包含有古代的“刚”字，后来有了“豆”字的部分，两个部分组成的字的意思可能与“生气”和“笑开怀”有
+claude-instant-v1|model_response,object,0,9309,['[笑]']
+claude-v1|model_response,object,0,8922,"['这个字谜的描述涉及到古字的拆分和组合,豆字的插入,以及产生的意思让人笑开怀。考虑到这些因素,我的推理是:\n\n原来的古字拆开后,中间插入了“豆”字,组成的"
+claude-v2|model_response,object,0,9219,"['好的,让我试着分析一下这个猜字谜的提示。\n\n""古字刚分开""可能指的是一个古老的字被拆分开来。""豆字挤进来""意味着这个字中包含了""豆""这个字。""你先别生气"
+gpt-4-1106-preview|model_response,object,0,9140,['这个字谜描述了一个汉字的形成。首先，“古字刚分开”提示我们这个字可能与“古”有关，且“古”字在这里是被分开的。“豆字挤进来”表示“豆”这个字的某个部分被插入
+meta/llama-2-70b-chat|model_response,object,0,9457,"[' Based on the description you provided, my first impression is that the charac"
+mistralai/mixtral-8x7b-chat|model_response,object,0,9542,"['Based on the description, it seems like the character might be a combination o"
+zero-one-ai/Yi-34B-Chat|model_response,object,0,9146,['\n推理：\n1. 古字刚分开：这个描述可能暗示着我们要找的字是由“古”字去掉一部分得到的。\n2. 豆字挤进来：这表明可能与“豆”字有关，或者“豆”字的一
+WizardLM/WizardLM-13B-V1.2|model_response,object,0,9169,"['根据描述，我推测这个谜题的答案可能是“豆”。\n\n1. 汉字的字形：""豆""字的形状像是一个圆形的""刚""字，但是中间有一个""豆""字被填入。\n2. 发音："""
+meta/code-llama-instruct-34b-chat|model_response,object,0,9829,"[' Based on the description, I would guess that the word is ""刚"" (gāng) which mea"
+mistralai/mistral-7b-chat|model_response,object,0,9246,"['The character being guessed is ""挤"" (dòu).\n\nThe reasoning behind this is that"
+gpt-3.5-turbo-1106|total_cost,float64,0,1420,0.000527
+claude-instant-v1|total_cost,float64,0,2038,9.92e-05
+claude-v1|total_cost,float64,0,1611,0.0049039999999999995
+claude-v2|total_cost,float64,0,1843,0.006488
+gpt-4-1106-preview|total_cost,float64,0,2306,0.00973
+meta/llama-2-70b-chat|total_cost,float64,0,1344,0.00026639999999999997
+mistralai/mixtral-8x7b-chat|total_cost,float64,0,1335,0.0001662
+zero-one-ai/Yi-34B-Chat|total_cost,float64,0,1547,0.00024960000000000005
+WizardLM/WizardLM-13B-V1.2|total_cost,float64,0,1517,0.00010259999999999999
+meta/code-llama-instruct-34b-chat|total_cost,float64,0,1341,0.00023590400000000002
+mistralai/mistral-7b-chat|total_cost,float64,0,1422,6.220000000000001e-05
+oracle_model_to_route_to,object,0,12,no_model_correct

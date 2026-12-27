@@ -1,0 +1,195 @@
+﻿muc,noi_dung,so_trong_bao_cao,gia_tri_tinh_lai,nguon,ket_qua
+3.1,Kích thước tệp (byte),99567659,99567659,tính lại từ dữ liệu gốc,khớp
+3.1,SHA-256,ba4f77f19517610a707c374e99322d7750c30fc4ae7ff5527888595a1e65d36d,ba4f77f19517610a707c374e99322d7750c30fc4ae7ff5527888595a1e65d36d,tính lại từ dữ liệu gốc,khớp
+3.1,Số dòng,36497,36497,tính lại từ dữ liệu gốc,khớp
+3.1,Số cột,37,37,tính lại từ dữ liệu gốc,khớp
+3.1,Số giá trị thiếu,0,0,tính lại từ dữ liệu gốc,khớp
+3.1,Số tác vụ,86,86,tính lại từ dữ liệu gốc,khớp
+3.1,Số mô hình,11,11,tính lại từ dữ liệu gốc,khớp
+2.4,Số kết quả = truy vấn × mô hình,401467,401467,tính lại từ dữ liệu gốc,khớp
+PL C,Số prompt khác nhau,36481,36481,tính lại từ dữ liệu gốc,khớp
+PL C,Số bản ghi trùng,16,16,tính lại từ dữ liệu gốc,khớp
+PL C,Số giá trị oracle_model_to_route_to,12,12,tính lại từ dữ liệu gốc,khớp
+2.4,"Tỷ lệ điểm không nhị phân, % (trên mọi cặp truy vấn–mô hình)",21,21.148687,tính lại từ dữ liệu gốc,khớp
+3.1,Tỷ lệ chi phí GPT-4/Mixtral toàn tệp,24,24.466899,tính lại từ dữ liệu gốc,khớp
+3.1,Mô hình điểm cao nhất trên development,gpt-4-1106-preview,gpt-4-1106-preview,tính lại từ dữ liệu gốc,khớp
+3.1,Điểm GPT-4 trên development (toàn tệp),0.781,0.78126174,tính lại từ dữ liệu gốc,khớp
+3.2,Dev toàn tệp,25544,25544,tính lại từ dữ liệu gốc,khớp
+3.2,Test toàn tệp,10953,10953,tính lại từ dữ liệu gốc,khớp
+3.2,Nhóm prompt ở cả hai phân vùng,0,0,tính lại từ dữ liệu gốc,khớp
+3.2,Truy vấn ngoài 7 bộ,1719,1719,tính lại từ dữ liệu gốc,khớp
+3.2,Tác vụ ngoài 7 bộ,21,21,tính lại từ dữ liệu gốc,khớp
+3.2,Development 7 bộ,24336,24336,tính lại từ dữ liệu gốc,khớp
+3.2,Test 7 bộ,10442,10442,tính lại từ dữ liệu gốc,khớp
+3.2,"Mixtral không kém, dev, %",66.5,66.50641,tính lại từ dữ liệu gốc,khớp
+3.2,"Chi phí Oracle / B1, %",43,43.177689,tính lại từ dữ liệu gốc,khớp
+3.2,"Chi phí Oracle, 1e-3",1.41,1.409671,tính lại từ dữ liệu gốc,khớp
+3.2,"Chi phí B1, 1e-3",3.26,3.2648134,tính lại từ dữ liệu gốc,khớp
+3.2,Pilot: GPT-4,0.769,0.76875,tuan02_pilot40.csv,khớp
+3.2,Pilot: Mixtral,0.6,0.6,tuan02_pilot40.csv,khớp
+3.2,Pilot: tỷ lệ chi phí,23.8,23.824418,tuan02_pilot40.csv,khớp
+3.2,Pilot: Mixtral không kém %,72.5,72.5,tuan02_pilot40.csv,khớp
+3.2,Pilot: Oracle,0.831,0.83125,tuan02_pilot40.csv,khớp
+3.2,"MBPP + MT-Bench, % development (dưới 1,3)... nhỏ hơn 1,5",True,True,tính lại từ dữ liệu gốc,khớp
+3.2,"Tỷ trọng MBPP trong development, %","< 1,3",1.229,tính lại từ dữ liệu gốc,khớp
+3.2,"Tỷ trọng MT-Bench trong development, %","< 1,3",0.2465,tính lại từ dữ liệu gốc,khớp
+3.3,Thời gian chạy Tuần 3 (giây),13.2,13.2,results/tuan03_baseline.json,khớp
+3.3.2,Giảm điểm B0 so với B1,0.24,0.24029216,tính lại từ dữ liệu gốc,khớp
+3.3.2,"Giảm tương đối, %",30.3,30.343165,tính lại từ dữ liệu gốc,khớp
+3.3.2,"Mixtral cao hơn GPT-4, %",5.7,5.6747206,tính lại từ dữ liệu gốc,khớp
+3.3.2,IBC(B1),76.8,76.763259,tính lại từ dữ liệu gốc,khớp
+3.3.2,IBC Oracle,217.5,217.51225,tính lại từ dữ liệu gốc,khớp
+3.3.2,IBC(B2),75.6,75.645766,tuan03_baseline_dev.csv,khớp
+3.3.2,|z| lớn nhất,0.88,0.87631796,tuan03_b2_quet_p.csv,khớp
+3.3.2,"Lệch tỷ lệ gọi lớn nhất, điểm %",0.06,0.060383794,tuan03_b2_quet_p.csv,khớp
+3.3.2,APGR của B2,0.5001,0.50014991,results/tuan03_baseline.json,khớp
+3.3.2,SD lớn nhất,0.0017,0.0017112256,tuan03_b2_quet_p.csv,khớp
+3.3.2,"1,96 × SD (báo cáo: khoảng 0,0035)",≈0.0035,0.00335,tuan03_b2_quet_p.csv,khớp
+3.3.2,"GSM8K, % truy vấn dev",21.4,21.445595,tính lại từ dữ liệu gốc,khớp
+3.3.2,"GSM8K, % chi phí B1 dev",56.1,56.084755,tính lại từ dữ liệu gốc,khớp
+3.3.2,"HellaSwag + MMLU, % truy vấn",69,69.362262,tính lại từ dữ liệu gốc,khớp
+3.3.2,"HellaSwag + MMLU, % chi phí",37,36.84857,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc winogrande,544,544.46183,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc mmlu-elementary-mathematics,455,454.62738,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc mmlu-conceptual-physics,386,385.95076,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc mmlu-abstract-algebra,357,356.94078,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc mmlu-high-school-mathematics,330,330.47919,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc mmlu-moral-scenarios,320,319.84182,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc hellaswag,208,207.87044,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc mbpp,15,15.209557,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc grade-school-math,17,17.015547,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc mmlu-high-school-european-history,15,15.164618,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc mmlu-high-school-world-history,10,10.06782,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc mtbench,2,2.1072188,tính lại từ dữ liệu gốc,khớp
+3.4.4,Δs/Δc MT-Bench lùi về nhóm,17,16.668896,tuan04_m1_bang_quy_tac.csv,khớp
+3.4.4,Hạng của HellaSwag,12,12,tuan04_m1_bang_quy_tac.csv,khớp
+3.4.1,Số ô M1-S,64,64,tuan04_m1_bang_quy_tac.csv,khớp
+3.4.4,Ô gọi GPT-4 tại A,51,51,tính lại từ dữ liệu gốc,khớp
+3.4.4,Ô giữ Mixtral tại A,13,13,tính lại từ dữ liệu gốc,khớp
+3.4.4,Truy vấn giữ tại A,6755,6755,tính lại từ dữ liệu gốc,khớp
+3.4.4,Ô gọi GPT-4 tại B,58,58,tính lại từ dữ liệu gốc,khớp
+3.4.4,Truy vấn giữ tại B,5872,5872,tính lại từ dữ liệu gốc,khớp
+3.4.4,Chủ đề MMLU giữ Mixtral tại A,9,9,tính lại từ dữ liệu gốc,khớp
+3.4.3,Ô nhỏ nhất,27,27,tính lại từ dữ liệu gốc,khớp
+3.4.6,IBC toàn development (tỷ số mặc định),76.76,76.763259,tính lại từ dữ liệu gốc,khớp
+3.4.6,λ_A,61.78,61.780085,results/tuan04_m1.json,khớp
+3.4.6,λ_B,17.52,17.524466,results/tuan04_m1.json,khớp
+3.4.2,Fold nhỏ nhất,4800,4800,tính lại từ dữ liệu gốc,khớp
+3.4.2,Fold lớn nhất,4927,4927,tính lại từ dữ liệu gốc,khớp
+3.4.2,Cỡ fold tính lại,"[4800, 4902, 4875, 4927, 4832]","[4800, 4902, 4875, 4927, 4832]",tính lại từ dữ liệu gốc,khớp
+3.4.2,Ngưỡng 95% S(B1) dev,0.752,0.75231951,tính lại từ dữ liệu gốc,khớp
+3.4.2,"50% C(B1) dev, 1e-3",1.632,1.6324067,tính lại từ dữ liệu gốc,khớp
+3.4.2,Số giá trị λ,184,184,tuan04_m1_duong_cong.csv,khớp
+3.4.2,Thời gian chạy Tuần 4 (giây),8.0,8.0,results/tuan04_log.txt,khớp
+3.4.3,"M1-S@A, % S(B1)",95.2,95.1549,tuan04_m1_tong_hop.csv,khớp
+3.4.3,Giảm điểm M1-S@A,0.038,0.038369083,tuan04_m1_tong_hop.csv,khớp
+3.4.3,… cận dưới,0.036,0.036188825,tuan04_m1_tong_hop.csv,khớp
+3.4.3,… cận trên,0.041,0.040566291,tuan04_m1_tong_hop.csv,khớp
+3.4.3,B2 cùng chi phí,0.633,0.63288477,tuan04_m1_tong_hop.csv,khớp
+3.4.3,"Hơn B2 / 0,0035",> 30,34.47,tuan04_m1_tong_hop.csv,khớp
+3.4.3,"Chi phí A / B1, %",36.5,36.54459,tuan04_m1_tong_hop.csv,khớp
+3.4.3,"Chi phí B / B1, %",40.0,39.994311,tuan04_m1_tong_hop.csv,khớp
+3.4.4,Oracle − M1-S@B,0.071,0.070500493,tuan04_m1_tong_hop.csv,khớp
+3.4.3,"Điểm gãy: chi phí trước, 1e-3",1.31,1.3057397,tuan04_m1_duong_cong.csv,khớp
+3.4.3,"Điểm gãy: chi phí sau, 1e-3",3.08,3.0846233,tuan04_m1_duong_cong.csv,khớp
+3.4.3,Điểm gãy: số lần tăng,2.4,2.3623571,tuan04_m1_duong_cong.csv,khớp
+3.4.3,Điểm gãy: điểm thêm,0.03,0.030232988,tuan04_m1_duong_cong.csv,khớp
+3.4.6,Tác vụ con giữ riêng,63,63,tuan04_m1_bang_quy_tac.csv,khớp
+3.4.3,Phần lớn ô có từ khoảng 70 truy vấn,> 50% số ô,92%,tuan04_m1_bang_quy_tac.csv,khớp
+3.4.4,L0: % Winogrande,38.2,38.159616,tuan05_do_dai_thanh_phan_nhom.csv,khớp
+3.4.4,L0: % MMLU,34.6,34.583515,tuan05_do_dai_thanh_phan_nhom.csv,khớp
+3.4.4,L0: % MBPP,13.0,12.952464,tuan05_do_dai_thanh_phan_nhom.csv,khớp
+3.4.4,L0: % ARC-Challenge,12.7,12.690798,tuan05_do_dai_thanh_phan_nhom.csv,khớp
+3.4.4,L0: % MT-Bench,1.6,1.5699956,tuan05_do_dai_thanh_phan_nhom.csv,khớp
+3.4.4,"GSM8K ở L7–L9, thấp nhất %",62,62.335066,tính lại từ dữ liệu gốc,khớp
+3.4.4,… cao nhất %,74,73.810492,tính lại từ dữ liệu gốc,khớp
+3.4.4,"HellaSwag ở L5–L6, thấp nhất %",64,63.795918,tính lại từ dữ liệu gốc,khớp
+3.4.4,… cao nhất %,77,77.304048,tính lại từ dữ liệu gốc,khớp
+3.4.4,Spearman độ dài – Δs,0.097,0.0966,results/tuan04_log.txt,khớp
+3.4.7,"Tỷ lệ y=1, %",33.5,33.49359,tính lại từ dữ liệu gốc,khớp
+3.4.7,R² log Δc,0.953,0.95303659,results/tuan05_m2_dev.json,khớp
+3.4.7,C,0.3,0.3,results/tuan05_m2_dev.json,khớp
+3.4.7,C (có nhãn),0.3,0.3,results/tuan05_m2_dev.json,khớp
+3.4.7,"Đoán nhóm, %",99.6,99.56854,results/tuan05_m2_dev.json,khớp
+3.4.7,Thời gian (giây),152,152.4,results/tuan05_m2_dev.json,khớp
+3.4.7,M2-CS − M2-C APGR chi phí,0.007,0.0069033841,tuan05_m2_dev_tong_hop.csv,khớp
+3.4.7,τ_A,112.8,112.78236,tính lại từ dữ liệu gốc,khớp
+3.4.7,τ_B,60.8,60.814854,tính lại từ dữ liệu gốc,khớp
+3.4.7,"title, header, substeps, how to nằm trong các từ dương lớn nhất",True,True,tuan05_m2_dev_tu_khoa.csv,khớp
+3.5,"Điểm, chi phí trong bảng quyết định trùng dữ liệu gốc",True,True,tính lại từ dữ liệu gốc,khớp
+3.5.2,"B0: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.550972; 0.958669,0.550972; 0.958669,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"B1: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.792707; 0.000000,0.792707; 0.000000,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"B2 (p=0,5): S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.677203; 0.478793,0.677203; 0.478793,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"Oracle: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.831455; 0.564791,0.831455; 0.564791,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"M1-S@A: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.757637; 0.621982,0.757637; 0.621982,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"M1-S@B: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.760606; 0.604978,0.760606; 0.604978,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"M1-T@A: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.761181; 0.593555,0.761181; 0.593555,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"M1-T@B: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.761181; 0.593555,0.761181; 0.593555,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"M2-P@A: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.754563; 0.120183,0.754563; 0.120183,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"M2-P@B: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.669460; 0.507324,0.669460; 0.507324,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"M2-C@A: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.753223; 0.635840,0.753223; 0.635840,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"M2-C@B: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.765936; 0.503111,0.765936; 0.503111,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"M2-CS@A: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.754190; 0.642820,0.754190; 0.642820,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.2,"M2-CS@B: S, C, tỷ lệ gọi, tiết kiệm, PGR, % S(B1), hơn B2 tính lại = Bảng 3.16",0.766831; 0.504508,0.766831; 0.504508,tính lại từ dữ liệu gốc + quyết định,khớp
+3.5.1,Thời gian test (giây),26.6,26.6,results/tuan05_test.json,khớp
+3.5.1,Sanity,9/9,9/9,results/tuan05_test.json,khớp
+3.5.2,Tiết kiệm CI dưới,61.2,61.154877,tuan05_test_tong_hop.csv,khớp
+3.5.2,CI trên,63.3,63.305254,tuan05_test_tong_hop.csv,khớp
+3.5.2,Giảm điểm,0.035,0.03506991,tính lại từ dữ liệu gốc,khớp
+3.5.2,CI,0.032,0.031802935,tuan05_test_tong_hop.csv,khớp
+3.5.2,CI,0.039,0.038590189,tuan05_test_tong_hop.csv,khớp
+3.5.2,Min % S(B1) ở điểm A,95.0,95.018997,tính lại từ dữ liệu gốc,khớp
+3.5.2,Chi phí điểm B ≤ 50% C(B1),đúng,0.4969,tính lại,khớp
+3.5.2,APGR chi phí test M1-S,0.785,0.78501737,tuan05_test_apgr.csv,khớp
+3.5.2,APGR chi phí test M2-C,0.782,0.78159385,tuan05_test_apgr.csv,khớp
+3.5.2,APGR chi phí test M2-CS,0.788,0.78758558,tuan05_test_apgr.csv,khớp
+3.5.2,APGR chi phí test M1-T,0.766,0.76649622,tuan05_test_apgr.csv,khớp
+3.5.3,"M1-T@A đắt hơn M1-S@A, %",7.5,7.5201871,tính lại từ dữ liệu gốc,khớp
+3.5.3,M1-T@A − M1-S@A,0.0035,0.0035433825,tính lại từ dữ liệu gốc,khớp
+3.5.3,Khoảng cách B0–B1,0.24,0.2417353,tính lại từ dữ liệu gốc,khớp
+3.5.4,MMLU tiết kiệm CI,14.6,14.577055,tính lại từ dữ liệu gốc,khớp
+3.5.4,MMLU CI trên,17.7,17.69347,tính lại từ dữ liệu gốc,khớp
+3.5.4,GSM8K % truy vấn test,21.4,21.365639,tính lại từ dữ liệu gốc,khớp
+3.5.4,GSM8K % chi phí B1 test,56.4,56.41377,tính lại từ dữ liệu gốc,khớp
+3.5.4,Chênh điểm GSM8K,0.137,0.13738234,tính lại từ dữ liệu gốc,khớp
+3.5.4,MMLU: M1-S − M2-C,0.011,0.011023245,tính lại từ dữ liệu gốc,khớp
+3.6.1,"Gọi thừa, cả hai điểm tối đa, %",36.5,36.49684,tính lại từ dữ liệu gốc,khớp
+3.6.1,"Gọi thừa, cả hai 0 điểm, %",9.5,9.4809423,tính lại từ dữ liệu gốc,khớp
+3.6.1,"Gọi thừa, %",46.0,45.977782,tính lại từ dữ liệu gốc,khớp
+3.6.1,Kém Oracle do GSM8K,0.037,0.03658303,tính lại từ dữ liệu gốc,khớp
+3.6.1,Kém Oracle do MMLU,0.019,0.019344953,tính lại từ dữ liệu gốc,khớp
+3.6.1,Kém Oracle do HellaSwag,0.01,0.010247079,tính lại từ dữ liệu gốc,khớp
+3.6.1,Kém Oracle do Winogrande,0.004,0.0039264509,tính lại từ dữ liệu gốc,khớp
+3.6.1,"Gọi thiếu MMLU, M2-C",0.011,0.01053438,tính lại từ dữ liệu gốc,khớp
+3.6.1,"Gọi thiếu MMLU, M1-S",0.005,0.005075656,tính lại từ dữ liệu gốc,khớp
+3.6.1,Ba chủ đề MMLU mất điểm nhiều nhất,"mmlu-high-school-us-history, mmlu-marketing, mmlu-security-studies","mmlu-high-school-us-history, mmlu-marketing, mmlu-security-studies",tuan05_test_tac_vu_con.csv,khớp
+Bảng 3.20,grade-school-math.dev.2361,0.5 / 0.25,0.5 / 0.25; M2-C@A gọi GPT-4: False,tính lại từ dữ liệu gốc,khớp
+Bảng 3.20,grade-school-math.dev.4780,0.75 / 0.5,0.75 / 0.5; M2-C@A gọi GPT-4: False,tính lại từ dữ liệu gốc,khớp
+Bảng 3.20,arc-challenge.test.514,1 / 0,1.0 / 0.0; M2-C@A gọi GPT-4: False,tính lại từ dữ liệu gốc,khớp
+Bảng 3.20,mmlu-professional-law.val.661,1 / 0,1.0 / 0.0; M2-C@A gọi GPT-4: False,tính lại từ dữ liệu gốc,khớp
+Bảng 3.20,mbpp.dev.213,1 / 0,1.0 / 0.0; M2-C@A gọi GPT-4: False,tính lại từ dữ liệu gốc,khớp
+Bảng 3.20,hellaswag.val.1238,0 / 1,0.0 / 1.0; M2-C@A gọi GPT-4: True,tính lại từ dữ liệu gốc,khớp
+Bảng 3.20,arc-challenge.val.229,0 / 1,0.0 / 1.0; M2-C@A gọi GPT-4: True,tính lại từ dữ liệu gốc,khớp
+Bảng 3.20,winogrande.dev.548,0 / 1,0.0 / 1.0; M2-C@A gọi GPT-4: True,tính lại từ dữ liệu gốc,khớp
+Bảng 3.20,mtbench-math.dev.1,0.1 / 1,0.1 / 1.0; M2-C@A gọi GPT-4: True,tính lại từ dữ liệu gốc,khớp
+3.6.2,Số mẫu lỗi,28,28,data/processed/tuan05_mau_loi.txt,khớp
+3.6.3,"GPT-4 đạt điểm 1 trên GSM8K dev, %",0.06,0.057482276,tính lại từ dữ liệu gốc,khớp
+3.6.3,Ghép được,7444/7450,7444/7450,results/tuan05_gsm8k_log.txt,khớp
+3.6.3,Chênh đúng/sai: dap_so_o_cau_cuoi,0.334,0.33408072,tuan05_gsm8k_muc_diem.csv,khớp
+3.6.3,Chênh đúng/sai: dung_dap_so_cuoi,0.295,0.29461883,tuan05_gsm8k_muc_diem.csv,khớp
+3.6.3,Chênh đúng/sai: co_dap_so_trong_cau_tra_loi,0.266,0.26591928,tuan05_gsm8k_muc_diem.csv,khớp
+3.6.3,GPT-4 điểm cao hơn,976,976,tuan05_gsm8k_cheo_test.csv,khớp
+3.6.3,cả hai đúng,256,256,tính lại từ dữ liệu gốc,khớp
+3.6.3,%,26.2,26.229508,tính lại từ dữ liệu gốc,khớp
+3.6.3,"GPT-4 đúng, Mixtral sai",713,713,tính lại từ dữ liệu gốc,khớp
+3.6.3,%,73.1,73.053279,tính lại từ dữ liệu gốc,khớp
+3.6.3,Có câu trả lời chứa “407 papers in 11 hours”,True,True,tính lại từ dữ liệu gốc,khớp
+3.7.1,Chi phí giảm (lần),2.6,2.6453786,tính lại từ dữ liệu gốc,khớp
+3.7.1,"Giảm số lời gọi, %",27.5,27.53304,tính lại từ dữ liệu gốc,khớp
+3.7.1,"Hơn B2, chấm đúng/sai",0.107,0.10702746,tuan05_gsm8k_do_nhay.csv,khớp
+3.7.3,"GSM8K, % tổng tiết kiệm",87.9,87.892333,tính lại từ dữ liệu gốc,khớp
+3.7.3,"GSM8K, % tổng giảm điểm",83.7,83.697433,tính lại từ dữ liệu gốc,khớp
+3.7.3,"Bỏ GSM8K: tiết kiệm, %",17.3,17.277829,tính lại từ dữ liệu gốc,khớp
+3.7.3,Bỏ GSM8K: % S(B1),99.1,99.124659,tính lại từ dữ liệu gốc,khớp
+3.7.3,Bỏ GSM8K: hơn B2,0.042,0.042098228,tính lại từ dữ liệu gốc,khớp
+3.7.3,Kém Oracle,0.074,0.073817276,tính lại từ dữ liệu gốc,khớp

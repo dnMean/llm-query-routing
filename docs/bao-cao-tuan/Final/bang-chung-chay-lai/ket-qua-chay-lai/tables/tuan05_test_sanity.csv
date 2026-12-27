@@ -1,0 +1,10 @@
+kiem_tra,gia_tri,nguong,dat
+Số truy vấn test (7 bộ),10442,10442,True
+Nhóm prompt có ở cả development và test,0,0,True
+"Giá trị thiếu (điểm, chi phí)",0,0,True
+"S(B0), S(B1) tính lại độc lập",0.550972 / 0.792707,0.550972 / 0.792707,True
+Tác vụ con test không có trong bảng ô M1-S,0,0,True
+APGR của B2 trên test,0.4996,0.5 ± 0.01,True
+Oracle có điểm cao nhất,0.8315,≥ 0.7927,True
+Khoảng cách tới Oracle = mất điểm do thiếu + hại,1.7e-17,< 1e-12,True
+Tổng số truy vấn theo nhóm,10442,10442,True

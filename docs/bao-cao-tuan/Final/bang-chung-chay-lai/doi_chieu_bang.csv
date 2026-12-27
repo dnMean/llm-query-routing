@@ -1,0 +1,1102 @@
+﻿bang,dong,cot,so_trong_bao_cao,gia_tri_nguon,nguon,ket_qua
+Bảng 3.1,Mistral-7B-chat / 100%,Độ phủ,100,100,tuan02_do_phu_mo_hinh.csv: ty_le_phu,khớp
+Bảng 3.1,Mistral-7B-chat / 100%,Điểm TB,"0,306",0.3061,tuan02_do_phu_mo_hinh.csv: diem_tb,khớp
+Bảng 3.1,Mistral-7B-chat / 100%,Chi phí TB (10⁻³ USD/truy vấn),"0,046",0.04572428967,tuan02_do_phu_mo_hinh.csv: chi_phi_tb_usd,khớp
+Bảng 3.1,Mistral-7B-chat / 100%,Tổng chi phí (USD),"1,67",1.6687994,tuan02_do_phu_mo_hinh.csv: tong_chi_phi_usd,khớp
+Bảng 3.1,WizardLM-13B-V1.2 / 100%,Độ phủ,100,100,tuan02_do_phu_mo_hinh.csv: ty_le_phu,khớp
+Bảng 3.1,WizardLM-13B-V1.2 / 100%,Điểm TB,"0,431",0.4311,tuan02_do_phu_mo_hinh.csv: diem_tb,khớp
+Bảng 3.1,WizardLM-13B-V1.2 / 100%,Chi phí TB (10⁻³ USD/truy vấn),"0,073",0.07291440118,tuan02_do_phu_mo_hinh.csv: chi_phi_tb_usd,khớp
+Bảng 3.1,WizardLM-13B-V1.2 / 100%,Tổng chi phí (USD),"2,66",2.6611569,tuan02_do_phu_mo_hinh.csv: tong_chi_phi_usd,khớp
+Bảng 3.1,Mixtral-8x7B-chat (m_w) / 100%,Độ phủ,100,100,tuan02_do_phu_mo_hinh.csv: ty_le_phu,khớp
+Bảng 3.1,Mixtral-8x7B-chat (m_w) / 100%,Điểm TB,"0,547",0.5471,tuan02_do_phu_mo_hinh.csv: diem_tb,khớp
+Bảng 3.1,Mixtral-8x7B-chat (m_w) / 100%,Chi phí TB (10⁻³ USD/truy vấn),"0,135",0.1345798997,tuan02_do_phu_mo_hinh.csv: chi_phi_tb_usd,khớp
+Bảng 3.1,Mixtral-8x7B-chat (m_w) / 100%,Tổng chi phí (USD),"4,91",4.9117626,tuan02_do_phu_mo_hinh.csv: tong_chi_phi_usd,khớp
+Bảng 3.1,Code Llama-34B-instruct / 100%,Độ phủ,100,100,tuan02_do_phu_mo_hinh.csv: ty_le_phu,khớp
+Bảng 3.1,Code Llama-34B-instruct / 100%,Điểm TB,"0,202",0.2022,tuan02_do_phu_mo_hinh.csv: diem_tb,khớp
+Bảng 3.1,Code Llama-34B-instruct / 100%,Chi phí TB (10⁻³ USD/truy vấn),"0,172",0.1720487062,tuan02_do_phu_mo_hinh.csv: chi_phi_tb_usd,khớp
+Bảng 3.1,Code Llama-34B-instruct / 100%,Tổng chi phí (USD),"6,28",6.279261632,tuan02_do_phu_mo_hinh.csv: tong_chi_phi_usd,khớp
+Bảng 3.1,Yi-34B-Chat / 100%,Độ phủ,100,100,tuan02_do_phu_mo_hinh.csv: ty_le_phu,khớp
+Bảng 3.1,Yi-34B-Chat / 100%,Điểm TB,"0,647",0.6475,tuan02_do_phu_mo_hinh.csv: diem_tb,khớp
+Bảng 3.1,Yi-34B-Chat / 100%,Chi phí TB (10⁻³ USD/truy vấn),"0,186",0.1855222511,tuan02_do_phu_mo_hinh.csv: chi_phi_tb_usd,khớp
+Bảng 3.1,Yi-34B-Chat / 100%,Tổng chi phí (USD),"6,77",6.7710056,tuan02_do_phu_mo_hinh.csv: tong_chi_phi_usd,khớp
+Bảng 3.1,Llama-2-70B-chat / 100%,Độ phủ,100,100,tuan02_do_phu_mo_hinh.csv: ty_le_phu,khớp
+Bảng 3.1,Llama-2-70B-chat / 100%,Điểm TB,"0,329",0.3287,tuan02_do_phu_mo_hinh.csv: diem_tb,khớp
+Bảng 3.1,Llama-2-70B-chat / 100%,Chi phí TB (10⁻³ USD/truy vấn),"0,203",0.2026650218,tuan02_do_phu_mo_hinh.csv: chi_phi_tb_usd,khớp
+Bảng 3.1,Llama-2-70B-chat / 100%,Tổng chi phí (USD),"7,40",7.3966653,tuan02_do_phu_mo_hinh.csv: tong_chi_phi_usd,khớp
+Bảng 3.1,Claude Instant v1 / 100%,Độ phủ,100,100,tuan02_do_phu_mo_hinh.csv: ty_le_phu,khớp
+Bảng 3.1,Claude Instant v1 / 100%,Điểm TB,"0,598",0.5984,tuan02_do_phu_mo_hinh.csv: diem_tb,khớp
+Bảng 3.1,Claude Instant v1 / 100%,Chi phí TB (10⁻³ USD/truy vấn),"0,233",0.2329371291,tuan02_do_phu_mo_hinh.csv: chi_phi_tb_usd,khớp
+Bảng 3.1,Claude Instant v1 / 100%,Tổng chi phí (USD),"8,50",8.5015064,tuan02_do_phu_mo_hinh.csv: tong_chi_phi_usd,khớp
+Bảng 3.1,GPT-3.5-turbo-1106 / 100%,Độ phủ,100,100,tuan02_do_phu_mo_hinh.csv: ty_le_phu,khớp
+Bảng 3.1,GPT-3.5-turbo-1106 / 100%,Điểm TB,"0,619",0.6193,tuan02_do_phu_mo_hinh.csv: diem_tb,khớp
+Bảng 3.1,GPT-3.5-turbo-1106 / 100%,Chi phí TB (10⁻³ USD/truy vấn),"0,243",0.2432600488,tuan02_do_phu_mo_hinh.csv: chi_phi_tb_usd,khớp
+Bảng 3.1,GPT-3.5-turbo-1106 / 100%,Tổng chi phí (USD),"8,88",8.878262,tuan02_do_phu_mo_hinh.csv: tong_chi_phi_usd,khớp
+Bảng 3.1,Claude v1 / 100%,Độ phủ,100,100,tuan02_do_phu_mo_hinh.csv: ty_le_phu,khớp
+Bảng 3.1,Claude v1 / 100%,Điểm TB,"0,630",0.6301,tuan02_do_phu_mo_hinh.csv: diem_tb,khớp
+Bảng 3.1,Claude v1 / 100%,Chi phí TB (10⁻³ USD/truy vấn),"2,145",2.144655396,tuan02_do_phu_mo_hinh.csv: chi_phi_tb_usd,khớp
+Bảng 3.1,Claude v1 / 100%,Tổng chi phí (USD),"78,27",78.273488,tuan02_do_phu_mo_hinh.csv: tong_chi_phi_usd,khớp
+Bảng 3.1,Claude v2 / 100%,Độ phủ,100,100,tuan02_do_phu_mo_hinh.csv: ty_le_phu,khớp
+Bảng 3.1,Claude v2 / 100%,Điểm TB,"0,636",0.6358,tuan02_do_phu_mo_hinh.csv: diem_tb,khớp
+Bảng 3.1,Claude v2 / 100%,Chi phí TB (10⁻³ USD/truy vấn),"2,419",2.41860405,tuan02_do_phu_mo_hinh.csv: chi_phi_tb_usd,khớp
+Bảng 3.1,Claude v2 / 100%,Tổng chi phí (USD),"88,27",88.271792,tuan02_do_phu_mo_hinh.csv: tong_chi_phi_usd,khớp
+Bảng 3.1,GPT-4-1106-preview (m_s) / 100%,Độ phủ,100,100,tuan02_do_phu_mo_hinh.csv: ty_le_phu,khớp
+Bảng 3.1,GPT-4-1106-preview (m_s) / 100%,Điểm TB,"0,781",0.7814,tuan02_do_phu_mo_hinh.csv: diem_tb,khớp
+Bảng 3.1,GPT-4-1106-preview (m_s) / 100%,Chi phí TB (10⁻³ USD/truy vấn),"3,293",3.292752829,tuan02_do_phu_mo_hinh.csv: chi_phi_tb_usd,khớp
+Bảng 3.1,GPT-4-1106-preview (m_s) / 100%,Tổng chi phí (USD),"120,18",120.1756,tuan02_do_phu_mo_hinh.csv: tong_chi_phi_usd,khớp
+Bảng 3.2,MMLU / 14.042,Số truy vấn,14042,14042,tuan02_nhom_tac_vu.csv: so_prompt,khớp
+Bảng 3.2,MMLU / 14.042,Số tác vụ,57,57,tuan02_nhom_tac_vu.csv: so_tac_vu,khớp
+Bảng 3.2,MMLU / 14.042,Development,9869,9869,tuan02_nhom_tac_vu.csv: dev,khớp
+Bảng 3.2,MMLU / 14.042,Test,4173,4173,tuan02_nhom_tac_vu.csv: test,khớp
+Bảng 3.2,HellaSwag / 10.042,Số truy vấn,10042,10042,tuan02_nhom_tac_vu.csv: so_prompt,khớp
+Bảng 3.2,HellaSwag / 10.042,Số tác vụ,1,1,tuan02_nhom_tac_vu.csv: so_tac_vu,khớp
+Bảng 3.2,HellaSwag / 10.042,Development,7011,7011,tuan02_nhom_tac_vu.csv: dev,khớp
+Bảng 3.2,HellaSwag / 10.042,Test,3031,3031,tuan02_nhom_tac_vu.csv: test,khớp
+Bảng 3.2,GSM8K / 7.450,Số truy vấn,7450,7450,tuan02_nhom_tac_vu.csv: so_prompt,khớp
+Bảng 3.2,GSM8K / 7.450,Số tác vụ,1,1,tuan02_nhom_tac_vu.csv: so_tac_vu,khớp
+Bảng 3.2,GSM8K / 7.450,Development,5219,5219,tuan02_nhom_tac_vu.csv: dev,khớp
+Bảng 3.2,GSM8K / 7.450,Test,2231,2231,tuan02_nhom_tac_vu.csv: test,khớp
+Bảng 3.2,ARC-Challenge / 1.470,Số truy vấn,1470,1470,tuan02_nhom_tac_vu.csv: so_prompt,khớp
+Bảng 3.2,ARC-Challenge / 1.470,Số tác vụ,1,1,tuan02_nhom_tac_vu.csv: so_tac_vu,khớp
+Bảng 3.2,ARC-Challenge / 1.470,Development,1003,1003,tuan02_nhom_tac_vu.csv: dev,khớp
+Bảng 3.2,ARC-Challenge / 1.470,Test,467,467,tuan02_nhom_tac_vu.csv: test,khớp
+Bảng 3.2,Winogrande / 1.267,Số truy vấn,1267,1267,tuan02_nhom_tac_vu.csv: so_prompt,khớp
+Bảng 3.2,Winogrande / 1.267,Số tác vụ,1,1,tuan02_nhom_tac_vu.csv: so_tac_vu,khớp
+Bảng 3.2,Winogrande / 1.267,Development,875,875,tuan02_nhom_tac_vu.csv: dev,khớp
+Bảng 3.2,Winogrande / 1.267,Test,392,392,tuan02_nhom_tac_vu.csv: test,khớp
+Bảng 3.2,MBPP / 427,Số truy vấn,427,427,tuan02_nhom_tac_vu.csv: so_prompt,khớp
+Bảng 3.2,MBPP / 427,Số tác vụ,1,1,tuan02_nhom_tac_vu.csv: so_tac_vu,khớp
+Bảng 3.2,MBPP / 427,Development,299,299,tuan02_nhom_tac_vu.csv: dev,khớp
+Bảng 3.2,MBPP / 427,Test,128,128,tuan02_nhom_tac_vu.csv: test,khớp
+Bảng 3.2,MT-Bench / 80,Số truy vấn,80,80,tuan02_nhom_tac_vu.csv: so_prompt,khớp
+Bảng 3.2,MT-Bench / 80,Số tác vụ,3,3,tuan02_nhom_tac_vu.csv: so_tac_vu,khớp
+Bảng 3.2,MT-Bench / 80,Development,60,60,tuan02_nhom_tac_vu.csv: dev,khớp
+Bảng 3.2,MT-Bench / 80,Test,20,20,tuan02_nhom_tac_vu.csv: test,khớp
+Bảng 3.2,Cộng 7 bộ / 34.778,Số truy vấn,34778,34778,tuan02_nhom_tac_vu.csv: so_prompt,khớp
+Bảng 3.2,Cộng 7 bộ / 34.778,Số tác vụ,65,65,tuan02_nhom_tac_vu.csv: so_tac_vu,khớp
+Bảng 3.2,Cộng 7 bộ / 34.778,Development,24336,24336,tuan02_nhom_tac_vu.csv: dev,khớp
+Bảng 3.2,Cộng 7 bộ / 34.778,Test,10442,10442,tuan02_nhom_tac_vu.csv: test,khớp
+Bảng 3.2,Khác (không dùng) / 1.719,Số truy vấn,1719,1719,tuan02_nhom_tac_vu.csv: so_prompt,khớp
+Bảng 3.2,Khác (không dùng) / 1.719,Số tác vụ,21,21,tuan02_nhom_tac_vu.csv: so_tac_vu,khớp
+Bảng 3.2,Khác (không dùng) / 1.719,Development,1208,1208,tuan02_nhom_tac_vu.csv: dev,khớp
+Bảng 3.2,Khác (không dùng) / 1.719,Test,511,511,tuan02_nhom_tac_vu.csv: test,khớp
+Bảng 3.3,ARC-Challenge / 1.003,n,1003,1003,tuan02_cap_mo_hinh_dev.csv: n,khớp
+Bảng 3.3,ARC-Challenge / 1.003,Điểm GPT-4,"0,964",0.964108,tuan02_cap_mo_hinh_dev.csv: diem_manh,khớp
+Bảng 3.3,ARC-Challenge / 1.003,Điểm Mixtral,"0,835",0.835494,tuan02_cap_mo_hinh_dev.csv: diem_yeu,khớp
+Bảng 3.3,ARC-Challenge / 1.003,Chi phí GPT-4 / Mixtral,"17,1",17.057665,tuan02_cap_mo_hinh_dev.csv: ty_le_cp,khớp
+Bảng 3.3,ARC-Challenge / 1.003,Mixtral không kém,"86,4",86.4407,tuan02_cap_mo_hinh_dev.csv: yeu_khong_kem,khớp
+Bảng 3.3,ARC-Challenge / 1.003,Oracle,"0,971",0.971087,tuan02_cap_mo_hinh_dev.csv: oracle_diem,khớp
+Bảng 3.3,GSM8K / 5.219,n,5219,5219,tuan02_cap_mo_hinh_dev.csv: n,khớp
+Bảng 3.3,GSM8K / 5.219,Điểm GPT-4,"0,661",0.66119,tuan02_cap_mo_hinh_dev.csv: diem_manh,khớp
+Bảng 3.3,GSM8K / 5.219,Điểm Mixtral,"0,520",0.520406,tuan02_cap_mo_hinh_dev.csv: diem_yeu,khớp
+Bảng 3.3,GSM8K / 5.219,Chi phí GPT-4 / Mixtral,"32,3",32.298747,tuan02_cap_mo_hinh_dev.csv: ty_le_cp,khớp
+Bảng 3.3,GSM8K / 5.219,Mixtral không kém,"55,9",55.8536,tuan02_cap_mo_hinh_dev.csv: yeu_khong_kem,khớp
+Bảng 3.3,GSM8K / 5.219,Oracle,"0,696",0.696015,tuan02_cap_mo_hinh_dev.csv: oracle_diem,khớp
+Bảng 3.3,HellaSwag / 7.011,n,7011,7011,tuan02_cap_mo_hinh_dev.csv: n,khớp
+Bảng 3.3,HellaSwag / 7.011,Điểm GPT-4,"0,839",0.838825,tuan02_cap_mo_hinh_dev.csv: diem_manh,khớp
+Bảng 3.3,HellaSwag / 7.011,Điểm Mixtral,"0,417",0.416916,tuan02_cap_mo_hinh_dev.csv: diem_yeu,khớp
+Bảng 3.3,HellaSwag / 7.011,Chi phí GPT-4 / Mixtral,"16,8",16.849836,tuan02_cap_mo_hinh_dev.csv: ty_le_cp,khớp
+Bảng 3.3,HellaSwag / 7.011,Mixtral không kém,"54,5",54.5286,tuan02_cap_mo_hinh_dev.csv: yeu_khong_kem,khớp
+Bảng 3.3,HellaSwag / 7.011,Oracle,"0,872",0.87163,tuan02_cap_mo_hinh_dev.csv: oracle_diem,khớp
+Bảng 3.3,MBPP / 299,n,299,299,tuan02_cap_mo_hinh_dev.csv: n,khớp
+Bảng 3.3,MBPP / 299,Điểm GPT-4,"0,682",0.682274,tuan02_cap_mo_hinh_dev.csv: diem_manh,khớp
+Bảng 3.3,MBPP / 299,Điểm Mixtral,"0,542",0.541806,tuan02_cap_mo_hinh_dev.csv: diem_yeu,khớp
+Bảng 3.3,MBPP / 299,Chi phí GPT-4 / Mixtral,"53,7",53.680387,tuan02_cap_mo_hinh_dev.csv: ty_le_cp,khớp
+Bảng 3.3,MBPP / 299,Mixtral không kém,"78,3",78.2609,tuan02_cap_mo_hinh_dev.csv: yeu_khong_kem,khớp
+Bảng 3.3,MBPP / 299,Oracle,"0,759",0.759197,tuan02_cap_mo_hinh_dev.csv: oracle_diem,khớp
+Bảng 3.3,MMLU / 9.869,n,9869,9869,tuan02_cap_mo_hinh_dev.csv: n,khớp
+Bảng 3.3,MMLU / 9.869,Điểm GPT-4,"0,811",0.811024,tuan02_cap_mo_hinh_dev.csv: diem_manh,khớp
+Bảng 3.3,MMLU / 9.869,Điểm Mixtral,"0,636",0.635525,tuan02_cap_mo_hinh_dev.csv: diem_yeu,khớp
+Bảng 3.3,MMLU / 9.869,Chi phí GPT-4 / Mixtral,"16,9",16.865342,tuan02_cap_mo_hinh_dev.csv: ty_le_cp,khớp
+Bảng 3.3,MMLU / 9.869,Mixtral không kém,"78,5",78.5287,tuan02_cap_mo_hinh_dev.csv: yeu_khong_kem,khớp
+Bảng 3.3,MMLU / 9.869,Oracle,"0,850",0.850238,tuan02_cap_mo_hinh_dev.csv: oracle_diem,khớp
+Bảng 3.3,MT-Bench / 60,n,60,60,tuan02_cap_mo_hinh_dev.csv: n,khớp
+Bảng 3.3,MT-Bench / 60,Điểm GPT-4,"0,822",0.821667,tuan02_cap_mo_hinh_dev.csv: diem_manh,khớp
+Bảng 3.3,MT-Bench / 60,Điểm Mixtral,"0,655",0.655,tuan02_cap_mo_hinh_dev.csv: diem_yeu,khớp
+Bảng 3.3,MT-Bench / 60,Chi phí GPT-4 / Mixtral,"58,8",58.786221,tuan02_cap_mo_hinh_dev.csv: ty_le_cp,khớp
+Bảng 3.3,MT-Bench / 60,Mixtral không kém,"60,0",60,tuan02_cap_mo_hinh_dev.csv: yeu_khong_kem,khớp
+Bảng 3.3,MT-Bench / 60,Oracle,"0,828",0.828333,tuan02_cap_mo_hinh_dev.csv: oracle_diem,khớp
+Bảng 3.3,Winogrande / 875,n,875,875,tuan02_cap_mo_hinh_dev.csv: n,khớp
+Bảng 3.3,Winogrande / 875,Điểm GPT-4,"0,818",0.818286,tuan02_cap_mo_hinh_dev.csv: diem_manh,khớp
+Bảng 3.3,Winogrande / 875,Điểm Mixtral,"0,542",0.541714,tuan02_cap_mo_hinh_dev.csv: diem_yeu,khớp
+Bảng 3.3,Winogrande / 875,Chi phí GPT-4 / Mixtral,"17,6",17.56365,tuan02_cap_mo_hinh_dev.csv: ty_le_cp,khớp
+Bảng 3.3,Winogrande / 875,Mixtral không kém,"64,0",64,tuan02_cap_mo_hinh_dev.csv: yeu_khong_kem,khớp
+Bảng 3.3,Winogrande / 875,Oracle,"0,902",0.901714,tuan02_cap_mo_hinh_dev.csv: oracle_diem,khớp
+Bảng 3.3,Cộng 7 bộ / 24.336,n,24336,24336,tuan02_cap_mo_hinh_dev.csv: n,khớp
+Bảng 3.3,Cộng 7 bộ / 24.336,Điểm GPT-4,"0,792",0.791915,tuan02_cap_mo_hinh_dev.csv: diem_manh,khớp
+Bảng 3.3,Cộng 7 bộ / 24.336,Điểm Mixtral,"0,552",0.551623,tuan02_cap_mo_hinh_dev.csv: diem_yeu,khớp
+Bảng 3.3,Cộng 7 bộ / 24.336,Chi phí GPT-4 / Mixtral,"24,3",24.271584,tuan02_cap_mo_hinh_dev.csv: ty_le_cp,khớp
+Bảng 3.3,Cộng 7 bộ / 24.336,Mixtral không kém,"66,5",66.5064,tuan02_cap_mo_hinh_dev.csv: yeu_khong_kem,khớp
+Bảng 3.3,Cộng 7 bộ / 24.336,Oracle,"0,829",0.828986,tuan02_cap_mo_hinh_dev.csv: oracle_diem,khớp
+Bảng 3.4,"GPT-4-1106-preview / 194,8 / 51,6",Token vào / ra TB,"194,8",194.7773669,"tuan03_kiem_tra_chi_phi.csv: token_vao_tb, token_ra_tb",khớp
+Bảng 3.4,"GPT-4-1106-preview / 194,8 / 51,6",Token vào / ra TB,"51,6",51.56348619,"tuan03_kiem_tra_chi_phi.csv: token_vao_tb, token_ra_tb",khớp
+Bảng 3.4,"GPT-4-1106-preview / 194,8 / 51,6","Đơn giá ngầm định (USD/1M token, vào / ra)","9,38",9.381251352,"tuan03_kiem_tra_chi_phi.csv: don_gia_vao_ngam_dinh, don_gia_ra_ngam_dinh",khớp
+Bảng 3.4,"GPT-4-1106-preview / 194,8 / 51,6","Đơn giá ngầm định (USD/1M token, vào / ra)","28,28",28.28324303,"tuan03_kiem_tra_chi_phi.csv: don_gia_vao_ngam_dinh, don_gia_ra_ngam_dinh",khớp
+Bảng 3.4,"GPT-4-1106-preview / 194,8 / 51,6",R²,"0,9994",0.9994121472,tuan03_kiem_tra_chi_phi.csv: R2,khớp
+Bảng 3.4,"GPT-4-1106-preview / 194,8 / 51,6",Tổng chi phí benchmark / ước tính,"0,93",0.9342243284,tuan03_kiem_tra_chi_phi.csv: ty_le_tong_cp_benchmark_tren_uoc_tinh,khớp
+Bảng 3.4,"Mixtral-8x7B-chat / 194,8 / 42,3",Token vào / ra TB,"194,8",194.7773669,"tuan03_kiem_tra_chi_phi.csv: token_vao_tb, token_ra_tb",khớp
+Bảng 3.4,"Mixtral-8x7B-chat / 194,8 / 42,3",Token vào / ra TB,"42,3",42.32482742,"tuan03_kiem_tra_chi_phi.csv: token_vao_tb, token_ra_tb",khớp
+Bảng 3.4,"Mixtral-8x7B-chat / 194,8 / 42,3","Đơn giá ngầm định (USD/1M token, vào / ra)","0,571",0.5711871028,"tuan03_kiem_tra_chi_phi.csv: don_gia_vao_ngam_dinh, don_gia_ra_ngam_dinh",khớp
+Bảng 3.4,"Mixtral-8x7B-chat / 194,8 / 42,3","Đơn giá ngầm định (USD/1M token, vào / ra)","0,567",0.5666893855,"tuan03_kiem_tra_chi_phi.csv: don_gia_vao_ngam_dinh, don_gia_ra_ngam_dinh",khớp
+Bảng 3.4,"Mixtral-8x7B-chat / 194,8 / 42,3",R²,"0,9992",0.9992402312,tuan03_kiem_tra_chi_phi.csv: R2,khớp
+Bảng 3.4,"Mixtral-8x7B-chat / 194,8 / 42,3",Tổng chi phí benchmark / ước tính,"0,95",0.9455259068,tuan03_kiem_tra_chi_phi.csv: ty_le_tong_cp_benchmark_tren_uoc_tinh,khớp
+Bảng 3.5,"B0 – luôn Mixtral / 0,552 [0,546; 0,557]",Điểm TB [CI 95%],"0,552",0.5516231098,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.5,"B0 – luôn Mixtral / 0,552 [0,546; 0,557]",Điểm TB [CI 95%],"0,546",0.5459387841,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.5,"B0 – luôn Mixtral / 0,552 [0,546; 0,557]",Điểm TB [CI 95%],"0,557",0.5572522189,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.5,"B0 – luôn Mixtral / 0,552 [0,546; 0,557]",Chi phí TB (10⁻³ USD/truy vấn),"0,135",0.1345117604,tuan03_baseline_dev.csv: chi_phi_tb_usd,khớp
+Bảng 3.5,"B0 – luôn Mixtral / 0,552 [0,546; 0,557]",Tỷ lệ gọi GPT-4,"0,0",0,tuan03_baseline_dev.csv: ty_le_goi_manh,khớp
+Bảng 3.5,"B0 – luôn Mixtral / 0,552 [0,546; 0,557]",Tiết kiệm so với B1,"95,9",95.8799557,tuan03_baseline_dev.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.5,"B0 – luôn Mixtral / 0,552 [0,546; 0,557]",PGR,"0,000",0,tuan03_baseline_dev.csv: PGR,khớp
+Bảng 3.5,"B1 – luôn GPT-4 / 0,792 [0,788; 0,796]",Điểm TB [CI 95%],"0,792",0.7919152696,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.5,"B1 – luôn GPT-4 / 0,792 [0,788; 0,796]",Điểm TB [CI 95%],"0,788",0.7875443273,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.5,"B1 – luôn GPT-4 / 0,792 [0,788; 0,796]",Điểm TB [CI 95%],"0,796",0.796175676,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.5,"B1 – luôn GPT-4 / 0,792 [0,788; 0,796]",Chi phí TB (10⁻³ USD/truy vấn),"3,265",3.264813445,tuan03_baseline_dev.csv: chi_phi_tb_usd,khớp
+Bảng 3.5,"B1 – luôn GPT-4 / 0,792 [0,788; 0,796]",Tỷ lệ gọi GPT-4,"100,0",100,tuan03_baseline_dev.csv: ty_le_goi_manh,khớp
+Bảng 3.5,"B1 – luôn GPT-4 / 0,792 [0,788; 0,796]",Tiết kiệm so với B1,"0,0",0,tuan03_baseline_dev.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.5,"B1 – luôn GPT-4 / 0,792 [0,788; 0,796]",PGR,"1,000",1,tuan03_baseline_dev.csv: PGR,khớp
+Bảng 3.5,"B2 – ngẫu nhiên, p = 0,5 (seed 42) / 0,671 [0,666; 0,677]",Điểm TB [CI 95%],"0,671",0.6713182117,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.5,"B2 – ngẫu nhiên, p = 0,5 (seed 42) / 0,671 [0,666; 0,677]",Điểm TB [CI 95%],"0,666",0.6661693582,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.5,"B2 – ngẫu nhiên, p = 0,5 (seed 42) / 0,671 [0,666; 0,677]",Điểm TB [CI 95%],"0,677",0.6767209073,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.5,"B2 – ngẫu nhiên, p = 0,5 (seed 42) / 0,671 [0,666; 0,677]",Chi phí TB (10⁻³ USD/truy vấn),"1,717",1.716822428,tuan03_baseline_dev.csv: chi_phi_tb_usd,khớp
+Bảng 3.5,"B2 – ngẫu nhiên, p = 0,5 (seed 42) / 0,671 [0,666; 0,677]",Tỷ lệ gọi GPT-4,"49,7",49.74112426,tuan03_baseline_dev.csv: ty_le_goi_manh,khớp
+Bảng 3.5,"B2 – ngẫu nhiên, p = 0,5 (seed 42) / 0,671 [0,666; 0,677]",Tiết kiệm so với B1,"47,4",47.41437891,tuan03_baseline_dev.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.5,"B2 – ngẫu nhiên, p = 0,5 (seed 42) / 0,671 [0,666; 0,677]",PGR,"0,498",0.4981232098,tuan03_baseline_dev.csv: PGR,khớp
+Bảng 3.5,"Oracle (tham chiếu) / 0,829 [0,825; 0,833]",Điểm TB [CI 95%],"0,829",0.8289858646,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.5,"Oracle (tham chiếu) / 0,829 [0,825; 0,833]",Điểm TB [CI 95%],"0,825",0.8249462216,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.5,"Oracle (tham chiếu) / 0,829 [0,825; 0,833]",Điểm TB [CI 95%],"0,833",0.8330931028,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.5,"Oracle (tham chiếu) / 0,829 [0,825; 0,833]",Chi phí TB (10⁻³ USD/truy vấn),"1,410",1.409670998,tuan03_baseline_dev.csv: chi_phi_tb_usd,khớp
+Bảng 3.5,"Oracle (tham chiếu) / 0,829 [0,825; 0,833]",Tỷ lệ gọi GPT-4,"33,5",33.49358974,tuan03_baseline_dev.csv: ty_le_goi_manh,khớp
+Bảng 3.5,"Oracle (tham chiếu) / 0,829 [0,825; 0,833]",Tiết kiệm so với B1,"56,8",56.82231094,tuan03_baseline_dev.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.5,"Oracle (tham chiếu) / 0,829 [0,825; 0,833]",PGR,"1,154",1.154273011,tuan03_baseline_dev.csv: PGR,khớp
+Bảng 3.6,"0,0 / 0,00%",Tỷ lệ gọi GPT-4 (TB),"0,00",0,tuan03_b2_quet_p.csv: ty_le_goi_manh_tb,khớp
+Bảng 3.6,"0,0 / 0,00%",Điểm TB ± SD,"0,5516",0.5516231098,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,0 / 0,00%",Điểm TB ± SD,"0,0000",0,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,0 / 0,00%",Điểm lý thuyết,"0,5516",0.5516231098,tuan03_b2_quet_p.csv: diem_ly_thuyet,khớp
+Bảng 3.6,"0,0 / 0,00%",Chi phí TB (10⁻³ USD),"0,135",0.1345117604,tuan03_b2_quet_p.csv: cp_tb_usd,khớp
+Bảng 3.6,"0,0 / 0,00%",Tiết kiệm so với B1,"95,9",95.8799557,tuan03_b2_quet_p.csv: tiet_kiem_tb,khớp
+Bảng 3.6,"0,1 / 9,99%",Tỷ lệ gọi GPT-4 (TB),"9,99",9.99112426,tuan03_b2_quet_p.csv: ty_le_goi_manh_tb,khớp
+Bảng 3.6,"0,1 / 9,99%",Điểm TB ± SD,"0,5757",0.5756537332,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,1 / 9,99%",Điểm TB ± SD,"0,0010",0.001004803545,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,1 / 9,99%",Điểm lý thuyết,"0,5757",0.5756523258,tuan03_b2_quet_p.csv: diem_ly_thuyet,khớp
+Bảng 3.6,"0,1 / 9,99%",Lệch chuẩn hóa (z),"0,02",0.01980820939,tuan03_b2_quet_p.csv: lech_diem_chuan_hoa,khớp
+Bảng 3.6,"0,1 / 9,99%",Chi phí TB (10⁻³ USD),"0,447",0.446894491,tuan03_b2_quet_p.csv: cp_tb_usd,khớp
+Bảng 3.6,"0,1 / 9,99%",Tiết kiệm so với B1,"86,3",86.3117909,tuan03_b2_quet_p.csv: tiet_kiem_tb,khớp
+Bảng 3.6,"0,2 / 19,99%",Tỷ lệ gọi GPT-4 (TB),"19,99",19.99036407,tuan03_b2_quet_p.csv: ty_le_goi_manh_tb,khớp
+Bảng 3.6,"0,2 / 19,99%",Điểm TB ± SD,"0,5997",0.5996784702,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,2 / 19,99%",Điểm TB ± SD,"0,0014",0.001356639703,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,2 / 19,99%",Điểm lý thuyết,"0,5997",0.5996815417,tuan03_b2_quet_p.csv: diem_ly_thuyet,khớp
+Bảng 3.6,"0,2 / 19,99%",Lệch chuẩn hóa (z),"-0,03",-0.03201934734,tuan03_b2_quet_p.csv: lech_diem_chuan_hoa,khớp
+Bảng 3.6,"0,2 / 19,99%",Chi phí TB (10⁻³ USD),"0,760",0.759626659,tuan03_b2_quet_p.csv: cp_tb_usd,khớp
+Bảng 3.6,"0,2 / 19,99%",Tiết kiệm so với B1,"76,7",76.73292298,tuan03_b2_quet_p.csv: tiet_kiem_tb,khớp
+Bảng 3.6,"0,3 / 29,97%",Tỷ lệ gọi GPT-4 (TB),"29,97",29.9706813,tuan03_b2_quet_p.csv: ty_le_goi_manh_tb,khớp
+Bảng 3.6,"0,3 / 29,97%",Điểm TB ± SD,"0,6237",0.6236755835,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,3 / 29,97%",Điểm TB ± SD,"0,0016",0.001557042512,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,3 / 29,97%",Điểm lý thuyết,"0,6237",0.6237107577,tuan03_b2_quet_p.csv: diem_ly_thuyet,khớp
+Bảng 3.6,"0,3 / 29,97%",Lệch chuẩn hóa (z),"-0,32",-0.3194766307,tuan03_b2_quet_p.csv: lech_diem_chuan_hoa,khớp
+Bảng 3.6,"0,3 / 29,97%",Chi phí TB (10⁻³ USD),"1,073",1.07269463,tuan03_b2_quet_p.csv: cp_tb_usd,khớp
+Bảng 3.6,"0,3 / 29,97%",Tiết kiệm so với B1,"67,1",67.14376952,tuan03_b2_quet_p.csv: tiet_kiem_tb,khớp
+Bảng 3.6,"0,4 / 39,95%",Tỷ lệ gọi GPT-4 (TB),"39,95",39.9541831,tuan03_b2_quet_p.csv: ty_le_goi_manh_tb,khớp
+Bảng 3.6,"0,4 / 39,95%",Điểm TB ± SD,"0,6477",0.6476902942,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,4 / 39,95%",Điểm TB ± SD,"0,0016",0.001588919968,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,4 / 39,95%",Điểm lý thuyết,"0,6477",0.6477399737,tuan03_b2_quet_p.csv: diem_ly_thuyet,khớp
+Bảng 3.6,"0,4 / 39,95%",Lệch chuẩn hóa (z),"-0,44",-0.4421708201,tuan03_b2_quet_p.csv: lech_diem_chuan_hoa,khớp
+Bảng 3.6,"0,4 / 39,95%",Chi phí TB (10⁻³ USD),"1,385",1.384544408,tuan03_b2_quet_p.csv: cp_tb_usd,khớp
+Bảng 3.6,"0,4 / 39,95%",Tiết kiệm so với B1,"57,6",57.59192886,tuan03_b2_quet_p.csv: tiet_kiem_tb,khớp
+Bảng 3.6,"0,5 / 49,96%",Tỷ lệ gọi GPT-4 (TB),"49,96",49.95555966,tuan03_b2_quet_p.csv: ty_le_goi_manh_tb,khớp
+Bảng 3.6,"0,5 / 49,96%",Điểm TB ± SD,"0,6717",0.6717058062,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,5 / 49,96%",Điểm TB ± SD,"0,0017",0.001711225571,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,5 / 49,96%",Điểm lý thuyết,"0,6718",0.6717691897,tuan03_b2_quet_p.csv: diem_ly_thuyet,khớp
+Bảng 3.6,"0,5 / 49,96%",Lệch chuẩn hóa (z),"-0,52",-0.5238219737,tuan03_b2_quet_p.csv: lech_diem_chuan_hoa,khớp
+Bảng 3.6,"0,5 / 49,96%",Chi phí TB (10⁻³ USD),"1,698",1.697779688,tuan03_b2_quet_p.csv: cp_tb_usd,khớp
+Bảng 3.6,"0,5 / 49,96%",Tiết kiệm so với B1,"48,0",47.9976508,tuan03_b2_quet_p.csv: tiet_kiem_tb,khớp
+Bảng 3.6,"0,6 / 59,94%",Tỷ lệ gọi GPT-4 (TB),"59,94",59.93961621,tuan03_b2_quet_p.csv: ty_le_goi_manh_tb,khớp
+Bảng 3.6,"0,6 / 59,94%",Điểm TB ± SD,"0,6957",0.6956968791,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,6 / 59,94%",Điểm TB ± SD,"0,0016",0.001638448864,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,6 / 59,94%",Điểm lý thuyết,"0,6958",0.6957984057,tuan03_b2_quet_p.csv: diem_ly_thuyet,khớp
+Bảng 3.6,"0,6 / 59,94%",Lệch chuẩn hóa (z),"-0,88",-0.8763179621,tuan03_b2_quet_p.csv: lech_diem_chuan_hoa,khớp
+Bảng 3.6,"0,6 / 59,94%",Chi phí TB (10⁻³ USD),"2,011",2.010674456,tuan03_b2_quet_p.csv: cp_tb_usd,khớp
+Bảng 3.6,"0,6 / 59,94%",Tiết kiệm so với B1,"38,4",38.4138025,tuan03_b2_quet_p.csv: tiet_kiem_tb,khớp
+Bảng 3.6,"0,7 / 69,95%",Tỷ lệ gọi GPT-4 (TB),"69,95",69.95182035,tuan03_b2_quet_p.csv: ty_le_goi_manh_tb,khớp
+Bảng 3.6,"0,7 / 69,95%",Điểm TB ± SD,"0,7198",0.7197790002,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,7 / 69,95%",Điểm TB ± SD,"0,0016",0.001582172394,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,7 / 69,95%",Điểm lý thuyết,"0,7198",0.7198276216,tuan03_b2_quet_p.csv: diem_ly_thuyet,khớp
+Bảng 3.6,"0,7 / 69,95%",Lệch chuẩn hóa (z),"-0,43",-0.4345987888,tuan03_b2_quet_p.csv: lech_diem_chuan_hoa,khớp
+Bảng 3.6,"0,7 / 69,95%",Chi phí TB (10⁻³ USD),"2,324",2.323998382,tuan03_b2_quet_p.csv: cp_tb_usd,khớp
+Bảng 3.6,"0,7 / 69,95%",Tiết kiệm so với B1,"28,8",28.81680925,tuan03_b2_quet_p.csv: tiet_kiem_tb,khớp
+Bảng 3.6,"0,8 / 79,97%",Tỷ lệ gọi GPT-4 (TB),"79,97",79.97287968,tuan03_b2_quet_p.csv: ty_le_goi_manh_tb,khớp
+Bảng 3.6,"0,8 / 79,97%",Điểm TB ± SD,"0,7438",0.743814534,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,8 / 79,97%",Điểm TB ± SD,"0,0014",0.001414139041,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,8 / 79,97%",Điểm lý thuyết,"0,7439",0.7438568376,tuan03_b2_quet_p.csv: diem_ly_thuyet,khớp
+Bảng 3.6,"0,8 / 79,97%",Lệch chuẩn hóa (z),"-0,42",-0.4230581244,tuan03_b2_quet_p.csv: lech_diem_chuan_hoa,khớp
+Bảng 3.6,"0,8 / 79,97%",Chi phí TB (10⁻³ USD),"2,638",2.638098153,tuan03_b2_quet_p.csv: cp_tb_usd,khớp
+Bảng 3.6,"0,8 / 79,97%",Tiết kiệm so với B1,"19,2",19.19605218,tuan03_b2_quet_p.csv: tiet_kiem_tb,khớp
+Bảng 3.6,"0,9 / 90,00%",Tỷ lệ gọi GPT-4 (TB),"90,00",89.9976167,tuan03_b2_quet_p.csv: ty_le_goi_manh_tb,khớp
+Bảng 3.6,"0,9 / 90,00%",Điểm TB ± SD,"0,7679",0.7679250185,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,9 / 90,00%",Điểm TB ± SD,"0,0011",0.001089747385,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"0,9 / 90,00%",Điểm lý thuyết,"0,7679",0.7678860536,tuan03_b2_quet_p.csv: diem_ly_thuyet,khớp
+Bảng 3.6,"0,9 / 90,00%",Lệch chuẩn hóa (z),"0,51",0.5056649097,tuan03_b2_quet_p.csv: lech_diem_chuan_hoa,khớp
+Bảng 3.6,"0,9 / 90,00%",Chi phí TB (10⁻³ USD),"2,951",2.951171584,tuan03_b2_quet_p.csv: cp_tb_usd,khớp
+Bảng 3.6,"0,9 / 90,00%",Tiết kiệm so với B1,"9,6",9.606731497,tuan03_b2_quet_p.csv: tiet_kiem_tb,khớp
+Bảng 3.6,"1,0 / 100,00%",Tỷ lệ gọi GPT-4 (TB),"100,00",100,tuan03_b2_quet_p.csv: ty_le_goi_manh_tb,khớp
+Bảng 3.6,"1,0 / 100,00%",Điểm TB ± SD,"0,7919",0.7919152696,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"1,0 / 100,00%",Điểm TB ± SD,"0,0000",1.113009034e-16,"tuan03_b2_quet_p.csv: diem_tb, diem_sd",khớp
+Bảng 3.6,"1,0 / 100,00%",Điểm lý thuyết,"0,7919",0.7919152696,tuan03_b2_quet_p.csv: diem_ly_thuyet,khớp
+Bảng 3.6,"1,0 / 100,00%",Chi phí TB (10⁻³ USD),"3,265",3.264813445,tuan03_b2_quet_p.csv: cp_tb_usd,khớp
+Bảng 3.6,"1,0 / 100,00%",Tiết kiệm so với B1,"0,0",0,tuan03_b2_quet_p.csv: tiet_kiem_tb,khớp
+Bảng 3.7,MMLU / 9.869,n,9869,9869,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: n",khớp
+Bảng 3.7,MMLU / 9.869,Điểm B0,"0,636",0.6355253825,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B0",khớp
+Bảng 3.7,MMLU / 9.869,Điểm B1,"0,811",0.8110244199,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B1",khớp
+Bảng 3.7,MMLU / 9.869,Chênh lệch,"0,175",0.1754990374,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: chenh_diem",khớp
+Bảng 3.7,MMLU / 9.869,Chi phí B1 (10⁻³ USD),"1,434",1.433710609,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: cp_B1_usd",khớp
+Bảng 3.7,MMLU / 9.869,Tỷ lệ chi phí B1/B0,"16,9",16.86534202,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_le_cp",khớp
+Bảng 3.7,MMLU / 9.869,Tỷ trọng chi phí B1,"17,8",17.80848935,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_trong_chi_phi_B1",khớp
+Bảng 3.7,HellaSwag / 7.011,n,7011,7011,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: n",khớp
+Bảng 3.7,HellaSwag / 7.011,Điểm B0,"0,417",0.4169162744,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B0",khớp
+Bảng 3.7,HellaSwag / 7.011,Điểm B1,"0,839",0.838824704,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B1",khớp
+Bảng 3.7,HellaSwag / 7.011,Chênh lệch,"0,422",0.4219084296,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: chenh_diem",khớp
+Bảng 3.7,HellaSwag / 7.011,Chi phí B1 (10⁻³ USD),"2,158",2.15772643,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: cp_B1_usd",khớp
+Bảng 3.7,HellaSwag / 7.011,Tỷ lệ chi phí B1/B0,"16,8",16.84983619,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_le_cp",khớp
+Bảng 3.7,HellaSwag / 7.011,Tỷ trọng chi phí B1,"19,0",19.04008055,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_trong_chi_phi_B1",khớp
+Bảng 3.7,GSM8K / 5.219,n,5219,5219,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: n",khớp
+Bảng 3.7,GSM8K / 5.219,Điểm B0,"0,520",0.5204062081,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B0",khớp
+Bảng 3.7,GSM8K / 5.219,Điểm B1,"0,661",0.6611898831,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B1",khớp
+Bảng 3.7,GSM8K / 5.219,Chênh lệch,"0,141",0.140783675,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: chenh_diem",khớp
+Bảng 3.7,GSM8K / 5.219,Chi phí B1 (10⁻³ USD),"8,538",8.538175896,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: cp_B1_usd",khớp
+Bảng 3.7,GSM8K / 5.219,Tỷ lệ chi phí B1/B0,"32,3",32.29874685,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_le_cp",khớp
+Bảng 3.7,GSM8K / 5.219,Tỷ trọng chi phí B1,"56,1",56.08475504,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_trong_chi_phi_B1",khớp
+Bảng 3.7,ARC-Challenge / 1.003,n,1003,1003,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: n",khớp
+Bảng 3.7,ARC-Challenge / 1.003,Điểm B0,"0,835",0.8354935194,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B0",khớp
+Bảng 3.7,ARC-Challenge / 1.003,Điểm B1,"0,964",0.964107677,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B1",khớp
+Bảng 3.7,ARC-Challenge / 1.003,Chênh lệch,"0,129",0.1286141575,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: chenh_diem",khớp
+Bảng 3.7,ARC-Challenge / 1.003,Chi phí B1 (10⁻³ USD),"0,915",0.9151445663,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: cp_B1_usd",khớp
+Bảng 3.7,ARC-Challenge / 1.003,Tỷ lệ chi phí B1/B0,"17,1",17.05766479,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_le_cp",khớp
+Bảng 3.7,ARC-Challenge / 1.003,Tỷ trọng chi phí B1,"1,2",1.155268871,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_trong_chi_phi_B1",khớp
+Bảng 3.7,Winogrande / 875,n,875,875,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: n",khớp
+Bảng 3.7,Winogrande / 875,Điểm B0,"0,542",0.5417142857,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B0",khớp
+Bảng 3.7,Winogrande / 875,Điểm B1,"0,818",0.8182857143,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B1",khớp
+Bảng 3.7,Winogrande / 875,Chênh lệch,"0,277",0.2765714286,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: chenh_diem",khớp
+Bảng 3.7,Winogrande / 875,Chi phí B1 (10⁻³ USD),"0,539",0.53864,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: cp_B1_usd",khớp
+Bảng 3.7,Winogrande / 875,Tỷ lệ chi phí B1/B0,"17,6",17.56364964,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_le_cp",khớp
+Bảng 3.7,Winogrande / 875,Tỷ trọng chi phí B1,"0,6",0.5931971933,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_trong_chi_phi_B1",khớp
+Bảng 3.7,MBPP / 299,n,299,299,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: n",khớp
+Bảng 3.7,MBPP / 299,Điểm B0,"0,542",0.5418060201,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B0",khớp
+Bảng 3.7,MBPP / 299,Điểm B1,"0,682",0.6822742475,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B1",khớp
+Bảng 3.7,MBPP / 299,Chênh lệch,"0,140",0.1404682274,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: chenh_diem",khớp
+Bảng 3.7,MBPP / 299,Chi phí B1 (10⁻³ USD),"9,411",9.41083612,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: cp_B1_usd",khớp
+Bảng 3.7,MBPP / 299,Tỷ lệ chi phí B1/B0,"53,7",53.68038704,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_le_cp",khớp
+Bảng 3.7,MBPP / 299,Tỷ trọng chi phí B1,"3,5",3.541537397,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_trong_chi_phi_B1",khớp
+Bảng 3.7,MT-Bench / 60,n,60,60,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: n",khớp
+Bảng 3.7,MT-Bench / 60,Điểm B0,"0,655",0.655,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B0",khớp
+Bảng 3.7,MT-Bench / 60,Điểm B1,"0,822",0.8216666667,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B1",khớp
+Bảng 3.7,MT-Bench / 60,Chênh lệch,"0,167",0.1666666667,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: chenh_diem",khớp
+Bảng 3.7,MT-Bench / 60,Chi phí B1 (10⁻³ USD),"23,527",23.52683333,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: cp_B1_usd",khớp
+Bảng 3.7,MT-Bench / 60,Tỷ lệ chi phí B1/B0,"58,8",58.78622057,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_le_cp",khớp
+Bảng 3.7,MT-Bench / 60,Tỷ trọng chi phí B1,"1,8",1.776671596,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_trong_chi_phi_B1",khớp
+Bảng 3.7,Cộng 7 bộ / 24.336,n,24336,24336,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: n",khớp
+Bảng 3.7,Cộng 7 bộ / 24.336,Điểm B0,"0,552",0.5516231098,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B0",khớp
+Bảng 3.7,Cộng 7 bộ / 24.336,Điểm B1,"0,792",0.7919152696,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: diem_B1",khớp
+Bảng 3.7,Cộng 7 bộ / 24.336,Chênh lệch,"0,240",0.2402921598,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: chenh_diem",khớp
+Bảng 3.7,Cộng 7 bộ / 24.336,Chi phí B1 (10⁻³ USD),"3,265",3.264813445,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: cp_B1_usd",khớp
+Bảng 3.7,Cộng 7 bộ / 24.336,Tỷ lệ chi phí B1/B0,"24,3",24.27158366,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_le_cp",khớp
+Bảng 3.7,Cộng 7 bộ / 24.336,Tỷ trọng chi phí B1,"100,0",100,"tuan03_baseline_theo_nhom.csv, tuan03_baseline_dev.csv: ty_trong_chi_phi_B1",khớp
+Bảng 3.9,M1-L / 10 khoảng độ dài prompt,Số ô,10,10,tuan04_m1_tong_hop.csv: so_o,khớp
+Bảng 3.9,M1-L / 10 khoảng độ dài prompt,APGR ngoài fold,"0,505",0.5052328897,tuan04_m1_tong_hop.csv: APGR_OOF,khớp
+Bảng 3.9,M1-L / 10 khoảng độ dài prompt,APGR trong mẫu,"0,511",0.5114323523,tuan04_m1_tong_hop.csv: APGR_trong_mau,khớp
+Bảng 3.9,M1-T / 7 nhóm benchmark,Số ô,7,7,tuan04_m1_tong_hop.csv: so_o,khớp
+Bảng 3.9,M1-T / 7 nhóm benchmark,APGR ngoài fold,"0,611",0.6112628541,tuan04_m1_tong_hop.csv: APGR_OOF,khớp
+Bảng 3.9,M1-T / 7 nhóm benchmark,APGR trong mẫu,"0,613",0.6132141053,tuan04_m1_tong_hop.csv: APGR_trong_mau,khớp
+Bảng 3.9,M1-TL / Nhóm × 4 khoảng độ dài,Số ô,28,28,tuan04_m1_tong_hop.csv: so_o,khớp
+Bảng 3.9,M1-TL / Nhóm × 4 khoảng độ dài,APGR ngoài fold,"0,599",0.5986039311,tuan04_m1_tong_hop.csv: APGR_OOF,khớp
+Bảng 3.9,M1-TL / Nhóm × 4 khoảng độ dài,APGR trong mẫu,"0,598",0.5977505718,tuan04_m1_tong_hop.csv: APGR_trong_mau,khớp
+Bảng 3.9,M1-S / Tác vụ con (eval_name),Số ô,64,64,tuan04_m1_tong_hop.csv: so_o,khớp
+Bảng 3.9,M1-S / Tác vụ con (eval_name),APGR ngoài fold,"0,621",0.6205614895,tuan04_m1_tong_hop.csv: APGR_OOF,khớp
+Bảng 3.9,M1-S / Tác vụ con (eval_name),APGR trong mẫu,"0,628",0.6284576353,tuan04_m1_tong_hop.csv: APGR_trong_mau,khớp
+Bảng 3.10,M1-L / A,λ,"32,9",32.90384475,tuan04_m1_tong_hop.csv: A_lam,khớp
+Bảng 3.10,M1-L / A,Gọi GPT-4,"81,7",81.72255095,tuan04_m1_tong_hop.csv: A_ty_le_goi_manh,khớp
+Bảng 3.10,M1-L / A,Điểm TB [CI 95%],"0,755",0.7549946581,"tuan04_m1_tong_hop.csv: A_diem, A_diem_ci_lo, A_diem_ci_hi",khớp
+Bảng 3.10,M1-L / A,Điểm TB [CI 95%],"0,750",0.7499627609,"tuan04_m1_tong_hop.csv: A_diem, A_diem_ci_lo, A_diem_ci_hi",khớp
+Bảng 3.10,M1-L / A,Điểm TB [CI 95%],"0,760",0.7595829738,"tuan04_m1_tong_hop.csv: A_diem, A_diem_ci_lo, A_diem_ci_hi",khớp
+Bảng 3.10,M1-L / A,Chi phí TB (10⁻³ USD),"1,948",1.948073759,tuan04_m1_tong_hop.csv: A_chi_phi_tb_usd,khớp
+Bảng 3.10,M1-L / A,Tiết kiệm so với B1,"40,3",40.33123816,tuan04_m1_tong_hop.csv: A_tiet_kiem_so_voi_B1,khớp
+Bảng 3.10,M1-L / A,PGR,"0,846",0.8463511607,tuan04_m1_tong_hop.csv: A_PGR,khớp
+Bảng 3.10,M1-L / A,Hơn B2 cùng chi phí,"+0,064",0.06415661845,tuan04_m1_tong_hop.csv: A_hon_B2_cung_chi_phi,khớp
+Bảng 3.10,M1-T / A,λ,"122,8",122.8353174,tuan04_m1_tong_hop.csv: A_lam,khớp
+Bảng 3.10,M1-T / A,Gọi GPT-4,"77,1",77.07922419,tuan04_m1_tong_hop.csv: A_ty_le_goi_manh,khớp
+Bảng 3.10,M1-T / A,Điểm TB [CI 95%],"0,760",0.7595866206,"tuan04_m1_tong_hop.csv: A_diem, A_diem_ci_lo, A_diem_ci_hi",khớp
+Bảng 3.10,M1-T / A,Điểm TB [CI 95%],"0,755",0.7547084052,"tuan04_m1_tong_hop.csv: A_diem, A_diem_ci_lo, A_diem_ci_hi",khớp
+Bảng 3.10,M1-T / A,Điểm TB [CI 95%],"0,764",0.7641957902,"tuan04_m1_tong_hop.csv: A_diem, A_diem_ci_lo, A_diem_ci_hi",khớp
+Bảng 3.10,M1-T / A,Chi phí TB (10⁻³ USD),"1,320",1.31995332,tuan04_m1_tong_hop.csv: A_chi_phi_tb_usd,khớp
+Bảng 3.10,M1-T / A,Tiết kiệm so với B1,"59,6",59.57032944,tuan04_m1_tong_hop.csv: A_tiet_kiem_so_voi_B1,khớp
+Bảng 3.10,M1-T / A,PGR,"0,865",0.8654610748,tuan04_m1_tong_hop.csv: A_PGR,khớp
+Bảng 3.10,M1-T / A,Hơn B2 cùng chi phí,"+0,117",0.1169651531,tuan04_m1_tong_hop.csv: A_hon_B2_cung_chi_phi,khớp
+Bảng 3.10,M1-TL / A,λ,"61,8",61.78008506,tuan04_m1_tong_hop.csv: A_lam,khớp
+Bảng 3.10,M1-TL / A,Gọi GPT-4,"77,1",77.07922419,tuan04_m1_tong_hop.csv: A_ty_le_goi_manh,khớp
+Bảng 3.10,M1-TL / A,Điểm TB [CI 95%],"0,760",0.7595866206,"tuan04_m1_tong_hop.csv: A_diem, A_diem_ci_lo, A_diem_ci_hi",khớp
+Bảng 3.10,M1-TL / A,Điểm TB [CI 95%],"0,755",0.7547084052,"tuan04_m1_tong_hop.csv: A_diem, A_diem_ci_lo, A_diem_ci_hi",khớp
+Bảng 3.10,M1-TL / A,Điểm TB [CI 95%],"0,764",0.7641957902,"tuan04_m1_tong_hop.csv: A_diem, A_diem_ci_lo, A_diem_ci_hi",khớp
+Bảng 3.10,M1-TL / A,Chi phí TB (10⁻³ USD),"1,320",1.31995332,tuan04_m1_tong_hop.csv: A_chi_phi_tb_usd,khớp
+Bảng 3.10,M1-TL / A,Tiết kiệm so với B1,"59,6",59.57032944,tuan04_m1_tong_hop.csv: A_tiet_kiem_so_voi_B1,khớp
+Bảng 3.10,M1-TL / A,PGR,"0,865",0.8654610748,tuan04_m1_tong_hop.csv: A_PGR,khớp
+Bảng 3.10,M1-TL / A,Hơn B2 cùng chi phí,"+0,117",0.1169651531,tuan04_m1_tong_hop.csv: A_hon_B2_cung_chi_phi,khớp
+Bảng 3.10,M1-S / A,λ,"61,8",61.78008506,tuan04_m1_tong_hop.csv: A_lam,khớp
+Bảng 3.10,M1-S / A,Gọi GPT-4,"70,9",70.92784352,tuan04_m1_tong_hop.csv: A_ty_le_goi_manh,khớp
+Bảng 3.10,M1-S / A,Điểm TB [CI 95%],"0,754",0.7535461867,"tuan04_m1_tong_hop.csv: A_diem, A_diem_ci_lo, A_diem_ci_hi",khớp
+Bảng 3.10,M1-S / A,Điểm TB [CI 95%],"0,748",0.7484466428,"tuan04_m1_tong_hop.csv: A_diem, A_diem_ci_lo, A_diem_ci_hi",khớp
+Bảng 3.10,M1-S / A,Điểm TB [CI 95%],"0,758",0.7582392854,"tuan04_m1_tong_hop.csv: A_diem, A_diem_ci_lo, A_diem_ci_hi",khớp
+Bảng 3.10,M1-S / A,Chi phí TB (10⁻³ USD),"1,193",1.193112673,tuan04_m1_tong_hop.csv: A_chi_phi_tb_usd,khớp
+Bảng 3.10,M1-S / A,Tiết kiệm so với B1,"63,5",63.45541047,tuan04_m1_tong_hop.csv: A_tiet_kiem_so_voi_B1,khớp
+Bảng 3.10,M1-S / A,PGR,"0,840",0.8403232012,tuan04_m1_tong_hop.csv: A_PGR,khớp
+Bảng 3.10,M1-S / A,Hơn B2 cùng chi phí,"+0,121",0.1206614207,tuan04_m1_tong_hop.csv: A_hon_B2_cung_chi_phi,khớp
+Bảng 3.10,M1-L / B,λ,"46,4",46.39637207,tuan04_m1_tong_hop.csv: B_lam,khớp
+Bảng 3.10,M1-L / B,Gọi GPT-4,"73,8",73.76314924,tuan04_m1_tong_hop.csv: B_ty_le_goi_manh,khớp
+Bảng 3.10,M1-L / B,Điểm TB [CI 95%],"0,736",0.7356303419,"tuan04_m1_tong_hop.csv: B_diem, B_diem_ci_lo, B_diem_ci_hi",khớp
+Bảng 3.10,M1-L / B,Điểm TB [CI 95%],"0,730",0.7304531866,"tuan04_m1_tong_hop.csv: B_diem, B_diem_ci_lo, B_diem_ci_hi",khớp
+Bảng 3.10,M1-L / B,Điểm TB [CI 95%],"0,740",0.7404468688,"tuan04_m1_tong_hop.csv: B_diem, B_diem_ci_lo, B_diem_ci_hi",khớp
+Bảng 3.10,M1-L / B,Chi phí TB (10⁻³ USD),"1,483",1.483318105,tuan04_m1_tong_hop.csv: B_chi_phi_tb_usd,khớp
+Bảng 3.10,M1-L / B,Tiết kiệm so với B1,"54,6",54.56652793,tuan04_m1_tong_hop.csv: B_tiet_kiem_so_voi_B1,khớp
+Bảng 3.10,M1-L / B,PGR,"0,766",0.7657646103,tuan04_m1_tong_hop.csv: B_PGR,khớp
+Bảng 3.10,M1-L / B,Hơn B2 cùng chi phí,"+0,080",0.08046846098,tuan04_m1_tong_hop.csv: B_hon_B2_cung_chi_phi,khớp
+Bảng 3.10,M1-T / B,λ,"17,5",17.52446599,tuan04_m1_tong_hop.csv: B_lam,khớp
+Bảng 3.10,M1-T / B,Gọi GPT-4,"77,3",77.3134451,tuan04_m1_tong_hop.csv: B_ty_le_goi_manh,khớp
+Bảng 3.10,M1-T / B,Điểm TB [CI 95%],"0,760",0.7597098948,"tuan04_m1_tong_hop.csv: B_diem, B_diem_ci_lo, B_diem_ci_hi",khớp
+Bảng 3.10,M1-T / B,Điểm TB [CI 95%],"0,755",0.7548907996,"tuan04_m1_tong_hop.csv: B_diem, B_diem_ci_lo, B_diem_ci_hi",khớp
+Bảng 3.10,M1-T / B,Điểm TB [CI 95%],"0,764",0.764308586,"tuan04_m1_tong_hop.csv: B_diem, B_diem_ci_lo, B_diem_ci_hi",khớp
+Bảng 3.10,M1-T / B,Chi phí TB (10⁻³ USD),"1,342",1.342317538,tuan04_m1_tong_hop.csv: B_chi_phi_tb_usd,khớp
+Bảng 3.10,M1-T / B,Tiết kiệm so với B1,"58,9",58.88532192,tuan04_m1_tong_hop.csv: B_tiet_kiem_so_voi_B1,khớp
+Bảng 3.10,M1-T / B,PGR,"0,866",0.8659740926,tuan04_m1_tong_hop.csv: B_PGR,khớp
+Bảng 3.10,M1-T / B,Hơn B2 cùng chi phí,"+0,115",0.115371677,tuan04_m1_tong_hop.csv: B_hon_B2_cung_chi_phi,khớp
+Bảng 3.10,M1-TL / B,λ,"18,6",18.55742392,tuan04_m1_tong_hop.csv: B_lam,khớp
+Bảng 3.10,M1-TL / B,Gọi GPT-4,"77,5",77.48191979,tuan04_m1_tong_hop.csv: B_ty_le_goi_manh,khớp
+Bảng 3.10,M1-TL / B,Điểm TB [CI 95%],"0,760",0.7601988823,"tuan04_m1_tong_hop.csv: B_diem, B_diem_ci_lo, B_diem_ci_hi",khớp
+Bảng 3.10,M1-TL / B,Điểm TB [CI 95%],"0,755",0.7553109077,"tuan04_m1_tong_hop.csv: B_diem, B_diem_ci_lo, B_diem_ci_hi",khớp
+Bảng 3.10,M1-TL / B,Điểm TB [CI 95%],"0,765",0.7646612529,"tuan04_m1_tong_hop.csv: B_diem, B_diem_ci_lo, B_diem_ci_hi",khớp
+Bảng 3.10,M1-TL / B,Chi phí TB (10⁻³ USD),"1,358",1.358187138,tuan04_m1_tong_hop.csv: B_chi_phi_tb_usd,khớp
+Bảng 3.10,M1-TL / B,Tiết kiệm so với B1,"58,4",58.39924206,tuan04_m1_tong_hop.csv: B_tiet_kiem_so_voi_B1,khớp
+Bảng 3.10,M1-TL / B,PGR,"0,868",0.8680090633,tuan04_m1_tong_hop.csv: B_PGR,khớp
+Bảng 3.10,M1-TL / B,Hơn B2 cùng chi phí,"+0,115",0.1146424622,tuan04_m1_tong_hop.csv: B_hon_B2_cung_chi_phi,khớp
+Bảng 3.10,M1-S / B,λ,"17,5",17.52446599,tuan04_m1_tong_hop.csv: B_lam,khớp
+Bảng 3.10,M1-S / B,Gọi GPT-4,"75,7",75.73553583,tuan04_m1_tong_hop.csv: B_ty_le_goi_manh,khớp
+Bảng 3.10,M1-S / B,Điểm TB [CI 95%],"0,758",0.7584853715,"tuan04_m1_tong_hop.csv: B_diem, B_diem_ci_lo, B_diem_ci_hi",khớp
+Bảng 3.10,M1-S / B,Điểm TB [CI 95%],"0,754",0.753687952,"tuan04_m1_tong_hop.csv: B_diem, B_diem_ci_lo, B_diem_ci_hi",khớp
+Bảng 3.10,M1-S / B,Điểm TB [CI 95%],"0,763",0.7631273628,"tuan04_m1_tong_hop.csv: B_diem, B_diem_ci_lo, B_diem_ci_hi",khớp
+Bảng 3.10,M1-S / B,Chi phí TB (10⁻³ USD),"1,306",1.305739653,tuan04_m1_tong_hop.csv: B_chi_phi_tb_usd,khớp
+Bảng 3.10,M1-S / B,Tiết kiệm so với B1,"60,0",60.00568868,tuan04_m1_tong_hop.csv: B_tiet_kiem_so_voi_B1,khớp
+Bảng 3.10,M1-S / B,PGR,"0,861",0.8608781155,tuan04_m1_tong_hop.csv: B_PGR,khớp
+Bảng 3.10,M1-S / B,Hơn B2 cùng chi phí,"+0,117",0.1169549913,tuan04_m1_tong_hop.csv: B_hon_B2_cung_chi_phi,khớp
+Bảng 3.10,B1 – luôn GPT-4 / –,Gọi GPT-4,"100,0",100,tuan03_baseline_dev.csv: ty_le_goi_manh,khớp
+Bảng 3.10,B1 – luôn GPT-4 / –,Điểm TB [CI 95%],"0,792",0.7919152696,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.10,B1 – luôn GPT-4 / –,Điểm TB [CI 95%],"0,788",0.7875443273,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.10,B1 – luôn GPT-4 / –,Điểm TB [CI 95%],"0,796",0.796175676,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.10,B1 – luôn GPT-4 / –,Chi phí TB (10⁻³ USD),"3,265",3.264813445,tuan03_baseline_dev.csv: chi_phi_tb_usd,khớp
+Bảng 3.10,B1 – luôn GPT-4 / –,Tiết kiệm so với B1,"0,0",0,tuan03_baseline_dev.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.10,B1 – luôn GPT-4 / –,PGR,"1,000",1,tuan03_baseline_dev.csv: PGR,khớp
+Bảng 3.10,Oracle (tham chiếu) / –,Gọi GPT-4,"33,5",33.49358974,tuan03_baseline_dev.csv: ty_le_goi_manh,khớp
+Bảng 3.10,Oracle (tham chiếu) / –,Điểm TB [CI 95%],"0,829",0.8289858646,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.10,Oracle (tham chiếu) / –,Điểm TB [CI 95%],"0,825",0.8249462216,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.10,Oracle (tham chiếu) / –,Điểm TB [CI 95%],"0,833",0.8330931028,"tuan03_baseline_dev.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.10,Oracle (tham chiếu) / –,Chi phí TB (10⁻³ USD),"1,410",1.409670998,tuan03_baseline_dev.csv: chi_phi_tb_usd,khớp
+Bảng 3.10,Oracle (tham chiếu) / –,Tiết kiệm so với B1,"56,8",56.82231094,tuan03_baseline_dev.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.10,Oracle (tham chiếu) / –,PGR,"1,154",1.154273011,tuan03_baseline_dev.csv: PGR,khớp
+Bảng 3.11,MMLU / 9.869,n,9869,9869,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: n",khớp
+Bảng 3.11,MMLU / 9.869,Điểm B0,"0,636",0.6355253825,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B0",khớp
+Bảng 3.11,MMLU / 9.869,Điểm B1,"0,811",0.8110244199,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B1",khớp
+Bảng 3.11,MMLU / 9.869,Gọi GPT-4 tại A,"84,8",84.8312899,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_ty_le_goi_manh",khớp
+Bảng 3.11,MMLU / 9.869,Điểm tại A,"0,796",0.7961292937,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_diem",khớp
+Bảng 3.11,MMLU / 9.869,Gọi GPT-4 tại B,"96,0",96.00770088,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_ty_le_goi_manh",khớp
+Bảng 3.11,MMLU / 9.869,Điểm tại B,"0,808",0.8078832708,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_diem",khớp
+Bảng 3.11,MMLU / 9.869,Oracle gọi GPT-4,"21,5",21.47127369,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: ty_le_oracle_goi_manh",khớp
+Bảng 3.11,HellaSwag / 7.011,n,7011,7011,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: n",khớp
+Bảng 3.11,HellaSwag / 7.011,Điểm B0,"0,417",0.4169162744,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B0",khớp
+Bảng 3.11,HellaSwag / 7.011,Điểm B1,"0,839",0.838824704,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B1",khớp
+Bảng 3.11,HellaSwag / 7.011,Gọi GPT-4 tại A,"100,0",100,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_ty_le_goi_manh",khớp
+Bảng 3.11,HellaSwag / 7.011,Điểm tại A,"0,839",0.838824704,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_diem",khớp
+Bảng 3.11,HellaSwag / 7.011,Gọi GPT-4 tại B,"100,0",100,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_ty_le_goi_manh",khớp
+Bảng 3.11,HellaSwag / 7.011,Điểm tại B,"0,839",0.838824704,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_diem",khớp
+Bảng 3.11,HellaSwag / 7.011,Oracle gọi GPT-4,"45,5",45.47140208,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: ty_le_oracle_goi_manh",khớp
+Bảng 3.11,GSM8K / 5.219,n,5219,5219,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: n",khớp
+Bảng 3.11,GSM8K / 5.219,Điểm B0,"0,520",0.5204062081,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B0",khớp
+Bảng 3.11,GSM8K / 5.219,Điểm B1,"0,661",0.6611898831,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B1",khớp
+Bảng 3.11,GSM8K / 5.219,Gọi GPT-4 tại A,"0,0",0,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_ty_le_goi_manh",khớp
+Bảng 3.11,GSM8K / 5.219,Điểm tại A,"0,520",0.5204062081,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_diem",khớp
+Bảng 3.11,GSM8K / 5.219,Gọi GPT-4 tại B,"0,0",0,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_ty_le_goi_manh",khớp
+Bảng 3.11,GSM8K / 5.219,Điểm tại B,"0,520",0.5204062081,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_diem",khớp
+Bảng 3.11,GSM8K / 5.219,Oracle gọi GPT-4,"44,1",44.1463882,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: ty_le_oracle_goi_manh",khớp
+Bảng 3.11,ARC-Challenge / 1.003,n,1003,1003,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: n",khớp
+Bảng 3.11,ARC-Challenge / 1.003,Điểm B0,"0,835",0.8354935194,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B0",khớp
+Bảng 3.11,ARC-Challenge / 1.003,Điểm B1,"0,964",0.964107677,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B1",khớp
+Bảng 3.11,ARC-Challenge / 1.003,Gọi GPT-4 tại A,"100,0",100,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_ty_le_goi_manh",khớp
+Bảng 3.11,ARC-Challenge / 1.003,Điểm tại A,"0,964",0.964107677,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_diem",khớp
+Bảng 3.11,ARC-Challenge / 1.003,Gọi GPT-4 tại B,"100,0",100,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_ty_le_goi_manh",khớp
+Bảng 3.11,ARC-Challenge / 1.003,Điểm tại B,"0,964",0.964107677,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_diem",khớp
+Bảng 3.11,ARC-Challenge / 1.003,Oracle gọi GPT-4,"13,6",13.55932203,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: ty_le_oracle_goi_manh",khớp
+Bảng 3.11,Winogrande / 875,n,875,875,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: n",khớp
+Bảng 3.11,Winogrande / 875,Điểm B0,"0,542",0.5417142857,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B0",khớp
+Bảng 3.11,Winogrande / 875,Điểm B1,"0,818",0.8182857143,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B1",khớp
+Bảng 3.11,Winogrande / 875,Gọi GPT-4 tại A,"100,0",100,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_ty_le_goi_manh",khớp
+Bảng 3.11,Winogrande / 875,Điểm tại A,"0,818",0.8182857143,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_diem",khớp
+Bảng 3.11,Winogrande / 875,Gọi GPT-4 tại B,"100,0",100,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_ty_le_goi_manh",khớp
+Bảng 3.11,Winogrande / 875,Điểm tại B,"0,818",0.8182857143,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_diem",khớp
+Bảng 3.11,Winogrande / 875,Oracle gọi GPT-4,"36,0",36,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: ty_le_oracle_goi_manh",khớp
+Bảng 3.11,MBPP / 299,n,299,299,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: n",khớp
+Bảng 3.11,MBPP / 299,Điểm B0,"0,542",0.5418060201,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B0",khớp
+Bảng 3.11,MBPP / 299,Điểm B1,"0,682",0.6822742475,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B1",khớp
+Bảng 3.11,MBPP / 299,Gọi GPT-4 tại A,"0,0",0,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_ty_le_goi_manh",khớp
+Bảng 3.11,MBPP / 299,Điểm tại A,"0,542",0.5418060201,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_diem",khớp
+Bảng 3.11,MBPP / 299,Gọi GPT-4 tại B,"19,1",19.06354515,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_ty_le_goi_manh",khớp
+Bảng 3.11,MBPP / 299,Điểm tại B,"0,552",0.5518394649,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_diem",khớp
+Bảng 3.11,MBPP / 299,Oracle gọi GPT-4,"21,7",21.73913043,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: ty_le_oracle_goi_manh",khớp
+Bảng 3.11,MT-Bench / 60,n,60,60,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: n",khớp
+Bảng 3.11,MT-Bench / 60,Điểm B0,"0,655",0.655,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B0",khớp
+Bảng 3.11,MT-Bench / 60,Điểm B1,"0,822",0.8216666667,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B1",khớp
+Bảng 3.11,MT-Bench / 60,Gọi GPT-4 tại A,"0,0",0,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_ty_le_goi_manh",khớp
+Bảng 3.11,MT-Bench / 60,Điểm tại A,"0,655",0.655,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_diem",khớp
+Bảng 3.11,MT-Bench / 60,Gọi GPT-4 tại B,"16,7",16.66666667,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_ty_le_goi_manh",khớp
+Bảng 3.11,MT-Bench / 60,Điểm tại B,"0,675",0.675,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_diem",khớp
+Bảng 3.11,MT-Bench / 60,Oracle gọi GPT-4,"40,0",40,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: ty_le_oracle_goi_manh",khớp
+Bảng 3.11,Cộng 7 bộ / 24.336,n,24336,24336,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: n",khớp
+Bảng 3.11,Cộng 7 bộ / 24.336,Điểm B0,"0,552",0.5516231098,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B0",khớp
+Bảng 3.11,Cộng 7 bộ / 24.336,Điểm B1,"0,792",0.7919152696,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: diem_B1",khớp
+Bảng 3.11,Cộng 7 bộ / 24.336,Gọi GPT-4 tại A,"70,9",70.92784352,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_ty_le_goi_manh",khớp
+Bảng 3.11,Cộng 7 bộ / 24.336,Điểm tại A,"0,754",0.7535461867,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: A_diem",khớp
+Bảng 3.11,Cộng 7 bộ / 24.336,Gọi GPT-4 tại B,"75,7",75.73553583,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_ty_le_goi_manh",khớp
+Bảng 3.11,Cộng 7 bộ / 24.336,Điểm tại B,"0,758",0.7584853715,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: B_diem",khớp
+Bảng 3.11,Cộng 7 bộ / 24.336,Oracle gọi GPT-4,"33,5",33.49358974,"tuan04_m1_theo_nhom.csv, tuan04_m1_tong_hop.csv: ty_le_oracle_goi_manh",khớp
+Bảng 3.12,L0 / 9–77,Độ dài (token),9,9,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L0 / 9–77,Độ dài (token),77,77,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L0 / 9–77,n,2293,2293,tuan04_m1_theo_do_dai.csv: n,khớp
+Bảng 3.12,L0 / 9–77,Điểm B0,"0,660",0.6603139991,tuan04_m1_theo_do_dai.csv: diem_B0,khớp
+Bảng 3.12,L0 / 9–77,Điểm B1,"0,844",0.8440034889,tuan04_m1_theo_do_dai.csv: diem_B1,khớp
+Bảng 3.12,L0 / 9–77,Δs,"0,184",0.1836894898,tuan04_m1_theo_do_dai.csv: delta_s,khớp
+Bảng 3.12,L0 / 9–77,Δc (10⁻³ USD),"2,116",2.115623463,tuan04_m1_theo_do_dai.csv: delta_c,khớp
+Bảng 3.12,L0 / 9–77,Δs/Δc (điểm/USD),87,86.82522811,tuan04_m1_theo_do_dai.csv: ty_so,khớp
+Bảng 3.12,L1 / 78–92,Độ dài (token),78,78,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L1 / 78–92,Độ dài (token),92,92,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L1 / 78–92,n,2490,2490,tuan04_m1_theo_do_dai.csv: n,khớp
+Bảng 3.12,L1 / 78–92,Điểm B0,"0,717",0.717188755,tuan04_m1_theo_do_dai.csv: diem_B0,khớp
+Bảng 3.12,L1 / 78–92,Điểm B1,"0,863",0.8630522088,tuan04_m1_theo_do_dai.csv: diem_B1,khớp
+Bảng 3.12,L1 / 78–92,Δs,"0,146",0.1458634538,tuan04_m1_theo_do_dai.csv: delta_s,khớp
+Bảng 3.12,L1 / 78–92,Δc (10⁻³ USD),"0,865",0.8645543775,tuan04_m1_theo_do_dai.csv: delta_c,khớp
+Bảng 3.12,L1 / 78–92,Δs/Δc (điểm/USD),169,168.7151874,tuan04_m1_theo_do_dai.csv: ty_so,khớp
+Bảng 3.12,L2 / 93–108,Độ dài (token),93,93,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L2 / 93–108,Độ dài (token),108,108,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L2 / 93–108,n,2450,2450,tuan04_m1_theo_do_dai.csv: n,khớp
+Bảng 3.12,L2 / 93–108,Điểm B0,"0,656",0.6564897959,tuan04_m1_theo_do_dai.csv: diem_B0,khớp
+Bảng 3.12,L2 / 93–108,Điểm B1,"0,815",0.8146938776,tuan04_m1_theo_do_dai.csv: diem_B1,khớp
+Bảng 3.12,L2 / 93–108,Δs,"0,158",0.1582040816,tuan04_m1_theo_do_dai.csv: delta_s,khớp
+Bảng 3.12,L2 / 93–108,Δc (10⁻³ USD),"0,930",0.9300817959,tuan04_m1_theo_do_dai.csv: delta_c,khớp
+Bảng 3.12,L2 / 93–108,Δs/Δc (điểm/USD),170,170.0969553,tuan04_m1_theo_do_dai.csv: ty_so,khớp
+Bảng 3.12,L3 / 109–130,Độ dài (token),109,109,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L3 / 109–130,Độ dài (token),130,130,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L3 / 109–130,n,2426,2426,tuan04_m1_theo_do_dai.csv: n,khớp
+Bảng 3.12,L3 / 109–130,Điểm B0,"0,611",0.6105523495,tuan04_m1_theo_do_dai.csv: diem_B0,khớp
+Bảng 3.12,L3 / 109–130,Điểm B1,"0,800",0.799629019,tuan04_m1_theo_do_dai.csv: diem_B1,khớp
+Bảng 3.12,L3 / 109–130,Δs,"0,189",0.1890766694,tuan04_m1_theo_do_dai.csv: delta_s,khớp
+Bảng 3.12,L3 / 109–130,Δc (10⁻³ USD),"1,103",1.10282737,tuan04_m1_theo_do_dai.csv: delta_c,khớp
+Bảng 3.12,L3 / 109–130,Δs/Δc (điểm/USD),171,171.4472043,tuan04_m1_theo_do_dai.csv: ty_so,khớp
+Bảng 3.12,L4 / 131–170,Độ dài (token),131,131,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L4 / 131–170,Độ dài (token),170,170,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L4 / 131–170,n,2493,2493,tuan04_m1_theo_do_dai.csv: n,khớp
+Bảng 3.12,L4 / 131–170,Điểm B0,"0,509",0.5086241476,tuan04_m1_theo_do_dai.csv: diem_B0,khớp
+Bảng 3.12,L4 / 131–170,Điểm B1,"0,797",0.7966305656,tuan04_m1_theo_do_dai.csv: diem_B1,khớp
+Bảng 3.12,L4 / 131–170,Δs,"0,288",0.288006418,tuan04_m1_theo_do_dai.csv: delta_s,khớp
+Bảng 3.12,L4 / 131–170,Δc (10⁻³ USD),"1,338",1.338415884,tuan04_m1_theo_do_dai.csv: delta_c,khớp
+Bảng 3.12,L4 / 131–170,Δs/Δc (điểm/USD),215,215.1845486,tuan04_m1_theo_do_dai.csv: ty_so,khớp
+Bảng 3.12,L5 / 171–253,Độ dài (token),171,171,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L5 / 171–253,Độ dài (token),253,253,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L5 / 171–253,n,2450,2450,tuan04_m1_theo_do_dai.csv: n,khớp
+Bảng 3.12,L5 / 171–253,Điểm B0,"0,458",0.458122449,tuan04_m1_theo_do_dai.csv: diem_B0,khớp
+Bảng 3.12,L5 / 171–253,Điểm B1,"0,812",0.8117142857,tuan04_m1_theo_do_dai.csv: diem_B1,khớp
+Bảng 3.12,L5 / 171–253,Δs,"0,354",0.3535918367,tuan04_m1_theo_do_dai.csv: delta_s,khớp
+Bảng 3.12,L5 / 171–253,Δc (10⁻³ USD),"2,097",2.096861878,tuan04_m1_theo_do_dai.csv: delta_c,khớp
+Bảng 3.12,L5 / 171–253,Δs/Δc (điểm/USD),169,168.6290549,tuan04_m1_theo_do_dai.csv: ty_so,khớp
+Bảng 3.12,L6 / 254–279,Độ dài (token),254,254,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L6 / 254–279,Độ dài (token),279,279,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L6 / 254–279,n,2322,2322,tuan04_m1_theo_do_dai.csv: n,khớp
+Bảng 3.12,L6 / 254–279,Điểm B0,"0,401",0.4007321275,tuan04_m1_theo_do_dai.csv: diem_B0,khớp
+Bảng 3.12,L6 / 254–279,Điểm B1,"0,838",0.8382859604,tuan04_m1_theo_do_dai.csv: diem_B1,khớp
+Bảng 3.12,L6 / 254–279,Δs,"0,438",0.4375538329,tuan04_m1_theo_do_dai.csv: delta_s,khớp
+Bảng 3.12,L6 / 254–279,Δc (10⁻³ USD),"2,923",2.923196469,tuan04_m1_theo_do_dai.csv: delta_c,khớp
+Bảng 3.12,L6 / 254–279,Δs/Δc (điểm/USD),150,149.6833475,tuan04_m1_theo_do_dai.csv: ty_so,khớp
+Bảng 3.12,L7 / 280–294,Độ dài (token),280,280,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L7 / 280–294,Độ dài (token),294,294,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L7 / 280–294,n,2501,2501,tuan04_m1_theo_do_dai.csv: n,khớp
+Bảng 3.12,L7 / 280–294,Điểm B0,"0,492",0.4923030788,tuan04_m1_theo_do_dai.csv: diem_B0,khớp
+Bảng 3.12,L7 / 280–294,Điểm B1,"0,743",0.7431027589,tuan04_m1_theo_do_dai.csv: diem_B1,khớp
+Bảng 3.12,L7 / 280–294,Δs,"0,251",0.2507996801,tuan04_m1_theo_do_dai.csv: delta_s,khớp
+Bảng 3.12,L7 / 280–294,Δc (10⁻³ USD),"5,468",5.4676495,tuan04_m1_theo_do_dai.csv: delta_c,khớp
+Bảng 3.12,L7 / 280–294,Δs/Δc (điểm/USD),46,45.8697435,tuan04_m1_theo_do_dai.csv: ty_so,khớp
+Bảng 3.12,L8 / 295–312,Độ dài (token),295,295,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L8 / 295–312,Độ dài (token),312,312,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L8 / 295–312,n,2459,2459,tuan04_m1_theo_do_dai.csv: n,khớp
+Bảng 3.12,L8 / 295–312,Điểm B0,"0,493",0.4928832859,tuan04_m1_theo_do_dai.csv: diem_B0,khớp
+Bảng 3.12,L8 / 295–312,Điểm B1,"0,713",0.7127897519,tuan04_m1_theo_do_dai.csv: diem_B1,khớp
+Bảng 3.12,L8 / 295–312,Δs,"0,220",0.219906466,tuan04_m1_theo_do_dai.csv: delta_s,khớp
+Bảng 3.12,L8 / 295–312,Δc (10⁻³ USD),"6,875",6.874849614,tuan04_m1_theo_do_dai.csv: delta_c,khớp
+Bảng 3.12,L8 / 295–312,Δs/Δc (điểm/USD),32,31.98709476,tuan04_m1_theo_do_dai.csv: ty_so,khớp
+Bảng 3.12,L9 / 313–1.026,Độ dài (token),313,313,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L9 / 313–1.026,Độ dài (token),1026,1026,"tuan04_m1_theo_do_dai.csv: len_min, len_max",khớp
+Bảng 3.12,L9 / 313–1.026,n,2452,2452,tuan04_m1_theo_do_dai.csv: n,khớp
+Bảng 3.12,L9 / 313–1.026,Điểm B0,"0,518",0.5182096248,tuan04_m1_theo_do_dai.csv: diem_B0,khớp
+Bảng 3.12,L9 / 313–1.026,Điểm B1,"0,701",0.701223491,tuan04_m1_theo_do_dai.csv: diem_B1,khớp
+Bảng 3.12,L9 / 313–1.026,Δs,"0,183",0.1830138662,tuan04_m1_theo_do_dai.csv: delta_s,khớp
+Bảng 3.12,L9 / 313–1.026,Δc (10⁻³ USD),"7,496",7.495720228,tuan04_m1_theo_do_dai.csv: delta_c,khớp
+Bảng 3.12,L9 / 313–1.026,Δs/Δc (điểm/USD),24,24.41578136,tuan04_m1_theo_do_dai.csv: ty_so,khớp
+Bảng 3.8,Mã SHA-256 tệp dữ liệu khớp bản đã khảo sát,"Giá trị, kết quả",ba4f77f19517; Đạt,ba4f77f19517; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,Số truy vấn development (7 bộ),"Giá trị, kết quả",24336; Đạt,24336; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,Số truy vấn test (7 bộ) – không dùng,"Giá trị, kết quả",10442; Đạt,10442; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,Nhóm prompt xuất hiện ở cả dev và test,"Giá trị, kết quả",0; Đạt,0; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,"Giá trị thiếu (điểm, chi phí của cặp)","Giá trị, kết quả",0; Đạt,0; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,"Điểm nằm trong [0, 1]","Giá trị, kết quả","[0,00; 1,00]; Đạt",[0.00; 1.00]; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,Chi phí > 0 với mọi truy vấn,"Giá trị, kết quả",0; Đạt,0; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,S(B0) tính lại độc lập = trung bình cột điểm Mixtral,"Giá trị, kết quả","0,551623; Đạt",0.551623; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,S(B1) tính lại độc lập = trung bình cột điểm GPT-4,"Giá trị, kết quả","0,791915; Đạt",0.791915; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,"S(B0), S(B1) khớp Bảng 3.3","Giá trị, kết quả","0,552 / 0,792; Đạt",0.552 / 0.792; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,Tỷ lệ chi phí GPT-4 / Mixtral khớp Bảng 3.3,"Giá trị, kết quả","24,27; Đạt",24.27; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,PGR(B0) = 0 và PGR(B1) = 1,"Giá trị, kết quả","0,000 / 1,000; Đạt",0.000 / 1.000; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,Tiết kiệm của B1 so với B1 = 0,"Giá trị, kết quả","0,000; Đạt",0.000; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,"B2 với p=0 trùng B0, p=1 trùng B1","Giá trị, kết quả","0,5516 / 0,7919; Đạt",0.5516 / 0.7919; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,B2: |TB mô phỏng − lý thuyết| / SE (lớn nhất theo p),"Giá trị, kết quả","0,88; Đạt",0.88; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,B2: tỷ lệ gọi mô hình mạnh thực tế so với p (lệch lớn nhất),"Giá trị, kết quả","0,0006; Đạt",0.0006; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,"APGR của B2 ≈ 0,5","Giá trị, kết quả","0,5001; Đạt",0.5001; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,Tái lập: cùng hạt giống cho cùng kết quả,"Giá trị, kết quả",trùng; Đạt,trùng; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,Oracle ≥ B1 về điểm và ≤ B1 về chi phí,"Giá trị, kết quả","0,829; 1,410·10⁻³; Đạt",0.829; 1.410e-3; True,tuan03_sanity_check.csv,khớp (khác cách viết)
+Bảng 3.8,Đơn vị chi phí GPT-4: tổng chi phí benchmark / ước tính theo bảng giá,"Giá trị, kết quả","0,93; Đạt",0.93; True,tuan03_sanity_check.csv,khớp
+Bảng 3.8,Đơn vị chi phí Mixtral: tổng chi phí benchmark / ước tính theo bảng giá,"Giá trị, kết quả","0,95; Đạt",0.95; True,tuan03_sanity_check.csv,khớp
+Bảng 3.13,Mã SHA-256 tệp dữ liệu khớp bản đã khảo sát,"Giá trị, kết quả",ba4f77f19517; Đạt,ba4f77f19517; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,Số truy vấn development (7 bộ),"Giá trị, kết quả",24336; Đạt,24336; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,Chỉ dùng development (số dòng test trong dữ liệu chạy),"Giá trị, kết quả",0; Đạt,0; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,"S(B0), S(B1) khớp Bảng 3.5","Giá trị, kết quả","0,552 / 0,792; Đạt",0.552 / 0.792; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,5 fold phủ mỗi truy vấn đúng một lần (tổng cỡ fold; ô OOF thiếu),"Giá trị, kết quả",24336; 0; Đạt,24336; 0; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,Nhóm prompt nằm ở nhiều hơn một fold,"Giá trị, kết quả",0; Đạt,0; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,Cỡ fold nhỏ nhất / lớn nhất,"Giá trị, kết quả",4800 / 4927; Đạt,4800 / 4927; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,"λ = +∞ trùng B0, λ = −∞ trùng B1 (cả 4 biến thể)","Giá trị, kết quả",trùng; Đạt,trùng; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,Tỷ lệ gọi m_s tăng đơn điệu khi λ giảm (OOF),"Giá trị, kết quả",đơn điệu; Đạt,đơn điệu; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,"APGR của đường nội suy B0–B1 (B2 lý thuyết) = 0,5","Giá trị, kết quả","0,5000; Đạt",0.5000; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,Tái lập: học lại trên toàn dev cho cùng bảng ô,"Giá trị, kết quả",trùng; Đạt,trùng; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,"Đọc lại cấu hình đóng băng cho cùng quyết định (điểm B, trên dev)","Giá trị, kết quả",trùng; Đạt,trùng; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,Quá khớp M1-S: APGR trong mẫu − OOF,"Giá trị, kết quả","0,0079; Đạt",0.0079; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,M1-S tại điểm B không kém B2 cùng chi phí,"Giá trị, kết quả","+0,1170; Đạt",+0.1170; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,M1-S tại điểm B: chi phí ≤ 50% C(B1),"Giá trị, kết quả","0,400; Đạt",0.400; True,tuan04_sanity_check.csv,khớp
+Bảng 3.13,Oracle là cận trên: điểm Oracle ≥ điểm M1 tại A và B,"Giá trị, kết quả","0,829; Đạt",0.829; True,tuan04_sanity_check.csv,khớp
+Bảng 3.14,M2-P / Văn bản,APGR theo tỷ lệ gọi,"0,626",0.6255626295,tuan05_m2_dev_tong_hop.csv: APGR_OOF,khớp
+Bảng 3.14,M2-P / Văn bản,APGR theo chi phí,"0,513",0.5129283724,tuan05_m2_dev_tong_hop.csv: APGR_chi_phi_OOF,khớp
+Bảng 3.14,M2-P / Văn bản,Điểm A: điểm TB,"0,753",0.7525456114,tuan05_m2_dev_tong_hop.csv: A_diem,khớp
+Bảng 3.14,M2-P / Văn bản,Điểm A: tiết kiệm,"12,2",12.20075869,tuan05_m2_dev_tong_hop.csv: A_tiet_kiem,khớp
+Bảng 3.14,M2-P / Văn bản,Điểm B: điểm TB,"0,670",0.6695759369,tuan05_m2_dev_tong_hop.csv: B_diem,khớp
+Bảng 3.14,M2-P / Văn bản,Điểm B: tiết kiệm,"50,5",50.49850968,tuan05_m2_dev_tong_hop.csv: B_tiet_kiem,khớp
+Bảng 3.14,M2-C / Văn bản,APGR theo tỷ lệ gọi,"0,574",0.5740559128,tuan05_m2_dev_tong_hop.csv: APGR_OOF,khớp
+Bảng 3.14,M2-C / Văn bản,APGR theo chi phí,"0,782",0.7820817562,tuan05_m2_dev_tong_hop.csv: APGR_chi_phi_OOF,khớp
+Bảng 3.14,M2-C / Văn bản,Điểm A: điểm TB,"0,753",0.7526216305,tuan05_m2_dev_tong_hop.csv: A_diem,khớp
+Bảng 3.14,M2-C / Văn bản,Điểm A: tiết kiệm,"63,4",63.38087939,tuan05_m2_dev_tong_hop.csv: A_tiet_kiem,khớp
+Bảng 3.14,M2-C / Văn bản,Điểm B: điểm TB,"0,766",0.7660215319,tuan05_m2_dev_tong_hop.csv: B_diem,khớp
+Bảng 3.14,M2-C / Văn bản,Điểm B: tiết kiệm,"50,1",50.13762386,tuan05_m2_dev_tong_hop.csv: B_tiet_kiem,khớp
+Bảng 3.14,M2-CS / Văn bản + nhãn,APGR theo tỷ lệ gọi,"0,598",0.5983342023,tuan05_m2_dev_tong_hop.csv: APGR_OOF,khớp
+Bảng 3.14,M2-CS / Văn bản + nhãn,APGR theo chi phí,"0,789",0.7889851402,tuan05_m2_dev_tong_hop.csv: APGR_chi_phi_OOF,khớp
+Bảng 3.14,M2-CS / Văn bản + nhãn,Điểm A: điểm TB,"0,753",0.752724359,tuan05_m2_dev_tong_hop.csv: A_diem,khớp
+Bảng 3.14,M2-CS / Văn bản + nhãn,Điểm A: tiết kiệm,"64,6",64.64405827,tuan05_m2_dev_tong_hop.csv: A_tiet_kiem,khớp
+Bảng 3.14,M2-CS / Văn bản + nhãn,Điểm B: điểm TB,"0,766",0.7660276956,tuan05_m2_dev_tong_hop.csv: B_diem,khớp
+Bảng 3.14,M2-CS / Văn bản + nhãn,Điểm B: tiết kiệm,"50,3",50.30151097,tuan05_m2_dev_tong_hop.csv: B_tiet_kiem,khớp
+Bảng 3.14,M1-S / Nhãn tác vụ con,APGR theo tỷ lệ gọi,"0,618",0.6178115494,tuan05_m2_dev_tong_hop.csv: APGR_OOF,khớp
+Bảng 3.14,M1-S / Nhãn tác vụ con,APGR theo chi phí,"0,779",0.7788026254,tuan05_m2_dev_tong_hop.csv: APGR_chi_phi_OOF,khớp
+Bảng 3.14,M1-S / Nhãn tác vụ con,Điểm A: điểm TB,"0,753",0.7534640039,tuan05_m2_dev_tong_hop.csv: A_diem,khớp
+Bảng 3.14,M1-S / Nhãn tác vụ con,Điểm A: tiết kiệm,"63,5",63.47006048,tuan05_m2_dev_tong_hop.csv: A_tiet_kiem,khớp
+Bảng 3.14,M1-S / Nhãn tác vụ con,Điểm B: điểm TB,"0,758",0.7584853715,tuan05_m2_dev_tong_hop.csv: B_diem,khớp
+Bảng 3.14,M1-S / Nhãn tác vụ con,Điểm B: tiết kiệm,"60,0",60.00568868,tuan05_m2_dev_tong_hop.csv: B_tiet_kiem,khớp
+Bảng 3.14,M1-T / Nhãn nhóm,APGR theo tỷ lệ gọi,"0,609",0.6088298164,tuan05_m2_dev_tong_hop.csv: APGR_OOF,khớp
+Bảng 3.14,M1-T / Nhãn nhóm,APGR theo chi phí,"0,764",0.7637001929,tuan05_m2_dev_tong_hop.csv: APGR_chi_phi_OOF,khớp
+Bảng 3.14,M1-T / Nhãn nhóm,Điểm A: điểm TB,"0,760",0.7595866206,tuan05_m2_dev_tong_hop.csv: A_diem,khớp
+Bảng 3.14,M1-T / Nhãn nhóm,Điểm A: tiết kiệm,"59,6",59.57032944,tuan05_m2_dev_tong_hop.csv: A_tiet_kiem,khớp
+Bảng 3.14,M1-T / Nhãn nhóm,Điểm B: điểm TB,"0,760",0.7597098948,tuan05_m2_dev_tong_hop.csv: B_diem,khớp
+Bảng 3.14,M1-T / Nhãn nhóm,Điểm B: tiết kiệm,"58,9",58.88532192,tuan05_m2_dev_tong_hop.csv: B_tiet_kiem,khớp
+Bảng 3.15,"Tổng thể / 0,660",Tần suất theo tác vụ con (dev),"0,660",0.659793619,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev0,khớp
+Bảng 3.15,"Tổng thể / 0,660",M2 văn bản (dev),"0,688",0.6878612778,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev1,khớp
+Bảng 3.15,"Tổng thể / 0,660",M2 văn bản + nhãn (dev),"0,696",0.6958886232,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev2,khớp
+Bảng 3.15,"Tổng thể / 0,660",M2 văn bản (test),"0,692",0.6919100227,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t1,khớp
+Bảng 3.15,"Tổng thể / 0,660",M2 văn bản + nhãn (test),"0,699",0.6992250608,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t2,khớp
+Bảng 3.15,"MMLU / 0,663",Tần suất theo tác vụ con (dev),"0,663",0.6633402244,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev0,khớp
+Bảng 3.15,"MMLU / 0,663",M2 văn bản (dev),"0,649",0.6490631917,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev1,khớp
+Bảng 3.15,"MMLU / 0,663",M2 văn bản + nhãn (dev),"0,670",0.6698174124,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev2,khớp
+Bảng 3.15,"MMLU / 0,663",M2 văn bản (test),"0,660",0.659627802,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t1,khớp
+Bảng 3.15,"MMLU / 0,663",M2 văn bản + nhãn (test),"0,676",0.6764855139,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t2,khớp
+Bảng 3.15,"HellaSwag / 0,489",Tần suất theo tác vụ con (dev),"0,489",0.4893534264,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev0,khớp
+Bảng 3.15,"HellaSwag / 0,489",M2 văn bản (dev),"0,615",0.6154757853,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev1,khớp
+Bảng 3.15,"HellaSwag / 0,489",M2 văn bản + nhãn (dev),"0,617",0.6168456063,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev2,khớp
+Bảng 3.15,"HellaSwag / 0,489",M2 văn bản (test),"0,630",0.6296194035,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t1,khớp
+Bảng 3.15,"HellaSwag / 0,489",M2 văn bản + nhãn (test),"0,632",0.6317173693,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t2,khớp
+Bảng 3.15,"GSM8K / 0,480",Tần suất theo tác vụ con (dev),"0,480",0.480139544,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev0,khớp
+Bảng 3.15,"GSM8K / 0,480",M2 văn bản (dev),"0,561",0.5609715969,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev1,khớp
+Bảng 3.15,"GSM8K / 0,480",M2 văn bản + nhãn (dev),"0,580",0.5801286747,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev2,khớp
+Bảng 3.15,"GSM8K / 0,480",M2 văn bản (test),"0,567",0.5667453138,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t1,khớp
+Bảng 3.15,"GSM8K / 0,480",M2 văn bản + nhãn (test),"0,585",0.584985468,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t2,khớp
+Bảng 3.15,"ARC-Challenge / 0,455",Tần suất theo tác vụ con (dev),"0,455",0.4553692584,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev0,khớp
+Bảng 3.15,"ARC-Challenge / 0,455",M2 văn bản (dev),"0,569",0.5686952982,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev1,khớp
+Bảng 3.15,"ARC-Challenge / 0,455",M2 văn bản + nhãn (dev),"0,564",0.5641495352,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev2,khớp
+Bảng 3.15,"ARC-Challenge / 0,455",M2 văn bản (test),"0,542",0.5416211492,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t1,khớp
+Bảng 3.15,"ARC-Challenge / 0,455",M2 văn bản + nhãn (test),"0,547",0.5469740004,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t2,khớp
+Bảng 3.15,"Winogrande / 0,473",Tần suất theo tác vụ con (dev),"0,473",0.4725963719,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev0,khớp
+Bảng 3.15,"Winogrande / 0,473",M2 văn bản (dev),"0,522",0.5215419501,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev1,khớp
+Bảng 3.15,"Winogrande / 0,473",M2 văn bản + nhãn (dev),"0,519",0.5188435374,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev2,khớp
+Bảng 3.15,"Winogrande / 0,473",M2 văn bản (test),"0,508",0.508315443,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t1,khớp
+Bảng 3.15,"Winogrande / 0,473",M2 văn bản + nhãn (test),"0,503",0.5025046515,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t2,khớp
+Bảng 3.15,"MBPP / 0,444",Tần suất theo tác vụ con (dev),"0,444",0.4439184747,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev0,khớp
+Bảng 3.15,"MBPP / 0,444",M2 văn bản (dev),"0,506",0.5059500329,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev1,khớp
+Bảng 3.15,"MBPP / 0,444",M2 văn bản + nhãn (dev),"0,497",0.4974030243,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev2,khớp
+Bảng 3.15,"MBPP / 0,444",M2 văn bản (test),"0,695",0.6948214286,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t1,khớp
+Bảng 3.15,"MBPP / 0,444",M2 văn bản + nhãn (test),"0,699",0.69875,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t2,khớp
+Bảng 3.15,"MT-Bench / 0,430",Tần suất theo tác vụ con (dev),"0,430",0.4299768519,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev0,khớp
+Bảng 3.15,"MT-Bench / 0,430",M2 văn bản (dev),"0,638",0.6377314815,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev1,khớp
+Bảng 3.15,"MT-Bench / 0,430",M2 văn bản + nhãn (dev),"0,514",0.5138888889,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: dev2,khớp
+Bảng 3.15,"MT-Bench / 0,430",M2 văn bản (test),"0,400",0.4,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t1,khớp
+Bảng 3.15,"MT-Bench / 0,430",M2 văn bản + nhãn (test),"0,390",0.39,tuan05_m2_dev_phan_biet.csv / tuan05_test_phan_biet.csv: t2,khớp
+Bảng 3.16,"B0 – luôn Mixtral / 0,551 [0,542; 0,560]",Điểm TB [CI 95%],"0,551",0.550972036,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"B0 – luôn Mixtral / 0,551 [0,542; 0,560]",Điểm TB [CI 95%],"0,542",0.5420459443,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"B0 – luôn Mixtral / 0,551 [0,542; 0,560]",Điểm TB [CI 95%],"0,560",0.5595060812,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"B0 – luôn Mixtral / 0,551 [0,542; 0,560]",So với B1,"69,5",69.50510121,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"B0 – luôn Mixtral / 0,551 [0,542; 0,560]",Gọi GPT-4,"0,0",0,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"B0 – luôn Mixtral / 0,551 [0,542; 0,560]",Chi phí TB (10⁻³ USD),"0,134",0.1341287876,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"B0 – luôn Mixtral / 0,551 [0,542; 0,560]",Tiết kiệm,"95,9",95.86690503,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"B0 – luôn Mixtral / 0,551 [0,542; 0,560]",PGR,"0,000",0,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"B1 – luôn GPT-4 / 0,793 [0,786; 0,799]",Điểm TB [CI 95%],"0,793",0.7927073358,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"B1 – luôn GPT-4 / 0,793 [0,786; 0,799]",Điểm TB [CI 95%],"0,786",0.7857443497,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"B1 – luôn GPT-4 / 0,793 [0,786; 0,799]",Điểm TB [CI 95%],"0,799",0.79932975,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"B1 – luôn GPT-4 / 0,793 [0,786; 0,799]",So với B1,"100,0",100,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"B1 – luôn GPT-4 / 0,793 [0,786; 0,799]",Gọi GPT-4,"100,0",100,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"B1 – luôn GPT-4 / 0,793 [0,786; 0,799]",Chi phí TB (10⁻³ USD),"3,245",3.24523846,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"B1 – luôn GPT-4 / 0,793 [0,786; 0,799]",Tiết kiệm,"0,0",0,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"B1 – luôn GPT-4 / 0,793 [0,786; 0,799]",PGR,"1,000",1,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"B2 – ngẫu nhiên, p = 0,5 / 0,677 [0,669; 0,685]",Điểm TB [CI 95%],"0,677",0.6772026432,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"B2 – ngẫu nhiên, p = 0,5 / 0,677 [0,669; 0,685]",Điểm TB [CI 95%],"0,669",0.6692230894,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"B2 – ngẫu nhiên, p = 0,5 / 0,677 [0,669; 0,685]",Điểm TB [CI 95%],"0,685",0.6851850699,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"B2 – ngẫu nhiên, p = 0,5 / 0,677 [0,669; 0,685]",So với B1,"85,4",85.42908746,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"B2 – ngẫu nhiên, p = 0,5 / 0,677 [0,669; 0,685]",Gọi GPT-4,"50,2",50.16280406,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"B2 – ngẫu nhiên, p = 0,5 / 0,677 [0,669; 0,685]",Chi phí TB (10⁻³ USD),"1,691",1.691440356,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"B2 – ngẫu nhiên, p = 0,5 / 0,677 [0,669; 0,685]",Tiết kiệm,"47,9",47.8793199,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"B2 – ngẫu nhiên, p = 0,5 / 0,677 [0,669; 0,685]",PGR,"0,522",0.5221852468,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"B2 – ngẫu nhiên, p = 0,5 / 0,677 [0,669; 0,685]",Hơn B2 cùng chi phí [CI 95%],"+0,005",0.005226458005,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"B2 – ngẫu nhiên, p = 0,5 / 0,677 [0,669; 0,685]",Hơn B2 cùng chi phí [CI 95%],"0,000",-2.901330913e-05,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"B2 – ngẫu nhiên, p = 0,5 / 0,677 [0,669; 0,685]",Hơn B2 cùng chi phí [CI 95%],"+0,011",0.01096475312,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M1-S, điểm A / 0,758 [0,750; 0,765]",Điểm TB [CI 95%],"0,758",0.7576374258,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M1-S, điểm A / 0,758 [0,750; 0,765]",Điểm TB [CI 95%],"0,750",0.7500563829,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M1-S, điểm A / 0,758 [0,750; 0,765]",Điểm TB [CI 95%],"0,765",0.7645820963,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M1-S, điểm A / 0,758 [0,750; 0,765]",So với B1,"95,6",95.5759322,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"M1-S, điểm A / 0,758 [0,750; 0,765]",Gọi GPT-4,"72,5",72.46696035,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"M1-S, điểm A / 0,758 [0,750; 0,765]",Chi phí TB (10⁻³ USD),"1,227",1.226757671,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"M1-S, điểm A / 0,758 [0,750; 0,765]",Tiết kiệm,"62,2",62.19822716,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"M1-S, điểm A / 0,758 [0,750; 0,765]",PGR,"0,855",0.8549243325,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"M1-S, điểm A / 0,758 [0,750; 0,765]",Hơn B2 cùng chi phí [CI 95%],"+0,122",0.1217673957,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M1-S, điểm A / 0,758 [0,750; 0,765]",Hơn B2 cùng chi phí [CI 95%],"+0,116",0.1158886758,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M1-S, điểm A / 0,758 [0,750; 0,765]",Hơn B2 cùng chi phí [CI 95%],"+0,128",0.1277991538,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M1-S, điểm B / 0,761 [0,753; 0,768]",Điểm TB [CI 95%],"0,761",0.7606062057,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M1-S, điểm B / 0,761 [0,753; 0,768]",Điểm TB [CI 95%],"0,753",0.7531113532,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M1-S, điểm B / 0,761 [0,753; 0,768]",Điểm TB [CI 95%],"0,768",0.7677370236,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M1-S, điểm B / 0,761 [0,753; 0,768]",So với B1,"96,0",95.95044368,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"M1-S, điểm B / 0,761 [0,753; 0,768]",Gọi GPT-4,"76,2",76.18272362,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"M1-S, điểm B / 0,761 [0,753; 0,768]",Chi phí TB (10⁻³ USD),"1,282",1.281939916,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"M1-S, điểm B / 0,761 [0,753; 0,768]",Tiết kiệm,"60,5",60.49782068,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"M1-S, điểm B / 0,761 [0,753; 0,768]",PGR,"0,867",0.8672054512,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"M1-S, điểm B / 0,761 [0,753; 0,768]",Hơn B2 cùng chi phí [CI 95%],"+0,120",0.1204484783,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M1-S, điểm B / 0,761 [0,753; 0,768]",Hơn B2 cùng chi phí [CI 95%],"+0,115",0.1145677515,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M1-S, điểm B / 0,761 [0,753; 0,768]",Hơn B2 cùng chi phí [CI 95%],"+0,126",0.1264777525,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M1-T, điểm A và B / 0,761 [0,754; 0,768]",Điểm TB [CI 95%],"0,761",0.7611808083,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M1-T, điểm A và B / 0,761 [0,754; 0,768]",Điểm TB [CI 95%],"0,754",0.7536963704,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M1-T, điểm A và B / 0,761 [0,754; 0,768]",Điểm TB [CI 95%],"0,768",0.7682002969,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M1-T, điểm A và B / 0,761 [0,754; 0,768]",So với B1,"96,0",96.02292977,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"M1-T, điểm A và B / 0,761 [0,754; 0,768]",Gọi GPT-4,"77,2",77.21700824,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"M1-T, điểm A và B / 0,761 [0,754; 0,768]",Chi phí TB (10⁻³ USD),"1,319",1.319012143,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"M1-T, điểm A và B / 0,761 [0,754; 0,768]",Tiết kiệm,"59,4",59.3554631,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"M1-T, điểm A và B / 0,761 [0,754; 0,768]",PGR,"0,870",0.869582442,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"M1-T, điểm A và B / 0,761 [0,754; 0,768]",Hơn B2 cùng chi phí [CI 95%],"+0,118",0.118142544,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M1-T, điểm A và B / 0,761 [0,754; 0,768]",Hơn B2 cùng chi phí [CI 95%],"+0,112",0.1122015007,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M1-T, điểm A và B / 0,761 [0,754; 0,768]",Hơn B2 cùng chi phí [CI 95%],"+0,124",0.1240290972,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-C, điểm A / 0,753 [0,746; 0,760]",Điểm TB [CI 95%],"0,753",0.7532225627,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-C, điểm A / 0,753 [0,746; 0,760]",Điểm TB [CI 95%],"0,746",0.7455033758,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-C, điểm A / 0,753 [0,746; 0,760]",Điểm TB [CI 95%],"0,760",0.760155023,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-C, điểm A / 0,753 [0,746; 0,760]",So với B1,"95,0",95.0189974,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"M2-C, điểm A / 0,753 [0,746; 0,760]",Gọi GPT-4,"71,8",71.77743727,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"M2-C, điểm A / 0,753 [0,746; 0,760]",Chi phí TB (10⁻³ USD),"1,182",1.181786439,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"M2-C, điểm A / 0,753 [0,746; 0,760]",Tiết kiệm,"63,6",63.58398762,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"M2-C, điểm A / 0,753 [0,746; 0,760]",PGR,"0,837",0.8366611204,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"M2-C, điểm A / 0,753 [0,746; 0,760]",Hơn B2 cùng chi phí [CI 95%],"+0,121",0.1208468273,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-C, điểm A / 0,753 [0,746; 0,760]",Hơn B2 cùng chi phí [CI 95%],"+0,115",0.1150955852,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-C, điểm A / 0,753 [0,746; 0,760]",Hơn B2 cùng chi phí [CI 95%],"+0,127",0.1269775245,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-C, điểm B / 0,766 [0,759; 0,773]",Điểm TB [CI 95%],"0,766",0.7659356445,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-C, điểm B / 0,766 [0,759; 0,773]",Điểm TB [CI 95%],"0,759",0.758709299,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-C, điểm B / 0,766 [0,759; 0,773]",Điểm TB [CI 95%],"0,773",0.7729267621,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-C, điểm B / 0,766 [0,759; 0,773]",So với B1,"96,6",96.62275218,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"M2-C, điểm B / 0,766 [0,759; 0,773]",Gọi GPT-4,"80,1",80.10917449,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"M2-C, điểm B / 0,766 [0,759; 0,773]",Chi phí TB (10⁻³ USD),"1,613",1.612521873,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"M2-C, điểm B / 0,766 [0,759; 0,773]",Tiết kiệm,"50,3",50.31114376,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"M2-C, điểm B / 0,766 [0,759; 0,773]",PGR,"0,889",0.8892520403,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"M2-C, điểm B / 0,766 [0,759; 0,773]",Hơn B2 cùng chi phí [CI 95%],"+0,100",0.1000914782,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-C, điểm B / 0,766 [0,759; 0,773]",Hơn B2 cùng chi phí [CI 95%],"+0,095",0.09480936932,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-C, điểm B / 0,766 [0,759; 0,773]",Hơn B2 cùng chi phí [CI 95%],"+0,106",0.1059838014,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-CS, điểm A / 0,754 [0,746; 0,761]",Điểm TB [CI 95%],"0,754",0.7541898104,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-CS, điểm A / 0,754 [0,746; 0,761]",Điểm TB [CI 95%],"0,746",0.7464997127,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-CS, điểm A / 0,754 [0,746; 0,761]",Điểm TB [CI 95%],"0,761",0.7609849646,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-CS, điểm A / 0,754 [0,746; 0,761]",So với B1,"95,1",95.14101565,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"M2-CS, điểm A / 0,754 [0,746; 0,761]",Gọi GPT-4,"71,2",71.193258,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"M2-CS, điểm A / 0,754 [0,746; 0,761]",Chi phí TB (10⁻³ USD),"1,159",1.159134553,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"M2-CS, điểm A / 0,754 [0,746; 0,761]",Tiết kiệm,"64,3",64.28199138,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"M2-CS, điểm A / 0,754 [0,746; 0,761]",PGR,"0,841",0.8406623881,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"M2-CS, điểm A / 0,754 [0,746; 0,761]",Hơn B2 cùng chi phí [CI 95%],"+0,124",0.1235741417,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-CS, điểm A / 0,754 [0,746; 0,761]",Hơn B2 cùng chi phí [CI 95%],"+0,118",0.1178371603,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-CS, điểm A / 0,754 [0,746; 0,761]",Hơn B2 cùng chi phí [CI 95%],"+0,130",0.1299324701,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-CS, điểm B / 0,767 [0,759; 0,774]",Điểm TB [CI 95%],"0,767",0.7668310668,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-CS, điểm B / 0,767 [0,759; 0,774]",Điểm TB [CI 95%],"0,759",0.7594981804,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-CS, điểm B / 0,767 [0,759; 0,774]",Điểm TB [CI 95%],"0,774",0.7735470935,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-CS, điểm B / 0,767 [0,759; 0,774]",So với B1,"96,7",96.73570967,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"M2-CS, điểm B / 0,767 [0,759; 0,774]",Gọi GPT-4,"80,1",80.09002107,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"M2-CS, điểm B / 0,767 [0,759; 0,774]",Chi phí TB (10⁻³ USD),"1,608",1.607988125,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"M2-CS, điểm B / 0,767 [0,759; 0,774]",Tiết kiệm,"50,5",50.45084838,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"M2-CS, điểm B / 0,767 [0,759; 0,774]",PGR,"0,893",0.8929561841,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"M2-CS, điểm B / 0,767 [0,759; 0,774]",Hơn B2 cùng chi phí [CI 95%],"+0,101",0.1013391758,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-CS, điểm B / 0,767 [0,759; 0,774]",Hơn B2 cùng chi phí [CI 95%],"+0,096",0.09611647269,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-CS, điểm B / 0,767 [0,759; 0,774]",Hơn B2 cùng chi phí [CI 95%],"+0,107",0.1067585422,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-P, điểm A / 0,755 [0,747; 0,762]",Điểm TB [CI 95%],"0,755",0.754563302,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-P, điểm A / 0,755 [0,747; 0,762]",Điểm TB [CI 95%],"0,747",0.7470119469,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-P, điểm A / 0,755 [0,747; 0,762]",Điểm TB [CI 95%],"0,762",0.7615521452,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-P, điểm A / 0,755 [0,747; 0,762]",So với B1,"95,2",95.18813161,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"M2-P, điểm A / 0,755 [0,747; 0,762]",Gọi GPT-4,"69,6",69.58437081,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"M2-P, điểm A / 0,755 [0,747; 0,762]",Chi phí TB (10⁻³ USD),"2,855",2.855217468,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"M2-P, điểm A / 0,755 [0,747; 0,762]",Tiết kiệm,"12,0",12.01825373,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"M2-P, điểm A / 0,755 [0,747; 0,762]",PGR,"0,842",0.8422074321,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"M2-P, điểm A / 0,755 [0,747; 0,762]",Hơn B2 cùng chi phí [CI 95%],"-0,008",-0.007839142089,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-P, điểm A / 0,755 [0,747; 0,762]",Hơn B2 cùng chi phí [CI 95%],"-0,012",-0.01224556811,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-P, điểm A / 0,755 [0,747; 0,762]",Hơn B2 cùng chi phí [CI 95%],"-0,004",-0.003633370848,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-P, điểm B / 0,669 [0,662; 0,678]",Điểm TB [CI 95%],"0,669",0.6694598736,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-P, điểm B / 0,669 [0,662; 0,678]",Điểm TB [CI 95%],"0,662",0.6615252107,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-P, điểm B / 0,669 [0,662; 0,678]",Điểm TB [CI 95%],"0,678",0.6777774852,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"M2-P, điểm B / 0,669 [0,662; 0,678]",So với B1,"84,5",84.45233737,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"M2-P, điểm B / 0,669 [0,662; 0,678]",Gọi GPT-4,"31,3",31.34457001,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"M2-P, điểm B / 0,669 [0,662; 0,678]",Chi phí TB (10⁻³ USD),"1,599",1.59885135,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"M2-P, điểm B / 0,669 [0,662; 0,678]",Tiết kiệm,"50,7",50.7323924,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"M2-P, điểm B / 0,669 [0,662; 0,678]",PGR,"0,490",0.4901552967,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"M2-P, điểm B / 0,669 [0,662; 0,678]",Hơn B2 cùng chi phí [CI 95%],"+0,005",0.004677916031,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-P, điểm B / 0,669 [0,662; 0,678]",Hơn B2 cùng chi phí [CI 95%],"-0,001",-0.0005804159959,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"M2-P, điểm B / 0,669 [0,662; 0,678]",Hơn B2 cùng chi phí [CI 95%],"+0,010",0.01000513275,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"Oracle (tham chiếu) / 0,831 [0,825; 0,837]",Điểm TB [CI 95%],"0,831",0.8314547022,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"Oracle (tham chiếu) / 0,831 [0,825; 0,837]",Điểm TB [CI 95%],"0,825",0.8250428558,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"Oracle (tham chiếu) / 0,831 [0,825; 0,837]",Điểm TB [CI 95%],"0,837",0.8374274564,"tuan05_test_tong_hop.csv: diem_tb, diem_ci_lo, diem_ci_hi",khớp
+Bảng 3.16,"Oracle (tham chiếu) / 0,831 [0,825; 0,837]",So với B1,"104,9",104.8879788,tuan05_test_tong_hop.csv: ty_le_diem_B1,khớp
+Bảng 3.16,"Oracle (tham chiếu) / 0,831 [0,825; 0,837]",Gọi GPT-4,"33,8",33.79620762,tuan05_test_tong_hop.csv: ty_le_goi_manh,khớp
+Bảng 3.16,"Oracle (tham chiếu) / 0,831 [0,825; 0,837]",Chi phí TB (10⁻³ USD),"1,412",1.412357403,tuan05_test_tong_hop.csv: chi_phi_tb_usd,khớp
+Bảng 3.16,"Oracle (tham chiếu) / 0,831 [0,825; 0,837]",Tiết kiệm,"56,5",56.47908712,tuan05_test_tong_hop.csv: tiet_kiem_so_voi_B1,khớp
+Bảng 3.16,"Oracle (tham chiếu) / 0,831 [0,825; 0,837]",PGR,"1,160",1.160288408,tuan05_test_tong_hop.csv: PGR,khớp
+Bảng 3.16,"Oracle (tham chiếu) / 0,831 [0,825; 0,837]",Hơn B2 cùng chi phí [CI 95%],"+0,181",0.1811634489,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"Oracle (tham chiếu) / 0,831 [0,825; 0,837]",Hơn B2 cùng chi phí [CI 95%],"+0,176",0.1762130127,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.16,"Oracle (tham chiếu) / 0,831 [0,825; 0,837]",Hơn B2 cùng chi phí [CI 95%],"+0,186",0.1855531397,"tuan05_test_tong_hop.csv: hon_B2_cung_chi_phi, hon_B2_ci_lo, hon_B2_ci_hi",khớp
+Bảng 3.17,M2-C so với M1-S / A,Chênh điểm [CI 95%],"-0,0044",-0.004414863053,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M2-C so với M1-S / A,Chênh điểm [CI 95%],"-0,0066",-0.006579678223,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M2-C so với M1-S / A,Chênh điểm [CI 95%],"-0,0022",-0.0022313733,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M2-C so với M1-S / A,"Chênh chi phí, 10⁻³ USD [CI 95%]","-0,045",-0.04497123156,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M2-C so với M1-S / A,"Chênh chi phí, 10⁻³ USD [CI 95%]","-0,065",-0.06529826422,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M2-C so với M1-S / A,"Chênh chi phí, 10⁻³ USD [CI 95%]","-0,022",-0.02212575273,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M2-C so với M1-S / A,Chênh chi phí tương đối,"-3,7",-3.665861044,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: td",khớp
+Bảng 3.17,M2-C so với M1-S / B,Chênh điểm [CI 95%],"+0,0053",0.005329438805,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M2-C so với M1-S / B,Chênh điểm [CI 95%],"+0,0040",0.004035984486,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M2-C so với M1-S / B,Chênh điểm [CI 95%],"+0,0066",0.006641567707,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M2-C so với M1-S / B,"Chênh chi phí, 10⁻³ USD [CI 95%]","+0,331",0.3305819575,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M2-C so với M1-S / B,"Chênh chi phí, 10⁻³ USD [CI 95%]","+0,296",0.2956480684,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M2-C so với M1-S / B,"Chênh chi phí, 10⁻³ USD [CI 95%]","+0,366",0.3660295528,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M2-C so với M1-S / B,Chênh chi phí tương đối,"+25,8",25.78763275,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: td",khớp
+Bảng 3.17,M2-CS so với M1-S / A,Chênh điểm [CI 95%],"-0,0034",-0.003447615399,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M2-CS so với M1-S / A,Chênh điểm [CI 95%],"-0,0053",-0.005267190193,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M2-CS so với M1-S / A,Chênh điểm [CI 95%],"-0,0016",-0.001628040605,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M2-CS so với M1-S / A,"Chênh chi phí, 10⁻³ USD [CI 95%]","-0,068",-0.06762311818,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M2-CS so với M1-S / A,"Chênh chi phí, 10⁻³ USD [CI 95%]","-0,077",-0.07695565361,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M2-CS so với M1-S / A,"Chênh chi phí, 10⁻³ USD [CI 95%]","-0,057",-0.05727394321,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M2-CS so với M1-S / A,Chênh chi phí tương đối,"-5,5",-5.512345248,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: td",khớp
+Bảng 3.17,M2-CS so với M1-S / B,Chênh điểm [CI 95%],"+0,0062",0.006224861138,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M2-CS so với M1-S / B,Chênh điểm [CI 95%],"+0,0048",0.004788354721,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M2-CS so với M1-S / B,Chênh điểm [CI 95%],"+0,0077",0.007685309328,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M2-CS so với M1-S / B,"Chênh chi phí, 10⁻³ USD [CI 95%]","+0,326",0.3260482092,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M2-CS so với M1-S / B,"Chênh chi phí, 10⁻³ USD [CI 95%]","+0,292",0.2916616347,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M2-CS so với M1-S / B,"Chênh chi phí, 10⁻³ USD [CI 95%]","+0,358",0.3575353285,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M2-CS so với M1-S / B,Chênh chi phí tương đối,"+25,4",25.43396965,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: td",khớp
+Bảng 3.17,M1-S so với M1-T / A,Chênh điểm [CI 95%],"-0,0035",-0.003543382494,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M1-S so với M1-T / A,Chênh điểm [CI 95%],"-0,0051",-0.005075656005,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M1-S so với M1-T / A,Chênh điểm [CI 95%],"-0,0020",-0.002011108983,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M1-S so với M1-T / A,"Chênh chi phí, 10⁻³ USD [CI 95%]","-0,092",-0.09225447232,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M1-S so với M1-T / A,"Chênh chi phí, 10⁻³ USD [CI 95%]","-0,101",-0.101471652,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M1-S so với M1-T / A,"Chênh chi phí, 10⁻³ USD [CI 95%]","-0,083",-0.08252552193,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M1-S so với M1-T / A,Chênh chi phí tương đối,"-7,0",-6.994209477,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: td",khớp
+Bảng 3.17,M1-S so với M1-T / B,Chênh điểm [CI 95%],"-0,0006",-0.0005746025666,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M1-S so với M1-T / B,Chênh điểm [CI 95%],"-0,0012",-0.001244972228,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M1-S so với M1-T / B,Chênh điểm [CI 95%],"+0,0001",9.576709443e-05,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_diem, diem_lo, diem_hi",khớp
+Bảng 3.17,M1-S so với M1-T / B,"Chênh chi phí, 10⁻³ USD [CI 95%]","-0,037",-0.03707222754,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M1-S so với M1-T / B,"Chênh chi phí, 10⁻³ USD [CI 95%]","-0,044",-0.04419126844,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M1-S so với M1-T / B,"Chênh chi phí, 10⁻³ USD [CI 95%]","-0,030",-0.03020623013,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: chenh_chi_phi_usd, cp_lo, cp_hi",khớp
+Bảng 3.17,M1-S so với M1-T / B,Chênh chi phí tương đối,"-2,8",-2.810605477,"tuan05_test_so_sanh_cap.csv, tuan05_test_tong_hop.csv: td",khớp
+Bảng 3.18,MMLU / 4.173,n,4173,4173,tuan05_test_theo_nhom.csv: n,khớp
+Bảng 3.18,MMLU / 4.173,Điểm B0,"0,634",0.6340762042,tuan05_test_theo_nhom.csv: b0,khớp
+Bảng 3.18,MMLU / 4.173,Điểm B1,"0,814",0.8140426552,tuan05_test_theo_nhom.csv: b1,khớp
+Bảng 3.18,MMLU / 4.173,M1-S: gọi GPT-4,"88,1",88.11406662,tuan05_test_theo_nhom.csv: M1-S_g,khớp
+Bảng 3.18,MMLU / 4.173,M1-S: điểm,"0,805",0.8051761323,tuan05_test_theo_nhom.csv: M1-S_d,khớp
+Bảng 3.18,MMLU / 4.173,M1-S: tiết kiệm,"16,1",16.11074745,tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.18,MMLU / 4.173,M2-C: gọi GPT-4,"86,1",86.07716271,tuan05_test_theo_nhom.csv: M2-C_g,khớp
+Bảng 3.18,MMLU / 4.173,M2-C: điểm,"0,794",0.7941528876,tuan05_test_theo_nhom.csv: M2-C_d,khớp
+Bảng 3.18,MMLU / 4.173,M2-C: tiết kiệm,"29,2",29.19114556,tuan05_test_theo_nhom.csv: M2-C_t,khớp
+Bảng 3.18,MMLU / 4.173,Oracle gọi GPT-4,"22,0",21.95063503,tuan05_test_theo_nhom.csv: orc,khớp
+Bảng 3.18,HellaSwag / 3.031,n,3031,3031,tuan05_test_theo_nhom.csv: n,khớp
+Bảng 3.18,HellaSwag / 3.031,Điểm B0,"0,417",0.4170240845,tuan05_test_theo_nhom.csv: b0,khớp
+Bảng 3.18,HellaSwag / 3.031,Điểm B1,"0,841",0.8413064995,tuan05_test_theo_nhom.csv: b1,khớp
+Bảng 3.18,HellaSwag / 3.031,M1-S: gọi GPT-4,"100,0",100,tuan05_test_theo_nhom.csv: M1-S_g,khớp
+Bảng 3.18,HellaSwag / 3.031,M1-S: điểm,"0,841",0.8413064995,tuan05_test_theo_nhom.csv: M1-S_d,khớp
+Bảng 3.18,HellaSwag / 3.031,M1-S: tiết kiệm,"0,0",0,tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.18,HellaSwag / 3.031,M2-C: gọi GPT-4,"100,0",100,tuan05_test_theo_nhom.csv: M2-C_g,khớp
+Bảng 3.18,HellaSwag / 3.031,M2-C: điểm,"0,841",0.8413064995,tuan05_test_theo_nhom.csv: M2-C_d,khớp
+Bảng 3.18,HellaSwag / 3.031,M2-C: tiết kiệm,"0,0",0,tuan05_test_theo_nhom.csv: M2-C_t,khớp
+Bảng 3.18,HellaSwag / 3.031,Oracle gọi GPT-4,"46,0",45.95842956,tuan05_test_theo_nhom.csv: orc,khớp
+Bảng 3.18,GSM8K / 2.231,n,2231,2231,tuan05_test_theo_nhom.csv: n,khớp
+Bảng 3.18,GSM8K / 2.231,Điểm B0,"0,516",0.5158000896,tuan05_test_theo_nhom.csv: b0,khớp
+Bảng 3.18,GSM8K / 2.231,Điểm B1,"0,653",0.6531824294,tuan05_test_theo_nhom.csv: b1,khớp
+Bảng 3.18,GSM8K / 2.231,M1-S: gọi GPT-4,"0,0",0,tuan05_test_theo_nhom.csv: M1-S_g,khớp
+Bảng 3.18,GSM8K / 2.231,M1-S: điểm,"0,516",0.5158000896,tuan05_test_theo_nhom.csv: M1-S_d,khớp
+Bảng 3.18,GSM8K / 2.231,M1-S: tiết kiệm,"96,9",96.90448459,tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.18,GSM8K / 2.231,M2-C: gọi GPT-4,"0,0",0,tuan05_test_theo_nhom.csv: M2-C_g,khớp
+Bảng 3.18,GSM8K / 2.231,M2-C: điểm,"0,516",0.5158000896,tuan05_test_theo_nhom.csv: M2-C_d,khớp
+Bảng 3.18,GSM8K / 2.231,M2-C: tiết kiệm,"96,9",96.90448459,tuan05_test_theo_nhom.csv: M2-C_t,khớp
+Bảng 3.18,GSM8K / 2.231,Oracle gọi GPT-4,"43,7",43.74719857,tuan05_test_theo_nhom.csv: orc,khớp
+Bảng 3.18,ARC-Challenge / 467,n,467,467,tuan05_test_theo_nhom.csv: n,khớp
+Bảng 3.18,ARC-Challenge / 467,Điểm B0,"0,824",0.8244111349,tuan05_test_theo_nhom.csv: b0,khớp
+Bảng 3.18,ARC-Challenge / 467,Điểm B1,"0,957",0.9571734475,tuan05_test_theo_nhom.csv: b1,khớp
+Bảng 3.18,ARC-Challenge / 467,M1-S: gọi GPT-4,"100,0",100,tuan05_test_theo_nhom.csv: M1-S_g,khớp
+Bảng 3.18,ARC-Challenge / 467,M1-S: điểm,"0,957",0.9571734475,tuan05_test_theo_nhom.csv: M1-S_d,khớp
+Bảng 3.18,ARC-Challenge / 467,M1-S: tiết kiệm,"0,0",0,tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.18,ARC-Challenge / 467,M2-C: gọi GPT-4,"99,6",99.57173448,tuan05_test_theo_nhom.csv: M2-C_g,khớp
+Bảng 3.18,ARC-Challenge / 467,M2-C: điểm,"0,955",0.9550321199,tuan05_test_theo_nhom.csv: M2-C_d,khớp
+Bảng 3.18,ARC-Challenge / 467,M2-C: tiết kiệm,"0,7",0.6905908502,tuan05_test_theo_nhom.csv: M2-C_t,khớp
+Bảng 3.18,ARC-Challenge / 467,Oracle gọi GPT-4,"14,8",14.7751606,tuan05_test_theo_nhom.csv: orc,khớp
+Bảng 3.18,Winogrande / 392,n,392,392,tuan05_test_theo_nhom.csv: n,khớp
+Bảng 3.18,Winogrande / 392,Điểm B0,"0,577",0.5765306122,tuan05_test_theo_nhom.csv: b0,khớp
+Bảng 3.18,Winogrande / 392,Điểm B1,"0,821",0.8214285714,tuan05_test_theo_nhom.csv: b1,khớp
+Bảng 3.18,Winogrande / 392,M1-S: gọi GPT-4,"100,0",100,tuan05_test_theo_nhom.csv: M1-S_g,khớp
+Bảng 3.18,Winogrande / 392,M1-S: điểm,"0,821",0.8214285714,tuan05_test_theo_nhom.csv: M1-S_d,khớp
+Bảng 3.18,Winogrande / 392,M1-S: tiết kiệm,"0,0",0,tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.18,Winogrande / 392,M2-C: gọi GPT-4,"100,0",100,tuan05_test_theo_nhom.csv: M2-C_g,khớp
+Bảng 3.18,Winogrande / 392,M2-C: điểm,"0,821",0.8214285714,tuan05_test_theo_nhom.csv: M2-C_d,khớp
+Bảng 3.18,Winogrande / 392,M2-C: tiết kiệm,"0,0",0,tuan05_test_theo_nhom.csv: M2-C_t,khớp
+Bảng 3.18,Winogrande / 392,Oracle gọi GPT-4,"34,9",34.94897959,tuan05_test_theo_nhom.csv: orc,khớp
+Bảng 3.18,MBPP / 128,n,128,128,tuan05_test_theo_nhom.csv: n,khớp
+Bảng 3.18,MBPP / 128,Điểm B0,"0,539",0.5390625,tuan05_test_theo_nhom.csv: b0,khớp
+Bảng 3.18,MBPP / 128,Điểm B1,"0,695",0.6953125,tuan05_test_theo_nhom.csv: b1,khớp
+Bảng 3.18,MBPP / 128,M1-S: gọi GPT-4,"0,0",0,tuan05_test_theo_nhom.csv: M1-S_g,khớp
+Bảng 3.18,MBPP / 128,M1-S: điểm,"0,539",0.5390625,tuan05_test_theo_nhom.csv: M1-S_d,khớp
+Bảng 3.18,MBPP / 128,M1-S: tiết kiệm,"98,2",98.15125189,tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.18,MBPP / 128,M2-C: gọi GPT-4,"0,0",0,tuan05_test_theo_nhom.csv: M2-C_g,khớp
+Bảng 3.18,MBPP / 128,M2-C: điểm,"0,539",0.5390625,tuan05_test_theo_nhom.csv: M2-C_d,khớp
+Bảng 3.18,MBPP / 128,M2-C: tiết kiệm,"98,2",98.15125189,tuan05_test_theo_nhom.csv: M2-C_t,khớp
+Bảng 3.18,MBPP / 128,Oracle gọi GPT-4,"21,9",21.875,tuan05_test_theo_nhom.csv: orc,khớp
+Bảng 3.18,MT-Bench / 20,n,20,20,tuan05_test_theo_nhom.csv: n,khớp
+Bảng 3.18,MT-Bench / 20,Điểm B0,"0,625",0.625,tuan05_test_theo_nhom.csv: b0,khớp
+Bảng 3.18,MT-Bench / 20,Điểm B1,"0,760",0.76,tuan05_test_theo_nhom.csv: b1,khớp
+Bảng 3.18,MT-Bench / 20,M1-S: gọi GPT-4,"0,0",0,tuan05_test_theo_nhom.csv: M1-S_g,khớp
+Bảng 3.18,MT-Bench / 20,M1-S: điểm,"0,625",0.625,tuan05_test_theo_nhom.csv: M1-S_d,khớp
+Bảng 3.18,MT-Bench / 20,M1-S: tiết kiệm,"98,3",98.31457836,tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.18,MT-Bench / 20,M2-C: gọi GPT-4,"75,0",75,tuan05_test_theo_nhom.csv: M2-C_g,khớp
+Bảng 3.18,MT-Bench / 20,M2-C: điểm,"0,670",0.67,tuan05_test_theo_nhom.csv: M2-C_d,khớp
+Bảng 3.18,MT-Bench / 20,M2-C: tiết kiệm,"24,5",24.52976942,tuan05_test_theo_nhom.csv: M2-C_t,khớp
+Bảng 3.18,MT-Bench / 20,Oracle gọi GPT-4,"50,0",50,tuan05_test_theo_nhom.csv: orc,khớp
+Bảng 3.18,Cộng 7 bộ / 10.442,n,10442,10442,tuan05_test_theo_nhom.csv: n,khớp
+Bảng 3.18,Cộng 7 bộ / 10.442,Điểm B0,"0,551",0.550972036,tuan05_test_theo_nhom.csv: b0,khớp
+Bảng 3.18,Cộng 7 bộ / 10.442,Điểm B1,"0,793",0.7927073358,tuan05_test_theo_nhom.csv: b1,khớp
+Bảng 3.18,Cộng 7 bộ / 10.442,M1-S: gọi GPT-4,"72,5",72.46696035,tuan05_test_theo_nhom.csv: M1-S_g,khớp
+Bảng 3.18,Cộng 7 bộ / 10.442,M1-S: điểm,"0,758",0.7576374258,tuan05_test_theo_nhom.csv: M1-S_d,khớp
+Bảng 3.18,Cộng 7 bộ / 10.442,M1-S: tiết kiệm,"62,2",62.19822716,tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.18,Cộng 7 bộ / 10.442,M2-C: gọi GPT-4,"71,8",71.77743727,tuan05_test_theo_nhom.csv: M2-C_g,khớp
+Bảng 3.18,Cộng 7 bộ / 10.442,M2-C: điểm,"0,753",0.7532225627,tuan05_test_theo_nhom.csv: M2-C_d,khớp
+Bảng 3.18,Cộng 7 bộ / 10.442,M2-C: tiết kiệm,"63,6",63.58398762,tuan05_test_theo_nhom.csv: M2-C_t,khớp
+Bảng 3.18,Cộng 7 bộ / 10.442,Oracle gọi GPT-4,"33,8",33.79620762,tuan05_test_theo_nhom.csv: orc,khớp
+Bảng 3.19,"B0 / 66,2%",Đúng,"66,2",66.20379238,tuan05_test_loi.csv: dung,khớp
+Bảng 3.19,"B0 / 66,2%",Gọi thiếu,"33,8",33.79620762,tuan05_test_loi.csv: thieu,khớp
+Bảng 3.19,"B0 / 66,2%",Gọi thừa,"0,0",0,tuan05_test_loi.csv: thua,khớp
+Bảng 3.19,"B0 / 66,2%",Gọi có hại,"0,0",0,tuan05_test_loi.csv: hai,khớp
+Bảng 3.19,"B0 / 66,2%",Điểm mất do gọi thiếu,"0,280",0.2804826662,tuan05_test_loi.csv: mat_diem_thieu,khớp
+Bảng 3.19,"B0 / 66,2%",Điểm mất do gọi có hại,"0,000",0,tuan05_test_loi.csv: mat_diem_hai,khớp
+Bảng 3.19,"B0 / 66,2%",Kém Oracle,"0,280",0.2804826662,tuan05_test_loi.csv: kem_oracle,khớp
+Bảng 3.19,"B0 / 66,2%",Chi phí gọi thừa và có hại (10⁻³ USD),"0,000",0,tuan05_test_loi.csv: lang_phi_usd,khớp
+Bảng 3.19,"B1 / 33,8%",Đúng,"33,8",33.79620762,tuan05_test_loi.csv: dung,khớp
+Bảng 3.19,"B1 / 33,8%",Gọi thiếu,"0,0",0,tuan05_test_loi.csv: thieu,khớp
+Bảng 3.19,"B1 / 33,8%",Gọi thừa,"60,5",60.47692013,tuan05_test_loi.csv: thua,khớp
+Bảng 3.19,"B1 / 33,8%",Gọi có hại,"5,7",5.726872247,tuan05_test_loi.csv: hai,khớp
+Bảng 3.19,"B1 / 33,8%",Điểm mất do gọi thiếu,"0,000",0,tuan05_test_loi.csv: mat_diem_thieu,khớp
+Bảng 3.19,"B1 / 33,8%",Điểm mất do gọi có hại,"0,039",0.0387473664,tuan05_test_loi.csv: mat_diem_hai,khớp
+Bảng 3.19,"B1 / 33,8%",Kém Oracle,"0,039",0.0387473664,tuan05_test_loi.csv: kem_oracle,khớp
+Bảng 3.19,"B1 / 33,8%",Chi phí gọi thừa và có hại (10⁻³ USD),"1,833",1.832881057,tuan05_test_loi.csv: lang_phi_usd,khớp
+Bảng 3.19,"M1-S, điểm A / 40,9%",Đúng,"40,9",40.89254932,tuan05_test_loi.csv: dung,khớp
+Bảng 3.19,"M1-S, điểm A / 40,9%",Gọi thiếu,"10,2",10.21834898,tuan05_test_loi.csv: thieu,khớp
+Bảng 3.19,"M1-S, điểm A / 40,9%",Gọi thừa,"46,0",45.97778203,tuan05_test_loi.csv: thua,khớp
+Bảng 3.19,"M1-S, điểm A / 40,9%",Gọi có hại,"2,9",2.911319671,tuan05_test_loi.csv: hai,khớp
+Bảng 3.19,"M1-S, điểm A / 40,9%",Điểm mất do gọi thiếu,"0,045",0.04470407968,tuan05_test_loi.csv: mat_diem_thieu,khớp
+Bảng 3.19,"M1-S, điểm A / 40,9%",Điểm mất do gọi có hại,"0,029",0.02911319671,tuan05_test_loi.csv: mat_diem_hai,khớp
+Bảng 3.19,"M1-S, điểm A / 40,9%",Kém Oracle,"0,074",0.07381727638,tuan05_test_loi.csv: kem_oracle,khớp
+Bảng 3.19,"M1-S, điểm A / 40,9%",Chi phí gọi thừa và có hại (10⁻³ USD),"0,678",0.6775317181,tuan05_test_loi.csv: lang_phi_usd,khớp
+Bảng 3.19,"M1-S, điểm B / 38,0%",Đúng,"38,0",38.01953649,tuan05_test_loi.csv: dung,khớp
+Bảng 3.19,"M1-S, điểm B / 38,0%",Gọi thiếu,"9,8",9.79697376,tuan05_test_loi.csv: thieu,khớp
+Bảng 3.19,"M1-S, điểm B / 38,0%",Gọi thừa,"49,1",49.14767286,tuan05_test_loi.csv: thua,khớp
+Bảng 3.19,"M1-S, điểm B / 38,0%",Gọi có hại,"3,0",3.035816893,tuan05_test_loi.csv: hai,khớp
+Bảng 3.19,"M1-S, điểm B / 38,0%",Điểm mất do gọi thiếu,"0,040",0.04049032752,tuan05_test_loi.csv: mat_diem_thieu,khớp
+Bảng 3.19,"M1-S, điểm B / 38,0%",Điểm mất do gọi có hại,"0,030",0.03035816893,tuan05_test_loi.csv: mat_diem_hai,khớp
+Bảng 3.19,"M1-S, điểm B / 38,0%",Kém Oracle,"0,071",0.07084849646,tuan05_test_loi.csv: kem_oracle,khớp
+Bảng 3.19,"M1-S, điểm B / 38,0%",Chi phí gọi thừa và có hại (10⁻³ USD),"0,726",0.7256745643,tuan05_test_loi.csv: lang_phi_usd,khớp
+Bảng 3.19,"M2-C, điểm A / 40,6%",Đúng,"40,6",40.58609462,tuan05_test_loi.csv: dung,khớp
+Bảng 3.19,"M2-C, điểm A / 40,6%",Gọi thiếu,"10,7",10.71633787,tuan05_test_loi.csv: thieu,khớp
+Bảng 3.19,"M2-C, điểm A / 40,6%",Gọi thừa,"45,9",45.86286152,tuan05_test_loi.csv: thua,khớp
+Bảng 3.19,"M2-C, điểm A / 40,6%",Gọi có hại,"2,8",2.834705995,tuan05_test_loi.csv: hai,khớp
+Bảng 3.19,"M2-C, điểm A / 40,6%",Điểm mất do gọi thiếu,"0,050",0.05006703697,tuan05_test_loi.csv: mat_diem_thieu,khớp
+Bảng 3.19,"M2-C, điểm A / 40,6%",Điểm mất do gọi có hại,"0,028",0.02816510247,tuan05_test_loi.csv: mat_diem_hai,khớp
+Bảng 3.19,"M2-C, điểm A / 40,6%",Kém Oracle,"0,078",0.07823213944,tuan05_test_loi.csv: kem_oracle,khớp
+Bảng 3.19,"M2-C, điểm A / 40,6%",Chi phí gọi thừa và có hại (10⁻³ USD),"0,643",0.6426105727,tuan05_test_loi.csv: lang_phi_usd,khớp
+Bảng 3.19,"M2-C, điểm B / 37,8%",Đúng,"37,8",37.75138862,tuan05_test_loi.csv: dung,khớp
+Bảng 3.19,"M2-C, điểm B / 37,8%",Gọi thiếu,"8,0",7.967822256,tuan05_test_loi.csv: thieu,khớp
+Bảng 3.19,"M2-C, điểm B / 37,8%",Gọi thừa,"50,7",50.69909979,tuan05_test_loi.csv: thua,khớp
+Bảng 3.19,"M2-C, điểm B / 37,8%",Gọi có hại,"3,6",3.581689332,tuan05_test_loi.csv: hai,khớp
+Bảng 3.19,"M2-C, điểm B / 37,8%",Điểm mất do gọi thiếu,"0,034",0.0335232714,tuan05_test_loi.csv: mat_diem_thieu,khớp
+Bảng 3.19,"M2-C, điểm B / 37,8%",Điểm mất do gọi có hại,"0,032",0.03199578625,tuan05_test_loi.csv: mat_diem_hai,khớp
+Bảng 3.19,"M2-C, điểm B / 37,8%",Kém Oracle,"0,066",0.06551905765,tuan05_test_loi.csv: kem_oracle,khớp
+Bảng 3.19,"M2-C, điểm B / 37,8%",Chi phí gọi thừa và có hại (10⁻³ USD),"0,896",0.896450067,tuan05_test_loi.csv: lang_phi_usd,khớp
+Bảng 3.21,"0,00 / 5",GPT-4: n,5,5,tuan05_gsm8k_muc_diem.csv: G_n,khớp
+Bảng 3.21,"0,00 / 5",GPT-4: số cuối,"80,0",80,tuan05_gsm8k_muc_diem.csv: G_dung_dap_so_cuoi,khớp
+Bảng 3.21,"0,00 / 5",GPT-4: câu cuối,"100,0",100,tuan05_gsm8k_muc_diem.csv: G_dap_so_o_cau_cuoi,khớp
+Bảng 3.21,"0,00 / 5",GPT-4: có đáp số,"100,0",100,tuan05_gsm8k_muc_diem.csv: G_co_dap_so_trong_cau_tra_loi,khớp
+Bảng 3.21,"0,00 / 5",Mixtral: n,14,14,tuan05_gsm8k_muc_diem.csv: M_n,khớp
+Bảng 3.21,"0,00 / 5",Mixtral: số cuối,"14,3",14.28571429,tuan05_gsm8k_muc_diem.csv: M_dung_dap_so_cuoi,khớp
+Bảng 3.21,"0,00 / 5",Mixtral: câu cuối,"14,3",14.28571429,tuan05_gsm8k_muc_diem.csv: M_dap_so_o_cau_cuoi,khớp
+Bảng 3.21,"0,00 / 5",Mixtral: có đáp số,"21,4",21.42857143,tuan05_gsm8k_muc_diem.csv: M_co_dap_so_trong_cau_tra_loi,khớp
+Bảng 3.21,"0,25 / 105",GPT-4: n,105,105,tuan05_gsm8k_muc_diem.csv: G_n,khớp
+Bảng 3.21,"0,25 / 105",GPT-4: số cuối,"1,9",1.904761905,tuan05_gsm8k_muc_diem.csv: G_dung_dap_so_cuoi,khớp
+Bảng 3.21,"0,25 / 105",GPT-4: câu cuối,"2,9",2.857142857,tuan05_gsm8k_muc_diem.csv: G_dap_so_o_cau_cuoi,khớp
+Bảng 3.21,"0,25 / 105",GPT-4: có đáp số,"17,1",17.14285714,tuan05_gsm8k_muc_diem.csv: G_co_dap_so_trong_cau_tra_loi,khớp
+Bảng 3.21,"0,25 / 105",Mixtral: n,859,859,tuan05_gsm8k_muc_diem.csv: M_n,khớp
+Bảng 3.21,"0,25 / 105",Mixtral: số cuối,"5,1",5.122235157,tuan05_gsm8k_muc_diem.csv: M_dung_dap_so_cuoi,khớp
+Bảng 3.21,"0,25 / 105",Mixtral: câu cuối,"9,7",9.662398137,tuan05_gsm8k_muc_diem.csv: M_dap_so_o_cau_cuoi,khớp
+Bảng 3.21,"0,25 / 105",Mixtral: có đáp số,"27,8",27.82305006,tuan05_gsm8k_muc_diem.csv: M_co_dap_so_trong_cau_tra_loi,khớp
+Bảng 3.21,"0,50 / 641",GPT-4: n,641,641,tuan05_gsm8k_muc_diem.csv: G_n,khớp
+Bảng 3.21,"0,50 / 641",GPT-4: số cuối,"87,5",87.51950078,tuan05_gsm8k_muc_diem.csv: G_dung_dap_so_cuoi,khớp
+Bảng 3.21,"0,50 / 641",GPT-4: câu cuối,"99,8",99.84399376,tuan05_gsm8k_muc_diem.csv: G_dap_so_o_cau_cuoi,khớp
+Bảng 3.21,"0,50 / 641",GPT-4: có đáp số,"99,8",99.84399376,tuan05_gsm8k_muc_diem.csv: G_co_dap_so_trong_cau_tra_loi,khớp
+Bảng 3.21,"0,50 / 641",Mixtral: n,358,358,tuan05_gsm8k_muc_diem.csv: M_n,khớp
+Bảng 3.21,"0,50 / 641",Mixtral: số cuối,"87,7",87.70949721,tuan05_gsm8k_muc_diem.csv: M_dung_dap_so_cuoi,khớp
+Bảng 3.21,"0,50 / 641",Mixtral: câu cuối,"96,6",96.64804469,tuan05_gsm8k_muc_diem.csv: M_dap_so_o_cau_cuoi,khớp
+Bảng 3.21,"0,50 / 641",Mixtral: có đáp số,"96,6",96.64804469,tuan05_gsm8k_muc_diem.csv: M_co_dap_so_trong_cau_tra_loi,khớp
+Bảng 3.21,"0,75 / 1.477",GPT-4: n,1477,1477,tuan05_gsm8k_muc_diem.csv: G_n,khớp
+Bảng 3.21,"0,75 / 1.477",GPT-4: số cuối,"87,5",87.4746107,tuan05_gsm8k_muc_diem.csv: G_dung_dap_so_cuoi,khớp
+Bảng 3.21,"0,75 / 1.477",GPT-4: câu cuối,"99,5",99.52606635,tuan05_gsm8k_muc_diem.csv: G_dap_so_o_cau_cuoi,khớp
+Bảng 3.21,"0,75 / 1.477",GPT-4: có đáp số,"99,8",99.79688558,tuan05_gsm8k_muc_diem.csv: G_co_dap_so_trong_cau_tra_loi,khớp
+Bảng 3.21,"0,75 / 1.477",Mixtral: n,972,972,tuan05_gsm8k_muc_diem.csv: M_n,khớp
+Bảng 3.21,"0,75 / 1.477",Mixtral: số cuối,"86,7",86.72839506,tuan05_gsm8k_muc_diem.csv: M_dung_dap_so_cuoi,khớp
+Bảng 3.21,"0,75 / 1.477",Mixtral: câu cuối,"97,0",97.01646091,tuan05_gsm8k_muc_diem.csv: M_dap_so_o_cau_cuoi,khớp
+Bảng 3.21,"0,75 / 1.477",Mixtral: có đáp số,"98,5",98.45679012,tuan05_gsm8k_muc_diem.csv: M_co_dap_so_trong_cau_tra_loi,khớp
+Bảng 3.21,"1,00 / 2",GPT-4: n,2,2,tuan05_gsm8k_muc_diem.csv: G_n,khớp
+Bảng 3.21,"1,00 / 2",GPT-4: số cuối,"50,0",50,tuan05_gsm8k_muc_diem.csv: G_dung_dap_so_cuoi,khớp
+Bảng 3.21,"1,00 / 2",GPT-4: câu cuối,"50,0",50,tuan05_gsm8k_muc_diem.csv: G_dap_so_o_cau_cuoi,khớp
+Bảng 3.21,"1,00 / 2",GPT-4: có đáp số,"50,0",50,tuan05_gsm8k_muc_diem.csv: G_co_dap_so_trong_cau_tra_loi,khớp
+Bảng 3.21,"1,00 / 2",Mixtral: n,27,27,tuan05_gsm8k_muc_diem.csv: M_n,khớp
+Bảng 3.21,"1,00 / 2",Mixtral: số cuối,"0,0",0,tuan05_gsm8k_muc_diem.csv: M_dung_dap_so_cuoi,khớp
+Bảng 3.21,"1,00 / 2",Mixtral: câu cuối,"0,0",0,tuan05_gsm8k_muc_diem.csv: M_dap_so_o_cau_cuoi,khớp
+Bảng 3.21,"1,00 / 2",Mixtral: có đáp số,"0,0",0,tuan05_gsm8k_muc_diem.csv: M_co_dap_so_trong_cau_tra_loi,khớp
+Bảng 3.21,Tất cả / 2.230,GPT-4: n,2230,2230,tuan05_gsm8k_muc_diem.csv: G_n,khớp
+Bảng 3.21,Tất cả / 2.230,GPT-4: số cuối,"83,4",83.40807175,tuan05_gsm8k_muc_diem.csv: G_dung_dap_so_cuoi,khớp
+Bảng 3.21,Tất cả / 2.230,GPT-4: câu cuối,"95,0",95.02242152,tuan05_gsm8k_muc_diem.csv: G_dap_so_o_cau_cuoi,khớp
+Bảng 3.21,Tất cả / 2.230,GPT-4: có đáp số,"95,9",95.87443946,tuan05_gsm8k_muc_diem.csv: G_co_dap_so_trong_cau_tra_loi,khớp
+Bảng 3.21,Tất cả / 2.230,Mixtral: n,2230,2230,tuan05_gsm8k_muc_diem.csv: M_n,khớp
+Bảng 3.21,Tất cả / 2.230,Mixtral: số cuối,"53,9",53.94618834,tuan05_gsm8k_muc_diem.csv: M_dung_dap_so_cuoi,khớp
+Bảng 3.21,Tất cả / 2.230,Mixtral: câu cuối,"61,6",61.61434978,tuan05_gsm8k_muc_diem.csv: M_dap_so_o_cau_cuoi,khớp
+Bảng 3.21,Tất cả / 2.230,Mixtral: có đáp số,"69,3",69.28251121,tuan05_gsm8k_muc_diem.csv: M_co_dap_so_trong_cau_tra_loi,khớp
+Bảng 3.22,"B0 / 0,551",Điểm (gốc),"0,551",0.550972036,tuan05_gsm8k_do_nhay.csv: diem|điểm gốc,khớp
+Bảng 3.22,"B0 / 0,551",Điểm (câu cuối),"0,572",0.5724478069,tuan05_gsm8k_do_nhay.csv: diem|câu cuối,khớp
+Bảng 3.22,"B0 / 0,551",So với B1 (gốc),"69,5",69.50510121,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|điểm gốc,khớp
+Bảng 3.22,"B0 / 0,551",So với B1 (câu cuối),"66,9",66.86279006,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|câu cuối,khớp
+Bảng 3.22,"B0 / 0,551","So với B1, khoảng của ba tiêu chí","66,9",66.86279006,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"B0 / 0,551","So với B1, khoảng của ba tiêu chí","68,6",68.62969433,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"B1 / 0,793",Điểm (gốc),"0,793",0.7927073358,tuan05_gsm8k_do_nhay.csv: diem|điểm gốc,khớp
+Bảng 3.22,"B1 / 0,793",Điểm (câu cuối),"0,856",0.8561530358,tuan05_gsm8k_do_nhay.csv: diem|câu cuối,khớp
+Bảng 3.22,"B1 / 0,793",So với B1 (gốc),"100,0",100,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|điểm gốc,khớp
+Bảng 3.22,"B1 / 0,793",So với B1 (câu cuối),"100,0",100,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|câu cuối,khớp
+Bảng 3.22,"M1-S, điểm A / 0,758",Điểm (gốc),"0,758",0.7576374258,tuan05_gsm8k_do_nhay.csv: diem|điểm gốc,khớp
+Bảng 3.22,"M1-S, điểm A / 0,758",Điểm (câu cuối),"0,779",0.7791131967,tuan05_gsm8k_do_nhay.csv: diem|câu cuối,khớp
+Bảng 3.22,"M1-S, điểm A / 0,758",So với B1 (gốc),"95,6",95.5759322,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|điểm gốc,khớp
+Bảng 3.22,"M1-S, điểm A / 0,758",So với B1 (câu cuối),"91,0",91.00162753,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|câu cuối,khớp
+Bảng 3.22,"M1-S, điểm A / 0,758","So với B1, khoảng của ba tiêu chí","91,0",91.00162753,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"M1-S, điểm A / 0,758","So với B1, khoảng của ba tiêu chí","92,7",92.71733853,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"M1-S, điểm A / 0,758",Hơn B2 (gốc),"+0,122",0.1217673957,tuan05_gsm8k_do_nhay.csv: hon_B2|điểm gốc,khớp
+Bảng 3.22,"M1-S, điểm A / 0,758",Hơn B2 (câu cuối),"+0,107",0.1070274599,tuan05_gsm8k_do_nhay.csv: hon_B2|câu cuối,khớp
+Bảng 3.22,"M1-S, điểm B / 0,761",Điểm (gốc),"0,761",0.7606062057,tuan05_gsm8k_do_nhay.csv: diem|điểm gốc,khớp
+Bảng 3.22,"M1-S, điểm B / 0,761",Điểm (câu cuối),"0,782",0.7820819766,tuan05_gsm8k_do_nhay.csv: diem|câu cuối,khớp
+Bảng 3.22,"M1-S, điểm B / 0,761",So với B1 (gốc),"96,0",95.95044368,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|điểm gốc,khớp
+Bảng 3.22,"M1-S, điểm B / 0,761",So với B1 (câu cuối),"91,3",91.34838562,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|câu cuối,khớp
+Bảng 3.22,"M1-S, điểm B / 0,761","So với B1, khoảng của ba tiêu chí","91,3",91.34838562,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"M1-S, điểm B / 0,761","So với B1, khoảng của ba tiêu chí","93,1",93.06336122,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"M1-S, điểm B / 0,761",Hơn B2 (gốc),"+0,120",0.1204484783,tuan05_gsm8k_do_nhay.csv: hon_B2|điểm gốc,khớp
+Bảng 3.22,"M1-S, điểm B / 0,761",Hơn B2 (câu cuối),"+0,105",0.1049641152,tuan05_gsm8k_do_nhay.csv: hon_B2|câu cuối,khớp
+Bảng 3.22,"M1-T, điểm A / 0,761",Điểm (gốc),"0,761",0.7611808083,tuan05_gsm8k_do_nhay.csv: diem|điểm gốc,khớp
+Bảng 3.22,"M1-T, điểm A / 0,761",Điểm (câu cuối),"0,783",0.7826565792,tuan05_gsm8k_do_nhay.csv: diem|câu cuối,khớp
+Bảng 3.22,"M1-T, điểm A / 0,761",So với B1 (gốc),"96,0",96.02292977,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|điểm gốc,khớp
+Bảng 3.22,"M1-T, điểm A / 0,761",So với B1 (câu cuối),"91,4",91.41550009,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|câu cuối,khớp
+Bảng 3.22,"M1-T, điểm A / 0,761","So với B1, khoảng của ba tiêu chí","91,4",91.41550009,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"M1-T, điểm A / 0,761","So với B1, khoảng của ba tiêu chí","93,1",93.13033335,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"M1-T, điểm A / 0,761",Hơn B2 (gốc),"+0,118",0.118142544,tuan05_gsm8k_do_nhay.csv: hon_B2|điểm gốc,khớp
+Bảng 3.22,"M1-T, điểm A / 0,761",Hơn B2 (câu cuối),"+0,102",0.102158064,tuan05_gsm8k_do_nhay.csv: hon_B2|câu cuối,khớp
+Bảng 3.22,"M2-C, điểm A / 0,753",Điểm (gốc),"0,753",0.7532225627,tuan05_gsm8k_do_nhay.csv: diem|điểm gốc,khớp
+Bảng 3.22,"M2-C, điểm A / 0,753",Điểm (câu cuối),"0,775",0.7746983337,tuan05_gsm8k_do_nhay.csv: diem|câu cuối,khớp
+Bảng 3.22,"M2-C, điểm A / 0,753",So với B1 (gốc),"95,0",95.0189974,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|điểm gốc,khớp
+Bảng 3.22,"M2-C, điểm A / 0,753",So với B1 (câu cuối),"90,5",90.48596469,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|câu cuối,khớp
+Bảng 3.22,"M2-C, điểm A / 0,753","So với B1, khoảng của ba tiêu chí","90,5",90.48596469,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"M2-C, điểm A / 0,753","So với B1, khoảng của ba tiêu chí","92,2",92.2027693,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"M2-C, điểm A / 0,753",Hơn B2 (gốc),"+0,121",0.1208468273,tuan05_gsm8k_do_nhay.csv: hon_B2|điểm gốc,khớp
+Bảng 3.22,"M2-C, điểm A / 0,753",Hơn B2 (câu cuối),"+0,107",0.1067135688,tuan05_gsm8k_do_nhay.csv: hon_B2|câu cuối,khớp
+Bảng 3.22,"M2-C, điểm B / 0,766",Điểm (gốc),"0,766",0.7659356445,tuan05_gsm8k_do_nhay.csv: diem|điểm gốc,khớp
+Bảng 3.22,"M2-C, điểm B / 0,766",Điểm (câu cuối),"0,796",0.7955516185,tuan05_gsm8k_do_nhay.csv: diem|câu cuối,khớp
+Bảng 3.22,"M2-C, điểm B / 0,766",So với B1 (gốc),"96,6",96.62275218,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|điểm gốc,khớp
+Bảng 3.22,"M2-C, điểm B / 0,766",So với B1 (câu cuối),"92,9",92.92166064,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|câu cuối,khớp
+Bảng 3.22,"M2-C, điểm B / 0,766","So với B1, khoảng của ba tiêu chí","92,9",92.92166064,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"M2-C, điểm B / 0,766","So với B1, khoảng của ba tiêu chí","94,3",94.30960101,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"M2-C, điểm B / 0,766",Hơn B2 (gốc),"+0,100",0.1000914782,tuan05_gsm8k_do_nhay.csv: hon_B2|điểm gốc,khớp
+Bảng 3.22,"M2-C, điểm B / 0,766",Hơn B2 (câu cuối),"+0,088",0.08828765495,tuan05_gsm8k_do_nhay.csv: hon_B2|câu cuối,khớp
+Bảng 3.22,"Oracle / 0,831",Điểm (gốc),"0,831",0.8314547022,tuan05_gsm8k_do_nhay.csv: diem|điểm gốc,khớp
+Bảng 3.22,"Oracle / 0,831",Điểm (câu cuối),"0,890",0.8897050373,tuan05_gsm8k_do_nhay.csv: diem|câu cuối,khớp
+Bảng 3.22,"Oracle / 0,831",So với B1 (gốc),"104,9",104.8879788,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|điểm gốc,khớp
+Bảng 3.22,"Oracle / 0,831",So với B1 (câu cuối),"103,9",103.9189257,tuan05_gsm8k_do_nhay.csv: ty_le_diem_B1|câu cuối,khớp
+Bảng 3.22,"Oracle / 0,831","So với B1, khoảng của ba tiêu chí","103,9",103.8994525,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"Oracle / 0,831","So với B1, khoảng của ba tiêu chí","104,8",104.7500562,"tuan05_gsm8k_do_nhay.csv: lo, hi",khớp
+Bảng 3.22,"Oracle / 0,831",Hơn B2 (gốc),"+0,181",0.1811634489,tuan05_gsm8k_do_nhay.csv: hon_B2|điểm gốc,khớp
+Bảng 3.22,"Oracle / 0,831",Hơn B2 (câu cuối),"+0,215",0.2154516216,tuan05_gsm8k_do_nhay.csv: hon_B2|câu cuối,khớp
+Bảng 3.23,"GSM8K / 21,4%",Tỷ trọng truy vấn,"21,4",21.36563877,tính từ tuan05_test_theo_nhom.csv: tn,khớp
+Bảng 3.23,"GSM8K / 21,4%",Tỷ trọng chi phí B1,"56,4",56.41376962,tính từ tuan05_test_theo_nhom.csv: tc,khớp
+Bảng 3.23,"GSM8K / 21,4%",Tiết kiệm trong nhóm,"96,9",96.90448459,tính từ tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.23,"GSM8K / 21,4%",Phần trong tổng tiết kiệm,"87,9",87.8923326,tính từ tuan05_test_theo_nhom.csv: pt,khớp
+Bảng 3.23,"GSM8K / 21,4%",Đóng góp vào mức giảm điểm,"0,0294",0.02935261444,tính từ tuan05_test_theo_nhom.csv: dg,khớp
+Bảng 3.23,"MBPP / 1,2%",Tỷ trọng truy vấn,"1,2",1.225818809,tính từ tuan05_test_theo_nhom.csv: tn,khớp
+Bảng 3.23,"MBPP / 1,2%",Tỷ trọng chi phí B1,"3,5",3.512284141,tính từ tuan05_test_theo_nhom.csv: tc,khớp
+Bảng 3.23,"MBPP / 1,2%",Tiết kiệm trong nhóm,"98,2",98.15125189,tính từ tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.23,"MBPP / 1,2%",Phần trong tổng tiết kiệm,"5,5",5.542522693,tính từ tuan05_test_theo_nhom.csv: pt,khớp
+Bảng 3.23,"MBPP / 1,2%",Đóng góp vào mức giảm điểm,"0,0019",0.001915341889,tính từ tuan05_test_theo_nhom.csv: dg,khớp
+Bảng 3.23,"MMLU / 40,0%",Tỷ trọng truy vấn,"40,0",39.9636085,tính từ tuan05_test_theo_nhom.csv: tn,khớp
+Bảng 3.23,"MMLU / 40,0%",Tỷ trọng chi phí B1,"17,6",17.64514067,tính từ tuan05_test_theo_nhom.csv: tc,khớp
+Bảng 3.23,"MMLU / 40,0%",Tiết kiệm trong nhóm,"16,1",16.11074745,tính từ tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.23,"MMLU / 40,0%",Phần trong tổng tiết kiệm,"4,6",4.570490481,tính từ tuan05_test_theo_nhom.csv: pt,khớp
+Bảng 3.23,"MMLU / 40,0%",Đóng góp vào mức giảm điểm,"0,0035",0.003543382494,tính từ tuan05_test_theo_nhom.csv: dg,khớp
+Bảng 3.23,"MT-Bench / 0,2%",Tỷ trọng truy vấn,"0,2",0.1915341889,tính từ tuan05_test_theo_nhom.csv: tn,khớp
+Bảng 3.23,"MT-Bench / 0,2%",Tỷ trọng chi phí B1,"1,3",1.261908036,tính từ tuan05_test_theo_nhom.csv: tc,khớp
+Bảng 3.23,"MT-Bench / 0,2%",Tiết kiệm trong nhóm,"98,3",98.31457836,tính từ tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.23,"MT-Bench / 0,2%",Phần trong tổng tiết kiệm,"2,0",1.994654224,tính từ tuan05_test_theo_nhom.csv: pt,khớp
+Bảng 3.23,"MT-Bench / 0,2%",Đóng góp vào mức giảm điểm,"0,0003",0.000258571155,tính từ tuan05_test_theo_nhom.csv: dg,khớp
+Bảng 3.23,"HellaSwag / 29,0%",Tỷ trọng truy vấn,"29,0",29.02700632,tính từ tuan05_test_theo_nhom.csv: tn,khớp
+Bảng 3.23,"HellaSwag / 29,0%",Tỷ trọng chi phí B1,"19,3",19.2720288,tính từ tuan05_test_theo_nhom.csv: tc,khớp
+Bảng 3.23,"HellaSwag / 29,0%",Tiết kiệm trong nhóm,"0,0",0,tính từ tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.23,"HellaSwag / 29,0%",Phần trong tổng tiết kiệm,"0,0",0,tính từ tuan05_test_theo_nhom.csv: pt,khớp
+Bảng 3.23,"HellaSwag / 29,0%",Đóng góp vào mức giảm điểm,"0,0000",0,tính từ tuan05_test_theo_nhom.csv: dg,khớp
+Bảng 3.23,"ARC-Challenge / 4,5%",Tỷ trọng truy vấn,"4,5",4.47232331,tính từ tuan05_test_theo_nhom.csv: tn,khớp
+Bảng 3.23,"ARC-Challenge / 4,5%",Tỷ trọng chi phí B1,"1,3",1.27459735,tính từ tuan05_test_theo_nhom.csv: tc,khớp
+Bảng 3.23,"ARC-Challenge / 4,5%",Tiết kiệm trong nhóm,"0,0",0,tính từ tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.23,"ARC-Challenge / 4,5%",Phần trong tổng tiết kiệm,"0,0",0,tính từ tuan05_test_theo_nhom.csv: pt,khớp
+Bảng 3.23,"ARC-Challenge / 4,5%",Đóng góp vào mức giảm điểm,"0,0000",0,tính từ tuan05_test_theo_nhom.csv: dg,khớp
+Bảng 3.23,"Winogrande / 3,8%",Tỷ trọng truy vấn,"3,8",3.754070102,tính từ tuan05_test_theo_nhom.csv: tn,khớp
+Bảng 3.23,"Winogrande / 3,8%",Tỷ trọng chi phí B1,"0,6",0.6202713861,tính từ tuan05_test_theo_nhom.csv: tc,khớp
+Bảng 3.23,"Winogrande / 3,8%",Tiết kiệm trong nhóm,"0,0",0,tính từ tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.23,"Winogrande / 3,8%",Phần trong tổng tiết kiệm,"0,0",0,tính từ tuan05_test_theo_nhom.csv: pt,khớp
+Bảng 3.23,"Winogrande / 3,8%",Đóng góp vào mức giảm điểm,"0,0000",0,tính từ tuan05_test_theo_nhom.csv: dg,khớp
+Bảng 3.23,"Cộng 7 bộ / 100,0%",Tỷ trọng truy vấn,"100,0",100,tính từ tuan05_test_theo_nhom.csv: tn,khớp
+Bảng 3.23,"Cộng 7 bộ / 100,0%",Tỷ trọng chi phí B1,"100,0",100,tính từ tuan05_test_theo_nhom.csv: tc,khớp
+Bảng 3.23,"Cộng 7 bộ / 100,0%",Tiết kiệm trong nhóm,"62,2",62.19822716,tính từ tuan05_test_theo_nhom.csv: M1-S_t,khớp
+Bảng 3.23,"Cộng 7 bộ / 100,0%",Phần trong tổng tiết kiệm,"100,0",100,tính từ tuan05_test_theo_nhom.csv: pt,khớp
+Bảng 3.23,"Cộng 7 bộ / 100,0%",Đóng góp vào mức giảm điểm,"0,0351",0.03506990998,tính từ tuan05_test_theo_nhom.csv: dg,khớp

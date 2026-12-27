@@ -1,0 +1,108 @@
+dev: 24336 | tỷ lệ y=1: 0.3349 | fold: [4800, 4902, 4875, 4927, 4832]
+nhãn=False fold 0: 50001 đặc trưng, 35 giây
+nhãn=False fold 1: 50001 đặc trưng, 67 giây
+nhãn=False fold 2: 50001 đặc trưng, 101 giây
+nhãn=False fold 3: 50001 đặc trưng, 135 giây
+nhãn=False fold 4: 50001 đặc trưng, 167 giây
+nhãn=True fold 0: 50066 đặc trưng, 199 giây
+nhãn=True fold 1: 50066 đặc trưng, 229 giây
+nhãn=True fold 2: 50066 đặc trưng, 263 giây
+nhãn=True fold 3: 50066 đặc trưng, 293 giây
+nhãn=True fold 4: 50066 đặc trưng, 315 giây
+   nhan_tac_vu     C  log_loss     AUC   chon
+0        False  0.03    0.6026  0.6647  False
+1        False  0.10    0.5943  0.6792  False
+2        False  0.30    0.5889  0.6875   True
+3        False  1.00    0.5906  0.6837  False
+4        False  3.00    0.6081  0.6683  False
+5         True  0.03    0.5891  0.6876  False
+6         True  0.10    0.5848  0.6942  False
+7         True  0.30    0.5834  0.6958   True
+8         True  1.00    0.5879  0.6891  False
+9         True  3.00    0.6071  0.6732  False
+Độ chính xác đoán nhóm tác vụ từ văn bản (OOF): 0.9956
+Lớp đa số: 0.6651
+                                          0           1                  2
+mo_hinh            Tần suất theo tác vụ con  M2 văn bản  M2 văn bản + nhãn
+AUC                                  0.6598      0.6875             0.6958
+log_loss                             0.5932      0.5889             0.5834
+Brier                                0.2045       0.202             0.1999
+do_chinh_xac_05                      0.6648       0.675             0.6771
+AUC_ARC-Challenge                    0.4554      0.5658             0.5674
+AUC_GSM8K                            0.4801        0.56               0.58
+AUC_HellaSwag                        0.4894      0.6151             0.6167
+AUC_MBPP                             0.4439      0.5038             0.4959
+AUC_MMLU                             0.6633      0.6486             0.6695
+AUC_MT-Bench                           0.43      0.6285             0.5093
+AUC_Winogrande                       0.4726      0.5224             0.5197
+R² OOF của log Δc: {'False': 0.9531233253124108, 'True': 0.9811875651645161}
+                         0           1          2          3           4
+bien_the              M2-P        M2-C      M2-CS       M1-S        M1-T
+APGR_OOF          0.625343    0.573189    0.59822   0.617812     0.60883
+APGR_chi_phi_OOF  0.512636    0.781907   0.788909   0.778803      0.7637
+A_nguong          0.234933  113.132214  94.976845  62.820298  126.734111
+A_ty_le_goi_manh  0.694979    0.717497   0.709977   0.708826    0.770792
+A_diem            0.752628    0.752622   0.752478   0.753464    0.759587
+A_diem_ci_lo       0.74777    0.747989    0.74762   0.748406    0.754708
+A_diem_ci_hi      0.757409    0.757364   0.757164   0.758117    0.764196
+A_chi_phi_tb_usd  0.002868    0.001195   0.001154   0.001193     0.00132
+A_tiet_kiem       0.121582    0.633921    0.64662   0.634701    0.595703
+A_PGR             0.836501    0.836476   0.835877   0.839981    0.865461
+A_hon_B2         -0.008817    0.119578   0.122617   0.120616    0.116965
+B_nguong          0.429756   60.865739  59.260233  17.590023   17.590023
+B_ty_le_goi_manh  0.317513    0.800008   0.802474   0.757355    0.773134
+B_diem            0.669381    0.765847   0.765946   0.758485     0.75971
+B_diem_ci_lo      0.663949    0.761006   0.761121   0.753688    0.754891
+B_diem_ci_hi      0.674414    0.770287   0.770603   0.763127    0.764309
+B_chi_phi_tb_usd  0.001619    0.001626   0.001622   0.001306    0.001342
+B_tiet_kiem       0.504078    0.501851   0.503249   0.600057    0.588853
+B_PGR              0.49006    0.891514   0.891924   0.860878    0.865974
+B_hon_B2          0.003796    0.099704   0.100153   0.116955    0.115372
+Biến thể M2 chính: M2-C
+      goi_GPT4  he_so_duong            giu_Mixtral  he_so_am
+0        title        1.496                  or or    -1.261
+1          you        1.416                  which    -1.039
+2         your        1.048               question    -0.829
+3       number        1.025                  nthis    -0.757
+4        na nb        0.977            most likely    -0.756
+5     substeps        0.971                     nc    -0.753
+6       how to        0.908                     by    -0.751
+7      you can        0.885                     nd    -0.745
+8         step        0.883                 refers    -0.741
+9        nc nd        0.861           answer nthis    -0.734
+10       nb nc        0.859              refers to    -0.732
+11      header        0.834                 called    -0.728
+12  header how        0.832        question refers    -0.694
+13         how        0.818         nthis question    -0.694
+14      before        0.735                 letter    -0.669
+15      na all        0.700                correct    -0.655
+16     how old        0.689  following information    -0.633
+17        very        0.689                     of    -0.629
+18          10        0.655                 na the    -0.625
+19        mary        0.654                     or    -0.625
+20        then        0.644                species    -0.620
+21          11        0.632            the correct    -0.619
+22    above nb        0.631                    our    -0.617
+23        also        0.621             the letter    -0.616
+24     the was        0.612              letter of    -0.600
+col_0  ARC-Challenge  GSM8K  HellaSwag   MBPP   MMLU  MT-Bench  Winogrande
+row_0                                                                     
+L0             0.127  0.000      0.000  0.130  0.346     0.016       0.382
+L1             0.104  0.000      0.055  0.001  0.837     0.003       0.000
+L2             0.089  0.000      0.240  0.000  0.670     0.001       0.000
+L3             0.067  0.000      0.331  0.000  0.601     0.001       0.000
+L4             0.027  0.000      0.244  0.000  0.729     0.000       0.000
+L5             0.002  0.000      0.638  0.000  0.356     0.003       0.000
+L6             0.000  0.127      0.773  0.000  0.099     0.000       0.000
+L7             0.000  0.623      0.333  0.000  0.044     0.000       0.000
+L8             0.000  0.738      0.209  0.000  0.053     0.000       0.000
+L9             0.000  0.632      0.069  0.000  0.298     0.001       0.000
+                                        kiem_tra        gia_tri         nguong   dat
+0                        Số truy vấn development          24336          24336  True
+1                          Số dòng test được nạp              0              0  True
+2                       S(B0), S(B1) khớp Tuần 3  0.552 / 0.792  0.552 / 0.792  True
+3         Mọi lần học Logistic Regression hội tụ           True           True  True
+4             Mọi truy vấn có dự đoán ngoài fold              0              0  True
+5  Đánh giá lại M1-S OOF khớp Tuần 4 (APGR lệch)         0.0027         < 0.01  True
+6   Ngưỡng M1-T Tuần 4 vẫn cho đúng điểm A (OOF)       0.759587       0.759587  True
+{"n_dev": 24336, "ty_le_y1": 0.3349358974358974, "do_chinh_xac_doan_nhom": 0.99560322156476, "R2_log_dc": {"False": 0.9531233253124108, "True": 0.9811875651645161}, "bien_the_chinh": "M2-C", "C": {"van_ban": 0.3, "van_ban_va_nhan": 0.3}, "sanity": "7/7", "thoi_gian_giay": 325.4, "versions": {"python": "3.12.3", "pandas": "3.1.2", "numpy": "2.5.5", "sklearn": "1.9.1"}}
