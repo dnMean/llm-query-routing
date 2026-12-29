@@ -1,8 +1,6 @@
-pandas>=2.2
-numpy>=1.26
-scikit-learn>=1.5
-matplotlib>=3.8
-datasets>=2.20
-huggingface_hub>=0.24
-pyyaml>=6.0
-jupyter>=1.0
+# Phiên bản đã dùng cho kết quả trong báo cáo (Python 3.12)
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+tiktoken==0.14.0
